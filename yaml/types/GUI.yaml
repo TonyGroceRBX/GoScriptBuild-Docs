@@ -1,0 +1,32 @@
+Name: GUI
+Description: GUI is a class that is used to create a GUI.
+Category: ui
+BaseType: Instance
+Properties:
+  - Name: Visible
+    Type: boolean
+    IsAccessibleByScripts: true
+    IsReadOnly: false
+    IsObsolete: false
+    IsStatic: false
+    Description: Determines whether the GUI is visible or not.
+  - Name: ZIndex
+    Type: number
+    IsAccessibleByScripts: true
+    IsReadOnly: false
+    IsObsolete: false
+    IsStatic: false
+    Description: Determines the ZIndex (layer) of the GUI.
+  - Name: AvoidCoreUI
+    Type: boolean
+    IsAccessibleByScripts: true
+    IsReadOnly: false
+    IsObsolete: false
+    IsStatic: false
+    Description: When enabled, the GUI space will not include the top inset.
+Methods: []
+Events: []
+IsStatic: false
+IsAbstract: false
+IsInstantiable: true
+StaticAlias: null
