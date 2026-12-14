@@ -225,20 +225,23 @@ end)
   shirts, pants and hats go from the site into the world.
 - Terrain, unions and mesh parts do not exist yet. Build from parts and models.
 
-## Clothing is our own map
+## Clothing is our own map, and it is being remade
 
-GSB does not use a the other engine clothing template. It uses the **GSB clothing map**: one
-585 x 559 PNG with a box for each flat side of the torso, the hips, the arms and the
-legs. Paint the boxes. The game picks the box from the face direction of the body, so
-the seams line up on every part.
+GSB paints clothing on its own map: one 585 x 559 PNG with a box for each flat side of
+the torso, the hips, the arms and the legs. The game picks the box from the face
+direction of the body, so the seams line up on every part.
 
 - A shirt paints the torso and both arms.
 - Pants paint the hips and both legs.
 - The head and the hands stay clear.
 
-Download the labelled map and the outline-only map from the
-[Clothing Templates](../clothing-templates.md) page, or from
-`/templates/gsb_shirt_template.png` on the website.
+**The old maps are removed and the new maps are not ready.** Do not paint on the old
+files and do not use an old 1024 sheet: it is resized onto the 585 x 559 map and it will
+not line up. Your upload still goes through review and stays on your account.
+
+- A shirt or pants that you upload now may not show correctly yet.
+- Wait for the new maps before you make clothing to sell.
+- Faces and hats work: a face sits flat on the front of the head.
 
 ## Publishing, email and money
 
@@ -274,5 +277,5 @@ Download the labelled map and the outline-only map from the
 6. Replace `UserInputService` checks with Input Actions.
 7. Replace `DataStoreService` with `Datastore`, `TweenService` with `Tween`,
    `InsertService` with `Insert`.
-8. Paint new clothing on the GSB shirt and pants map.
+8. Wait for the new clothing maps, then paint on the GSB shirt and pants map.
 9. Test with one server and two clients before you publish.

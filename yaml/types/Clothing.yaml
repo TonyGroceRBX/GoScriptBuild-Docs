@@ -1,5 +1,5 @@
 Name: Clothing
-Description: Clothing represents a clothing that can be applied to a PolytorianModel
+Description: Clothing represents a shirt or pants texture that is applied to a GoScriptBuild character model
 Category: world
 BaseType: Instance
 Properties:
