@@ -1,0 +1,17 @@
+---
+title: Scripting
+---
+
+# Scripting
+
+Topics in this section:
+
+- [Your First Script](script.md)
+- [Client vs Server](clientserver.md)
+- [Client-Server Communication](network.md)
+- [Handling Input](input.md)
+- [Tweening](tween.md)
+- [Tags](tags.md)
+- [Saving Data (Datastores)](datastores.md)
+- [JSON](json.md)
+- [Making a Tool](tools.md)

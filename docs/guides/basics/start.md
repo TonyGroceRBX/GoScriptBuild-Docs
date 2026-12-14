@@ -1,0 +1,18 @@
+---
+title: Welcome to Go.Script.Build()
+---
+
+# Welcome to Go.Script.Build()
+
+Go.Script.Build() (GSB) is a community platform for building, scripting and playing 3D worlds. You build in the GSB Creator, script in Luau, publish to the website, and other players join from the GSB client.
+
+## Your first 10 minutes
+
+- Create an account (Log in / Sign up) — sign-up is protected by a Turnstile CAPTCHA and claim your free daily GSB Coins from the top bar.
+- Download the GSB client and Creator from the Download Client link in the footer (hosted on GitHub Releases).
+- Open Creator, make a world, then publish it with the Publish dialog. It appears in Worlds once published.
+- Optional: turn on authenticator 2FA (TOTP/Google Authenticator) from the Security button — required before you can upload assets.
+
+!!! note
+
+    The website never hosts installers. Always download the client from the GitHub Releases link in the footer.
