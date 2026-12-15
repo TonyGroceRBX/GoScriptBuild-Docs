@@ -20,7 +20,8 @@ Creating an account on goscriptbuild.com requires Turnstile CAPTCHA verification
 
 ## 18+ and Terms acceptance
 
-- You must check “I am 18 years old or older” and “I have read and agree to the Terms of Service and Community Rules” before signing up.
+- You must check “I am 18 years old or older” and “I have read and agree to the Rules & Terms” before signing up.
+- Rules & Terms is one page at /rules. It contains the Community Rules and the Terms of Service, and you accept both once.
 - Go.Script.Build() is an 18+ platform. Accounts are personal and non-transferable.
 
 ## Still stuck?

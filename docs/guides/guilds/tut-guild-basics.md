@@ -16,8 +16,9 @@ Guilds are player groups on goscriptbuild.com. This tutorial walks through creat
 ## Member roles
 
 - Owner: full control (guild creator). Can change any role, edit description, set allies/enemies, delete the guild.
-- Officer: can change member roles (Member/Officer) and edit description.
-- Member: default role. Can chat and participate.
+- Admin: can change member roles below rank 50, edit settings, invite, kick/ban lower-ranked members and moderate the wall.
+- Member: default role. Can chat and post to the wall.
+- A guild can have at most 20 ranks. A new rank costs 25 GSB Bucks (Founder free); renaming the guild costs 100 GSB Bucks (Founder free).
 
 ## Invite and join
 

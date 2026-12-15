@@ -10,8 +10,8 @@ The Avatar Rig tab shows a live 3D preview of your GSB avatar. Set per-part body
 
 !!! note
 
-    Clothing is being remade. The shirt and pants templates are removed until the new maps are ready, so there is nothing to download now.
+    Clothing uses the GSB shirt and pants maps: a new 1170 x 1118 high-resolution template (2x) and the original 585 x 559 template, both kept and named by size. Download the blank paint layer and guide overlay from the Clothing (Shirt & Pants) page, paint the panels, and upload the PNG.
 
-You can still upload a shirt or pants from Studio. The item goes through review like any other asset, but it may not show on the avatar until the new clothing maps are finished. The saved item stays on your account.
+Shirts paint the torso and both arms; pants paint both legs. The engine bakes each triangle's panel UV from the rest pose, so the picture stays in place while the avatar animates. Upload a shirt or pants from Studio; it goes through review like any other asset.
 
 Hats are attached to the Head, Torso, Arms or Legs of the rig. Faces are a PNG applied to the front of the head.

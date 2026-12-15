@@ -25,6 +25,7 @@ All guild endpoints require a valid session token (Bearer) unless noted. Guild c
 ## Edit guild settings (requires edit_settings or owner)
 
 - PATCH /api/guilds/:id — body: { name?, description?, visibility?, join_mode?, shout?, is_verified?, is_featured? }.
+- Renaming the guild costs 100 GSB Bucks (Founder free). The balance check and rename run in one D1 batch.
 - is_verified/is_featured are staff-only. shout requires edit_shout permission or owner.
 - Response: { success: true }
 
@@ -39,6 +40,7 @@ All guild endpoints require a valid session token (Bearer) unless noted. Guild c
 
 - GET /api/guilds/:id/roles — list roles: { id, name, rank_order, color, permissions_json, is_default, created_at }.
 - POST /api/guilds/:id/roles — create or update role. Body: { id?, name, rank_order, color, permissions_json, is_default }. Requires manage_roles.
+- A new role costs 25 GSB Bucks (Founder free). Editing a role is free. A guild can have at most 20 roles; the fee and the limit are checked in the same D1 batch as the insert.
 - DELETE /api/guilds/:id/roles?role_id=X — delete a role. Requires manage_roles. Cannot delete default roles.
 - Response: { success: true }
 
