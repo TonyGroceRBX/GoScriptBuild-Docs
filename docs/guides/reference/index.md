@@ -6,6 +6,8 @@ title: Reference
 
 Topics in this section:
 
+- [How GoScriptBuild works](how-goscriptbuild-works.md)
+- [Engine source map](engine-source-map.md)
 - [API Reference](api.md)
 - [Moderation API Reference](api-mod.md)
 - [Account API Reference](api-account.md)
