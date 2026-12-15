@@ -40,3 +40,7 @@ Cyclic module dependencies can cause problems for the type checker. In order to 
 --!hidden mode=nocheck
 local myModule = require(MyModule) :: any
 ```
+
+---
+
+Adapted from the [Luau documentation](https://luau.org/types/considerations) under the MIT License. See [License](index.md#license).

@@ -18,7 +18,7 @@ Returns the byte offset of the Unicode codepoint number n in the string, startin
 function utf8.codepoint(s: string, i: number?, j: number?): ...number
 ```
 
-Returns a number for each Unicode codepoint in the string with the starting byte offset in [i..j] range. i defaults to 1 and j defaults to i, so a two-argument version of this function returns the Unicode codepoint that starts at byte offset i.
+Returns a number for each Unicode codepoint in the string with the starting byte offset in \[i..j\] range. i defaults to 1 and j defaults to i, so a two-argument version of this function returns the Unicode codepoint that starts at byte offset i.
 
 ```luau
 function utf8.char(args: ...number): string
@@ -30,10 +30,14 @@ Creates a string by concatenating Unicode codepoints for each input number.
 function utf8.len(s: string, i: number?, j: number?): number?
 ```
 
-Returns the number of Unicode codepoints with the starting byte offset in [i..j] range, or nil followed by the first invalid byte position if the input string is malformed. i defaults to 1 and j defaults to #s, so utf8.len(s) returns the number of Unicode codepoints in string s or nil if the string is malformed.
+Returns the number of Unicode codepoints with the starting byte offset in \[i..j\] range, or nil followed by the first invalid byte position if the input string is malformed. i defaults to 1 and j defaults to #s, so utf8.len(s) returns the number of Unicode codepoints in string s or nil if the string is malformed.
 
 ```luau
 function utf8.codes(s: string): <iterator>
 ```
 
 Returns an iterator that, when used in for loop, produces the byte offset and the codepoint for each Unicode codepoints that s consists of.
+
+---
+
+Adapted from the [Luau documentation](https://luau.org/library) under the MIT License. See [License](index.md#license).

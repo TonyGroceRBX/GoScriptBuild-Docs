@@ -30,3 +30,7 @@ function debug.traceback(msg: string?, level: number?): string
 ```
 
 Produces a stringified callstack of the given thread, or the current thread, starting with level level. If msg is specified, then the resulting callstack includes the string before the callstack output, separated with a newline. The format of the callstack is human-readable and subject to change.
+
+---
+
+Adapted from the [Luau documentation](https://luau.org/library) under the MIT License. See [License](index.md#license).

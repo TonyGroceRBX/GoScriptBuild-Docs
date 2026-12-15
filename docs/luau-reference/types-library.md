@@ -380,3 +380,7 @@ externtype:writeindexer(): { index: type, result: type }?
 ```
 
 Returns the type for writing to the extern type via indexing, or nil if it doesn't exist.
+
+---
+
+Adapted from the [Luau documentation](https://luau.org/types-library) under the MIT License. See [License](index.md#license).

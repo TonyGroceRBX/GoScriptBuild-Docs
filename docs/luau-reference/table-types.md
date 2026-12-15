@@ -82,4 +82,8 @@ local t = {"Hello", "world!"} -- {[number]: string}
 print(table.concat(t, ", "))
 ```
 
-Luau supports a concise declaration for array-like tables, {T} (for example, {string} is equivalent to {[number]: string}); the more explicit definition of an indexer is still useful when the key isn't a number, or when the table has other fields like { [number]: string, n: number }.
+Luau supports a concise declaration for array-like tables, {T} (for example, {string} is equivalent to {\[number\]: string}); the more explicit definition of an indexer is still useful when the key isn't a number, or when the table has other fields like { \[number\]: string, n: number }.
+
+---
+
+Adapted from the [Luau documentation](https://luau.org/types/tables) under the MIT License. See [License](index.md#license).

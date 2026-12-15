@@ -59,7 +59,7 @@ Used to read the data from the buffer by reinterpreting bytes at the offset as t
 
 Available types:
 
-Function | Type | Range | ---------|------|-------| readi8 | signed 8-bit integer | [-128, 127] readu8 | unsigned 8-bit integer | [0, 255] readi16 | signed 16-bit integer | [-32,768, 32,767] readu16 | unsigned 16-bit integer | [0, 65,535] readi32 | signed 32-bit integer | [-2,147,483,648, 2,147,483,647] readu32 | unsigned 32-bit integer | [0, 4,294,967,295] readf32 | 32-bit floating-point number | Single-precision IEEE 754 number readf64 | 64-bit floating-point number | Double-precision IEEE 754 number
+Function | Type | Range | ---------|------|-------| readi8 | signed 8-bit integer | \[-128, 127\] readu8 | unsigned 8-bit integer | \[0, 255\] readi16 | signed 16-bit integer | \[-32,768, 32,767\] readu16 | unsigned 16-bit integer | \[0, 65,535\] readi32 | signed 32-bit integer | \[-2,147,483,648, 2,147,483,647\] readu32 | unsigned 32-bit integer | \[0, 4,294,967,295\] readf32 | 32-bit floating-point number | Single-precision IEEE 754 number readf64 | 64-bit floating-point number | Double-precision IEEE 754 number
 
 Floating-point numbers are read and written using a format specified by IEEE 754.
 
@@ -112,7 +112,7 @@ buffer.readbits(b: buffer, bitOffset: number, bitCount: number): number
 
 Used to read a range of bitCount bits from the buffer, at specified offset bitOffset, into an unsigned integer.
 
-bitCount must be in [0, 32] range.
+bitCount must be in \[0, 32\] range.
 
 ```luau
 buffer.writebits(b: buffer, bitOffset: number, bitCount: number, value: number): ()
@@ -120,7 +120,7 @@ buffer.writebits(b: buffer, bitOffset: number, bitCount: number, value: number):
 
 Used to write bitCount bits from value into the buffer at specified offset bitOffset.
 
-bitCount must be in [0, 32] range.
+bitCount must be in \[0, 32\] range.
 
 ```luau
 function buffer.copy(target: buffer, targetOffset: number, source: buffer, sourceOffset: number?, count: number?): ()
@@ -141,3 +141,7 @@ function buffer.fill(b: buffer, offset: number, value: number, count: number?): 
 Sets the 'count' bytes in the buffer starting at the specified 'offset' to the 'value'.
 
 If 'count' is 'nil' or is omitted, all bytes from the specified offset until the end of the buffer are set.
+
+---
+
+Adapted from the [Luau documentation](https://luau.org/library) under the MIT License. See [License](index.md#license).

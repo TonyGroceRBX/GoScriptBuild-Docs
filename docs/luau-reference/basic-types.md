@@ -8,6 +8,17 @@ title: Primitives and Simple Types
 
 The Luau VM supports 10 primitive types:
 
+1. nil
+1. string
+1. number
+1. boolean
+1. table
+1. function
+1. thread
+1. userdata
+1. vector
+1. buffer
+
 Most of these can be specified by their name and written directly in type annotations:
 
 ```luau
@@ -231,3 +242,7 @@ local f: false = false -- ok
 ```
 
 This happens all the time, especially through type refinements and is also incredibly useful when you want to enforce program invariants in the type system! See tagged unions for more information.
+
+---
+
+Adapted from the [Luau documentation](https://luau.org/types/basic-types) under the MIT License. See [License](index.md#license).

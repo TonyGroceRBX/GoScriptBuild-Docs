@@ -6,7 +6,7 @@ title: vector Library
 
 ## vector library
 
-This library implements functionality for the vector type in addition to the built-in primitive operator support. Default configuration uses vectors with 3 components (x, y, and z). If the 4-wide mode is enabled by setting the LUA_VECTOR_SIZE VM configuration to 4, vectors get an additional w component.
+This library implements functionality for the vector type in addition to the built-in primitive operator support. Default configuration uses vectors with 3 components (x, y, and z). If the 4-wide mode is enabled by setting the LUA\_VECTOR\_SIZE VM configuration to 4, vectors get an additional w component.
 
 Individual vector components can be accessed using the fields x or X, y or Y, z or Z, and w or W in 4-wide mode. Since vector values are immutable, writes to individual components are not supported.
 
@@ -95,3 +95,7 @@ vector.min(...: vector): vector
 ```
 
 Applies math.min to the corresponding components of the input vectors. Includes the fourth component in 4-wide mode. Equivalent to vector.create(math.min((...).x), math.min((...).y), math.min((...).z), math.min((...).w)).
+
+---
+
+Adapted from the [Luau documentation](https://luau.org/library) under the MIT License. See [License](index.md#license).

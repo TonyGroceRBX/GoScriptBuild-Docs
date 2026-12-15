@@ -1,5 +1,5 @@
 ---
-title: Functions & Function Types
+title: "Functions & Function Types"
 ---
 
 # Functions & Function Types
@@ -58,3 +58,7 @@ end
 print(greetings("Alexander"))          -- ok
 print(greetings({name = "Alexander"})) -- not ok
 ```
+
+---
+
+Adapted from the [Luau documentation](https://luau.org/getting-started) under the MIT License. See [License](index.md#license).

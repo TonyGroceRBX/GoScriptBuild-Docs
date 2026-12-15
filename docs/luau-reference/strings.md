@@ -1,5 +1,5 @@
 ---
-title: Strings & the string Library
+title: "Strings & the string Library"
 ---
 
 # Strings & the string Library
@@ -10,13 +10,13 @@ title: Strings & the string Library
 function string.byte(s: string, f: number?, t: number?): ...number
 ```
 
-Returns the numeric code of every byte in the input string with indices in range [f..t]. f defaults to 1 and t defaults to f, so a two-argument version of this function returns a single number. If the function is called with a single argument and the argument is out of range, the function returns no values.
+Returns the numeric code of every byte in the input string with indices in range \[f..t\]. f defaults to 1 and t defaults to f, so a two-argument version of this function returns a single number. If the function is called with a single argument and the argument is out of range, the function returns no values.
 
 ```luau
 function string.char(args: ...number): string
 ```
 
-Returns the string that contains a byte for every input number; all inputs must be integers in [0..255] range.
+Returns the string that contains a byte for every input number; all inputs must be integers in \[0..255\] range.
 
 ```luau
 function string.find(s: string, p: string, init: number?, plain: boolean?): (number?, number?, ...string)
@@ -38,7 +38,7 @@ Returns a formatted version of the input arguments using a printf-style format s
 - q: expects a string and produces the same string quoted using double quotation marks, with escaped special characters if necessary
 - s: expects a string and produces the same string verbatim
 
-The formats support modifiers -, +, space, # and 0, as well as field width and precision modifiers - with the exception of *.
+The formats support modifiers -, +, space, # and 0, as well as field width and precision modifiers - with the exception of \*.
 
 ```luau
 function string.gmatch(s: string, p: string): <iterator>
@@ -88,7 +88,7 @@ Returns the string with the order of bytes reversed compared to the original. No
 function string.sub(s: string, f: number, t: number?): string
 ```
 
-Returns a substring of the input string with the byte range [f..t]; t defaults to #s, so a two-argument version returns a string suffix.
+Returns a substring of the input string with the byte range \[f..t\]; t defaults to #s, so a two-argument version returns a string suffix.
 
 ```luau
 function string.upper(s: string): string
@@ -106,24 +106,28 @@ Splits the input string using sep as a separator (defaults to ",") and returns t
 function string.pack(f: string, args: ...any): string
 ```
 
-Given a pack format string (https://www.lua.org/manual/5.3/manual.html#6.4.2), encodes all input parameters according to the packing format and returns the resulting string. Note that Luau uses fixed sizes for all types that have platform-dependent size in Lua 5.x: short is 16 bit, long is 64 bit, integer is 32-bit and size_t is 32 bit for the purpose of string packing.
+Given a pack format string (https://www.lua.org/manual/5.3/manual.html#6.4.2), encodes all input parameters according to the packing format and returns the resulting string. Note that Luau uses fixed sizes for all types that have platform-dependent size in Lua 5.x: short is 16 bit, long is 64 bit, integer is 32-bit and size\_t is 32 bit for the purpose of string packing.
 
 ```luau
 function string.packsize(f: string): number
 ```
 
-Given a pack format string (https://www.lua.org/manual/5.3/manual.html#6.4.2), returns the size of the resulting packed representation. The pack format can't use variable-length format specifiers. Note that Luau uses fixed sizes for all types that have platform-dependent size in Lua 5.x: short is 16 bit, long is 64 bit, integer is 32-bit and size_t is 32 bit for the purpose of string packing.
+Given a pack format string (https://www.lua.org/manual/5.3/manual.html#6.4.2), returns the size of the resulting packed representation. The pack format can't use variable-length format specifiers. Note that Luau uses fixed sizes for all types that have platform-dependent size in Lua 5.x: short is 16 bit, long is 64 bit, integer is 32-bit and size\_t is 32 bit for the purpose of string packing.
 
 ```luau
 function string.unpack(f: string, s: string): ...any
 ```
 
-Given a pack format string (https://www.lua.org/manual/5.3/manual.html#6.4.2), decodes the input string according to the packing format and returns all resulting values. Note that Luau uses fixed sizes for all types that have platform-dependent size in Lua 5.x: short is 16 bit, long is 64 bit, integer is 32-bit and size_t is 32 bit for the purpose of string packing.
+Given a pack format string (https://www.lua.org/manual/5.3/manual.html#6.4.2), decodes the input string according to the packing format and returns all resulting values. Note that Luau uses fixed sizes for all types that have platform-dependent size in Lua 5.x: short is 16 bit, long is 64 bit, integer is 32-bit and size\_t is 32 bit for the purpose of string packing.
 
 ## String literals
 
-Luau implements support for hexadecimal (\x), Unicode (\u) and \z escapes for string literals. This syntax follows Lua 5.3 syntax (https://www.lua.org/manual/5.3/manual.html#3.1):
+Luau implements support for hexadecimal (\\x), Unicode (\\u) and \\z escapes for string literals. This syntax follows Lua 5.3 syntax (https://www.lua.org/manual/5.3/manual.html#3.1):
 
-- \xAB inserts a character with the code 0xAB into the string
-- \u{ABC} inserts a UTF8 byte sequence that encodes U+0ABC character into the string (note that braces are mandatory)
-- \z at the end of the line inside a string literal ignores all following whitespace including newlines, which can be helpful for breaking long literals into multiple lines.
+- \\xAB inserts a character with the code 0xAB into the string
+- \\u{ABC} inserts a UTF8 byte sequence that encodes U+0ABC character into the string (note that braces are mandatory)
+- \\z at the end of the line inside a string literal ignores all following whitespace including newlines, which can be helpful for breaking long literals into multiple lines.
+
+---
+
+Adapted from the [Luau documentation](https://luau.org/library) under the MIT License. See [License](index.md#license).

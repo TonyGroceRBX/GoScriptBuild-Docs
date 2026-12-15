@@ -63,3 +63,7 @@ Registers a callback on coroutine co that will be called when co reaches a termi
 - callback("finished", ...results). The coroutine function returned normally. All result values are forwarded to the callback.
 - callback("error", err). The coroutine terminated with an error. The error value is passed as the only additional argument.
 - callback("cancelled"). coroutine.close was called on the coroutine. The coroutine did not complete its work. No extra values are provided.
+
+---
+
+Adapted from the [Luau documentation](https://luau.org/library) under the MIT License. See [License](index.md#license).

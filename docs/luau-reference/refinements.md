@@ -8,6 +8,10 @@ When we check the type of any lvalue (a global, a local, or a property), what we
 
 Here are all the ways you can refine:
 
+1. Truthy test: if x then will refine x to be truthy.
+1. Type guards: if type(x) == "number" then will refine x to be number.
+1. Equality: if x == "hello" then will refine x to be a singleton type "hello".
+
 And they can be composed with many of and/or/not. not, just like ~=, will flip the resulting refinements, that is not x will refine x to be falsy.
 
 The assert(..) function may also be used to refine types instead of if/then.
@@ -81,3 +85,7 @@ assert(type(stringOrNumber) == "string")
 local onlyString: string = stringOrNumber -- ok
 local onlyNumber: number = stringOrNumber -- not ok
 ```
+
+---
+
+Adapted from the [Luau documentation](https://luau.org/types/type-refinements) under the MIT License. See [License](index.md#license).

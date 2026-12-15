@@ -157,3 +157,7 @@ end
 print(returnsMultiple("x", "y", "z")) -- 1, 2, 3
 print(returnsMultiple("x", "y", "z") :: number) -- 1
 ```
+
+---
+
+Adapted from the [Luau documentation](https://luau.org/types) under the MIT License. See [License](index.md#license).

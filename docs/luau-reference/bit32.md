@@ -6,7 +6,7 @@ title: bit32 Library
 
 ## bit32 library
 
-All functions in the bit32 library treat input numbers as 32-bit unsigned integers in [0..4294967295] range. The bit positions start at 0 where 0 corresponds to the least significant bit.
+All functions in the bit32 library treat input numbers as 32-bit unsigned integers in \[0..4294967295\] range. The bit positions start at 0 where 0 corresponds to the least significant bit.
 
 ```luau
 function bit32.arshift(n: number, i: number): number
@@ -60,7 +60,7 @@ Rotates n to the left by i bits (if i is negative, a right rotate is performed i
 function bit32.lshift(n: number, i: number): number
 ```
 
-Shifts n to the left by i bits (if i is negative, a right shift is performed instead). When i is outside of [-31..31] range, returns 0.
+Shifts n to the left by i bits (if i is negative, a right shift is performed instead). When i is outside of \[-31..31\] range, returns 0.
 
 ```luau
 function bit32.replace(n: number, r: number, f: number, w: number?): number
@@ -78,7 +78,7 @@ Rotates n to the right by i bits (if i is negative, a left rotate is performed i
 function bit32.rshift(n: number, i: number): number
 ```
 
-Shifts n to the right by i bits (if i is negative, a left shift is performed instead). When i is outside of [-31..31] range, returns 0.
+Shifts n to the right by i bits (if i is negative, a left shift is performed instead). When i is outside of \[-31..31\] range, returns 0.
 
 ```luau
 function bit32.countlz(n: number): number
@@ -97,3 +97,7 @@ function bit32.byteswap(n: number): number
 ```
 
 Returns n with the order of the bytes swapped.
+
+---
+
+Adapted from the [Luau documentation](https://luau.org/library) under the MIT License. See [License](index.md#license).

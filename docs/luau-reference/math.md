@@ -16,25 +16,25 @@ Returns the absolute value of n. Returns NaN if the input is NaN.
 function math.acos(n: number): number
 ```
 
-Returns the arc cosine of n, expressed in radians. Returns a value in [0, pi] range. Returns NaN if the input is not in [-1, +1] range.
+Returns the arc cosine of n, expressed in radians. Returns a value in \[0, pi\] range. Returns NaN if the input is not in \[-1, +1\] range.
 
 ```luau
 function math.asin(n: number): number
 ```
 
-Returns the arc sine of n, expressed in radians. Returns a value in [-pi/2, +pi/2] range. Returns NaN if the input is not in [-1, +1] range.
+Returns the arc sine of n, expressed in radians. Returns a value in \[-pi/2, +pi/2\] range. Returns NaN if the input is not in \[-1, +1\] range.
 
 ```luau
 function math.atan2(y: number, x: number): number
 ```
 
-Returns the arc tangent of y/x, expressed in radians. The function takes into account the sign of both arguments in order to determine the quadrant. Returns a value in [-pi, pi] range.
+Returns the arc tangent of y/x, expressed in radians. The function takes into account the sign of both arguments in order to determine the quadrant. Returns a value in \[-pi, pi\] range.
 
 ```luau
 function math.atan(n: number): number
 ```
 
-Returns the arc tangent of n, expressed in radians. Returns a value in [-pi/2, pi-2] range.
+Returns the arc tangent of n, expressed in radians. Returns a value in \[-pi/2, pi-2\] range.
 
 ```luau
 function math.ceil(n: number): number
@@ -52,7 +52,7 @@ Returns the hyperbolic cosine of n.
 function math.cos(n: number): number
 ```
 
-Returns the cosine of n, which is an angle in radians. Returns a value in [0, 1] range.
+Returns the cosine of n, which is an angle in radians. Returns a value in \[0, 1\] range.
 
 ```luau
 function math.deg(n: number): number
@@ -82,19 +82,19 @@ Returns the remainder of x modulo y, rounded towards zero. Returns NaN if y is z
 function math.frexp(n: number): (number, number)
 ```
 
-Splits the number into a significand (a number in [-1, +1] range) and binary exponent such that n = s * 2^e, and returns s, e.
+Splits the number into a significand (a number in \[-1, +1\] range) and binary exponent such that n = s \* 2^e, and returns s, e.
 
 ```luau
 function math.ldexp(s: number, e: number): number
 ```
 
-Given the significand and a binary exponent, returns a number s * 2^e.
+Given the significand and a binary exponent, returns a number s \* 2^e.
 
 ```luau
 function math.lerp(a: number, b: number, t: number): number
 ```
 
-Linearly interpolated between number value a and b using factor t, generally returning the result of a + (b - a) * t. When t is exactly 1, the value of b will be returned instead to ensure that when t is on the interval [0, 1], the result of lerp will be on the interval [a, b].
+Linearly interpolated between number value a and b using factor t, generally returning the result of a + (b - a) \* t. When t is exactly 1, the value of b will be returned instead to ensure that when t is on the interval \[0, 1\], the result of lerp will be on the interval \[a, b\].
 
 ```luau
 math.map(x: number, inmin: number, inmax: number, outmin: number, outmax: number): number
@@ -150,7 +150,7 @@ function math.random(n: number): number
 function math.random(min: number, max: number): number
 ```
 
-Returns a random number using the global random number generator. A zero-argument version returns a number in [0, 1] range. A one-argument version returns a number in [1, n] range. A two-argument version returns a number in [min, max] range. The input arguments are truncated to integers, so math.random(1.5) always returns 1.
+Returns a random number using the global random number generator. A zero-argument version returns a number in \[0, 1\] range. A one-argument version returns a number in \[1, n\] range. A two-argument version returns a number in \[min, max\] range. The input arguments are truncated to integers, so math.random(1.5) always returns 1.
 
 ```luau
 function math.randomseed(seed: number)
@@ -168,7 +168,7 @@ Returns a hyperbolic sine of n.
 function math.sin(n: number): number
 ```
 
-Returns the sine of n, which is an angle in radians. Returns a value in [0, 1] range.
+Returns the sine of n, which is an angle in radians. Returns a value in \[0, 1\] range.
 
 ```luau
 function math.sqrt(n: number): number
@@ -192,13 +192,13 @@ Returns the tangent of n, which is an angle in radians.
 function math.noise(x: number, y: number?, z: number?): number
 ```
 
-Returns 3D Perlin noise value for the point (x, y, z) (y and z default to zero if absent). Returns a value in [-1, 1] range.
+Returns 3D Perlin noise value for the point (x, y, z) (y and z default to zero if absent). Returns a value in \[-1, 1\] range.
 
 ```luau
 function math.clamp(n: number, min: number, max: number): number
 ```
 
-Returns n if the number is in [min, max] range; otherwise, returns min when n < min, and max otherwise. If n is NaN, may or may not return NaN. The function errors if min > max.
+Returns n if the number is in \[min, max\] range; otherwise, returns min when n &lt; min, and max otherwise. If n is NaN, may or may not return NaN. The function errors if min > max.
 
 ```luau
 function math.sign(n: number): number
@@ -229,3 +229,7 @@ function math.isfinite(n: number): boolean
 ```
 
 Returns whether n is neither NaN nor an infinity.
+
+---
+
+Adapted from the [Luau documentation](https://luau.org/library) under the MIT License. See [License](index.md#license).

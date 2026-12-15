@@ -107,3 +107,7 @@ PropList ::= TableProp [fieldsep PropList] | TableIndexer {fieldsep TableProp}
 TableType ::= '{' Type '}' | '{' [PropList] '}'
 FunctionType ::= ['<' GenericTypeList '>'] '(' [BoundTypeList] ')' '->' ReturnType
 ```
+
+---
+
+Adapted from the [Luau documentation](https://luau.org/grammar) under the MIT License. See [License](index.md#license).

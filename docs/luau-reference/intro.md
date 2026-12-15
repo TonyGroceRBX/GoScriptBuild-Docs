@@ -4,7 +4,7 @@ title: An introduction to Luau
 
 # An introduction to Luau
 
-Luau is a fast, small, safe, gradually typed embeddable scripting language derived from Lua 5.1. Luau ships as a command line tool for running, analyzing, and linting your Luau scripts, and is also integrated with Roblox Studio. Roblox developers should also visit our Creator Docs Luau Section (https://create.roblox.com/docs/luau).
+Luau is a fast, small, safe, gradually typed embeddable scripting language derived from Lua 5.1. Luau ships as a command line tool for running, analyzing, and linting your Luau scripts, and is also integrated with several game engines. Engine guides in the Docs tab cover the GSB way to do the same work.
 
 To get started with Luau, you can use the luau command line binary to run your code and luau-analyze to run static analysis (including type checking and linting). You can download these from a recent release (https://github.com/luau-lang/luau/releases).
 
@@ -150,3 +150,7 @@ result = ispositive(1)
 ## Conclusions
 
 This has been a brief tour of the basic functionality of Luau, but there's lots more to explore. If you're interested in reading more, check out our main reference pages for syntax and typechecking.
+
+---
+
+Adapted from the [Luau documentation](https://luau.org/getting-started) under the MIT License. See [License](index.md#license).

@@ -63,11 +63,18 @@ end
 
 Both parameters are optional. The resulting warning messages follow this format:
 
+| Attribute | Warning message |
+| --- | --- |
+| @deprecated | Function 'oldApi' is deprecated. |
+| @\[deprecated {reason = "..."}\] | Function 'oldApi' is deprecated. |
+| @\[deprecated {use = "newApi()"}\] | Function 'oldApi' is deprecated, use 'newApi()' instead. |
+| @\[deprecated {use = "newApi()", reason = "..."}\] | Function 'oldApi' is deprecated, use 'newApi()' instead. |
+
 If the deprecated function is a member of a table or class, the warning message uses Member 'class.func' is deprecated instead of Function 'func' is deprecated.
 
 ## Attributes with parameters
 
-The @[name(...)] syntax is used for attributes that accept parameters. Parameters are literal values — nil, booleans, numbers, strings, or table constructors. Multiple attributes can be grouped inside a single @[]:
+The @\[name(...)\] syntax is used for attributes that accept parameters. Parameters are literal values — nil, booleans, numbers, strings, or table constructors. Multiple attributes can be grouped inside a single @\[\]:
 
 ```luau
 @[deprecated {use = "newApi()"}, native]
@@ -76,9 +83,13 @@ local function oldFastApi()
 end
 ```
 
-@attr, @[attr], and @[attr()] are all equivalent. For single-parameter attributes whose argument is a string or table, the parentheses are optional:
+@attr, @\[attr\], and @\[attr()\] are all equivalent. For single-parameter attributes whose argument is a string or table, the parentheses are optional:
 
 ```luau
 @[deprecated {use = "newApi()"}]  -- same as @[deprecated({use = "newApi()"})]
 local function oldApi() end
 ```
+
+---
+
+Adapted from the [Luau documentation](https://luau.org/attributes) under the MIT License. See [License](index.md#license).

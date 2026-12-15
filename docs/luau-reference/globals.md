@@ -151,4 +151,8 @@ Calls function f with parameters args. If the function succeeds, returns true fo
 function unpack<V>(a: {V}, f: number?, t: number?): ...V
 ```
 
-Returns all values of a with indices in [f..t] range. f defaults to 1 and t defaults to #a. Note that this is equivalent to table.unpack.
+Returns all values of a with indices in \[f..t\] range. f defaults to 1 and t defaults to #a. Note that this is equivalent to table.unpack.
+
+---
+
+Adapted from the [Luau documentation](https://luau.org/library) under the MIT License. See [License](index.md#license).

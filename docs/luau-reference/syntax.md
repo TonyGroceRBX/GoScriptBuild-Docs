@@ -27,11 +27,11 @@ The rest of this document documents additional syntax used in Luau.
 
 ## String literals
 
-Luau implements support for hexadecimal (\x), Unicode (\u) and \z escapes for string literals. This syntax follows Lua 5.3 syntax (https://www.lua.org/manual/5.3/manual.html#3.1):
+Luau implements support for hexadecimal (\\x), Unicode (\\u) and \\z escapes for string literals. This syntax follows Lua 5.3 syntax (https://www.lua.org/manual/5.3/manual.html#3.1):
 
-- \xAB inserts a character with the code 0xAB into the string
-- \u{ABC} inserts a UTF8 byte sequence that encodes U+0ABC character into the string (note that braces are mandatory)
-- \z at the end of the line inside a string literal ignores all following whitespace including newlines, which can be helpful for breaking long literals into multiple lines.
+- \\xAB inserts a character with the code 0xAB into the string
+- \\u{ABC} inserts a UTF8 byte sequence that encodes U+0ABC character into the string (note that braces are mandatory)
+- \\z at the end of the line inside a string literal ignores all following whitespace including newlines, which can be helpful for breaking long literals into multiple lines.
 
 ## Number literals
 
@@ -39,7 +39,7 @@ In addition to basic integer and floating-point decimal numbers, Luau supports:
 
 - Hexadecimal integer literals, 0xABC or 0XABC
 - Binary integer literals, 0b01010101 or 0B01010101
-- Decimal separators in all integer literals, using _ for readability: 1_048_576, 0xFFFF_FFFF, 0b_0101_0101
+- Decimal separators in all integer literals, using \_ for readability: 1\_048\_576, 0xFFFF\_FFFF, 0b\_0101\_0101
 
 Note that Luau only has a single number type, a 64-bit IEEE754 double precision number (which can represent integers up to 2^53 exactly), and larger integer literals are stored with precision loss.
 
@@ -76,7 +76,7 @@ until a > 0
 
 ## Compound assignments
 
-Luau supports compound assignments with the following operators: +=, -=, *=, /=, //=, %=, ^=, ..=. Just like regular assignments, compound assignments are statements, not expressions:
+Luau supports compound assignments with the following operators: +=, -=, \*=, /=, //=, %=, ^=, ..=. Just like regular assignments, compound assignments are statements, not expressions:
 
 ```luau
 local a = 5
@@ -329,7 +329,7 @@ print(`The lock combination is {table.concat(combos)}.`)
 --> The lock combination is 27185.
 ```
 
-Inside backtick string literal, \ is used to escape , {, ` itself and a newline:
+Inside backtick string literal, \\ is used to escape , {, \` itself and a newline:
 
 ```luau
 print(`Some example escaping the braces \{like so}`)
@@ -418,3 +418,7 @@ end
 ```
 
 For the full list of available attributes and their parameters, see the Attributes reference.
+
+---
+
+Adapted from the [Luau documentation](https://luau.org/syntax) under the MIT License. See [License](index.md#license).

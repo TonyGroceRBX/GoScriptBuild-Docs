@@ -16,7 +16,7 @@ By default, variables in Luau are global (this is inherited from Lua 5.x and can
 
 ```luau
 --!hidden mode=nocheck
-local displayName = "Roblox"
+local displayName = "GSB"
 
 -- Unknown global 'displaName'
 print(displaName)
@@ -28,7 +28,7 @@ Users should also note that this lint is separate from Luau's type system and is
 
 ## DeprecatedGlobal (2)
 
-Some global names exist for compatibility but their use is discouraged. This mostly affects globals introduced by Roblox, and since they can have problematic behavior or can break in the future, this warning highlights their uses:
+Some global names exist for compatibility but their use is discouraged. This mostly affects globals introduced by the host environment, and since they can have problematic behavior or can break in the future, this warning highlights their uses:
 
 ```luau
 --!hidden mode=nocheck
@@ -94,7 +94,7 @@ math.min(2, 3)))
 
 ## LocalUnused (7)
 
-This warning is one of the few warnings that highlight unused variables. Local variable declarations that aren't used may indicate a bug in the code (for example, there could be a typo in the code that uses the wrong variable) or redundant code that is no longer necessary (for example, calling a function to get its result and never using this result). This warning warns about locals that aren't used; if the locals are not used intentionally they can be prefixed with _ to silence the warning:
+This warning is one of the few warnings that highlight unused variables. Local variable declarations that aren't used may indicate a bug in the code (for example, there could be a typo in the code that uses the wrong variable) or redundant code that is no longer necessary (for example, calling a function to get its result and never using this result). This warning warns about locals that aren't used; if the locals are not used intentionally they can be prefixed with \_ to silence the warning:
 
 ```luau
 --!hidden mode=nocheck
@@ -141,7 +141,7 @@ math = {}
 
 ## PlaceholderRead (11)
 
-_ variable name is commonly used as a placeholder to discard function results. The linter follows this convention and doesn't warn about the use of _ in various cases where a different name would cause a warning otherwise. To make sure the placeholder is only used to write values to it, this warning detects the cases where it's read instead:
+\_ variable name is commonly used as a placeholder to discard function results. The linter follows this convention and doesn't warn about the use of \_ in various cases where a different name would cause a warning otherwise. To make sure the placeholder is only used to write values to it, this warning detects the cases where it's read instead:
 
 ```luau
 local _ = 5
@@ -167,7 +167,7 @@ end
 
 ## UnknownType (13)
 
-Luau provides several functions to get the value type as a string (type, typeof), and some Roblox APIs expose class names through string arguments (Instance.new). This warning detects incorrect use of the type names by checking the string literals used in type comparisons and function calls.
+Luau provides several functions to get the value type as a string (type, typeof), and some host APIs expose class names through string arguments (Instance.new). This warning detects incorrect use of the type names by checking the string literals used in type comparisons and function calls.
 
 ```luau
 --!hidden mode=nocheck
@@ -217,7 +217,7 @@ end
 
 ## DuplicateLocal (17)
 
-Luau syntax allows using the same name for different parameters of a function as well as different local variables declared in the same statement. This is error prone, even if it's occasionally useful, so a warning is emitted in cases like this, unless the duplicate name is the placeholder _:
+Luau syntax allows using the same name for different parameters of a function as well as different local variables declared in the same statement. This is error prone, even if it's occasionally useful, so a warning is emitted in cases like this, unless the duplicate name is the placeholder \_:
 
 ```luau
 --!hidden mode=nocheck
@@ -386,3 +386,7 @@ end
 if 1 <= x <= 3 then
 end
 ```
+
+---
+
+Adapted from the [Luau documentation](https://luau.org/lint) under the MIT License. See [License](index.md#license).

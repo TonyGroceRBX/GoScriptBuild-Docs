@@ -49,3 +49,7 @@ In addition to the types library, type functions have access to:
 - bit32 library
 - utf8 library
 - buffer library
+
+---
+
+Adapted from the [Luau documentation](https://luau.org/types/type-functions) under the MIT License. See [License](index.md#license).

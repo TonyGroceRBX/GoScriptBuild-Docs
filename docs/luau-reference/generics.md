@@ -79,7 +79,7 @@ end
 
 ## Generic type instantiation
 
-By default, Luau will infer the type arguments when calling a generic function. You can also provide them explicitly using the syntax func<>(...). This is called generic type instantiation or just type instantiation. For example,
+By default, Luau will infer the type arguments when calling a generic function. You can also provide them explicitly using the syntax func&lt;>(...). This is called generic type instantiation or just type instantiation. For example,
 
 ```luau
 local function identity<T>(x: T): T
@@ -113,3 +113,7 @@ end
 local x, y = swap<<number, string>>(1, "hello")
 -- x: string, y: number
 ```
+
+---
+
+Adapted from the [Luau documentation](https://luau.org/types/generics) under the MIT License. See [License](index.md#license).

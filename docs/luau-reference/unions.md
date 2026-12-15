@@ -87,4 +87,8 @@ local r4: string = f(12345) -- ok
 
 Note: it's impossible to create an intersection type of some primitive types, e.g. string & number, or string & boolean, or other variations thereof.
 
-Note: Luau still does not support user-defined overloaded functions. Some Roblox and Lua 5.1 functions have different function signatures, so they inherently require overloaded functions.
+Note: Luau still does not support user-defined overloaded functions. Some host and Lua 5.1 functions have different function signatures, so they inherently require overloaded functions.
+
+---
+
+Adapted from the [Luau documentation](https://luau.org/types/unions-and-intersections) under the MIT License. See [License](index.md#license).

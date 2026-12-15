@@ -10,7 +10,7 @@ title: table Library
 function table.concat(a: {string}, sep: string?, f: number?, t: number?): string
 ```
 
-Concatenate all elements of a with indices in range [f..t] together, using sep as a separator if present. f defaults to 1 and t defaults to #a.
+Concatenate all elements of a with indices in range \[f..t\] together, using sep as a separator if present. f defaults to 1 and t defaults to #a.
 
 ```luau
 function table.foreach<K, V, R>(t: { [K]: V }, f: (K, V) -> R?): R?
@@ -22,7 +22,7 @@ Iterates over all elements of the table in unspecified order; for each key-value
 function table.foreachi<V, R>(t: {V}, f: (number, V) -> R?): R?
 ```
 
-Iterates over numeric keys of the table in [1..#t] range in order; for each key-value pair, calls f and returns the result of f if it's non-nil. If all invocations of f returned nil, returns no values. This function has been deprecated and is not recommended for use in new code; use for loop instead.
+Iterates over numeric keys of the table in \[1..#t\] range in order; for each key-value pair, calls f and returns the result of f if it's non-nil. If all invocations of f returned nil, returns no values. This function has been deprecated and is not recommended for use in new code; use for loop instead.
 
 ```luau
 function table.getn<V>(t: {V}): number
@@ -41,13 +41,13 @@ function table.insert<V>(t: {V}, v: V)
 function table.insert<V>(t: {V}, i: number, v: V)
 ```
 
-When using a two-argument version, appends the value to the array portion of the table (equivalent to t[#t+1] = v). When using a three-argument version, inserts the value at index i and shifts values at indices after that by 1. i should be in [1..#t] range.
+When using a two-argument version, appends the value to the array portion of the table (equivalent to t\[#t+1\] = v). When using a three-argument version, inserts the value at index i and shifts values at indices after that by 1. i should be in \[1..#t\] range.
 
 ```luau
 function table.remove<V>(t: {V}, i: number?): V?
 ```
 
-Removes element i from the table and shifts values at indices after that by 1. If i is not specified, removes the last element of the table. i should be in [1..#t] range. Returns the value of the removed element, or nil if no element was removed (e.g. table was empty).
+Removes element i from the table and shifts values at indices after that by 1. If i is not specified, removes the last element of the table. i should be in \[1..#t\] range. Returns the value of the removed element, or nil if no element was removed (e.g. table was empty).
 
 ```luau
 function table.sort<V>(t: {V}, f: ((V, V) -> boolean)?)
@@ -65,19 +65,19 @@ Returns a table that consists of all input arguments as array elements, and n fi
 function table.unpack<V>(a: {V}, f: number?, t: number?): ...V
 ```
 
-Returns all values of a with indices in [f..t] range. f defaults to 1 and t defaults to #a. Note that if you want to unpack varargs packed with table.pack you have to specify the index fields because table.unpack doesn't automatically use the n field that table.pack creates. Example usage for packed varargs: table.unpack(args, 1, args.n)
+Returns all values of a with indices in \[f..t\] range. f defaults to 1 and t defaults to #a. Note that if you want to unpack varargs packed with table.pack you have to specify the index fields because table.unpack doesn't automatically use the n field that table.pack creates. Example usage for packed varargs: table.unpack(args, 1, args.n)
 
 ```luau
 function table.move<V>(a: {V}, f: number, t: number, d: number, tt: {V}?)
 ```
 
-Copies elements in range [f..t] from table a to table tt if specified and a otherwise, starting from the index d.
+Copies elements in range \[f..t\] from table a to table tt if specified and a otherwise, starting from the index d.
 
 ```luau
 function table.create<V>(n: number, v: V?): {V}
 ```
 
-Creates a table with n elements; all of them (range [1..n]) are set to v. When v is nil or omitted, the returned table is empty but has preallocated space for n elements which can make subsequent insertions faster. Note that preallocation is only performed for the array portion of the table - using table.create on dictionaries is counter-productive.
+Creates a table with n elements; all of them (range \[1..n\]) are set to v. When v is nil or omitted, the returned table is empty but has preallocated space for n elements which can make subsequent insertions faster. Note that preallocation is only performed for the array portion of the table - using table.create on dictionaries is counter-productive.
 
 ```luau
 function table.find<V>(t: {V}, v: V, init: number?): number?
@@ -108,3 +108,7 @@ function table.clone(t: table): table
 ```
 
 Returns a copy of the input table that has the same metatable, same keys and values, and is not frozen even if t was. The copy is shallow: implementing a deep recursive copy automatically is challenging, and often only certain keys need to be cloned recursively which can be done after the initial clone by modifying the resulting table.
+
+---
+
+Adapted from the [Luau documentation](https://luau.org/library) under the MIT License. See [License](index.md#license).
