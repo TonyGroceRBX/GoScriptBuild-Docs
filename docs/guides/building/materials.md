@@ -20,7 +20,7 @@ The part's color tints the texture, so one texture works for many colors.
 
 ```lua
 part.Material = Enums.PartMaterial.Grass
-part.MaterialVariant = "bush-hedge-3" -- one of Grass's textures; "" is the default
+part.MaterialVariant = "grass005" -- one of Grass's textures; "" is the default
 ```
 
 To find a texture's id, brush it onto a part and read **MaterialVariant** in Properties.
@@ -29,7 +29,6 @@ texture when the id is empty or does not belong to its material.
 
 ## Where the textures come from
 
-All textures are CC0 (public domain): realistic textures from
-[ambientCG](https://ambientcg.com) and the
-[Texture Pack by Lynocs](https://lynocs.itch.io/texture-pack). Textures are placed with a little
-random offset, so large surfaces do not show repeating rows.
+All textures are realistic CC0 (public domain) textures from [ambientCG](https://ambientcg.com).
+Terrain uses the same textures at the same size, so a Grass part matches grass terrain.
+Textures are placed with a little random offset, so large surfaces do not show repeating rows.
