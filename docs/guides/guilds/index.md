@@ -11,3 +11,4 @@ Topics in this section:
 - [Link a Game Server/Team to a Website Guild](tut-guild-link-server.md)
 - [Guild Allies & Enemies in Gameplay](tut-guild-allies.md)
 - [Roster Sync & Moderation Workflow](tut-guild-sync.md)
+- [Battles, Events, Divisions & Guild Teams](tut-guild-battles.md)

@@ -4,6 +4,12 @@ title: Guild Allies & Enemies in Gameplay
 
 # Guild Allies & Enemies in Gameplay
 
+!!! tip
+
+    Teams now have built-in guild settings and scripts have guild calls (`player:IsInGuild`,
+    `Teams:GetGuildEnemiesAsync` and more). See [Battles, Events, Divisions & Guild Teams](tut-guild-battles.md)
+    before building it by hand.
+
 Use website guild ally/enemy relations to drive in-game diplomacy: friendly-fire rules, team diplomacy, and scoreboard labels.
 
 ## Fetch ally/enemy data

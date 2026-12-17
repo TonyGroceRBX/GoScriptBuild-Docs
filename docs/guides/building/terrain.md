@@ -7,25 +7,95 @@ title: Terrain
 Terrain is ground you sculpt and paint in the Creator: hills, valleys, paths and riverbeds that
 players walk on, with footstep sounds that match the texture under their feet.
 
+## Start with flat terrain
+
+In **New world**, pick the **Flat Terrain** template. It starts with a 512 × 512 stud grass field
+instead of a baseplate, ready to sculpt.
+
 ## Make terrain
 
 1. Click **Terrain** in the ribbon. The Terrain panel opens in the corner of the 3D view.
 2. Pick a tool and drag with the left mouse button:
     - **Raise** builds up hills. **Lower** digs down.
-    - **Smooth** softens bumps and edges. **Flatten** levels the ground to where you start.
+    - **Smooth** softens bumps and edges.
+    - **Flatten** levels the ground to where you start. Turn on **Plane lock** and type a height
+      to flatten everything to that exact height instead.
+    - **Grow** widens hills and ridges outward. **Erode** wears their edges away.
     - **Paint** colors existing ground with the chosen texture.
+    - **Replace** repaints only one texture: pick the texture to replace in **Replace**, and the new
+      one in the swatches. Other textures under the brush stay as they are.
 3. Change **Size** (brush width in studs) and **Strength** (how fast it shapes) with the sliders.
+   Click **Round** to switch to a **Square** brush for straight edges and roads.
 4. Press **Ctrl+Z** to undo a stroke and **Ctrl+Shift+Z** to redo it.
 5. Click **×** on the panel, or pick another tool, to stop editing terrain.
 
 The first stroke in a world adds a **Terrain** object to it. New ground starts just under the
 surface you click and appears only where the brush shapes it, so raising a hill on a baseplate
-makes just the hill.
+makes just the hill. Grow, Erode, Replace and Plane lock change ground that already exists.
+
+## Generate terrain
+
+Click **Generate terrain...** in the Terrain panel:
+
+| Setting | What it does |
+|---|---|
+| Land | Flat, Hills, Mountains, Dunes, Islands or Canyons |
+| Size | Regions per side (1–8); each region is 256 × 256 studs |
+| Seed | The same seed always makes the same land; change it for a new one |
+| Height | Taller or flatter land (0.25× to 4×) |
+| Ground at | The height of the land's base |
+| Paint grass, rock, sand and snow | Grass on flat ground, rock on slopes, sand low down, snow on peaks. Turn it off to use one **Texture** everywhere |
+
+Generating replaces the world's terrain. **Ctrl+Z** brings the old terrain back.
+
+## Sea level
+
+Click **Sea level...**, set **Water top** (and **Depth** if you like) and press **Fill with water**.
+A [Water](water.md) box named **Sea** fills the terrain's area up to that height, so every valley
+under it becomes a lake. Run it again to move the sea; **Ctrl+Z** undoes it.
 
 ## Textures
 
-Grass, Dirt, Rock, Sand, Snow, Mud, Forest floor and Cobblestone. Each one has its own footstep
-sound.
+24 textures, each with its own footstep sound:
+
+- Ground: Grass, Dirt, Rock, Sand, Snow, Mud, Forest floor, Cobblestone, Ice, Sandstone
+- Built: Brick, Concrete, Marble, Planks, Plywood, Wood
+- Metal: Metal, Metal grid, Metal plate, Rusty iron
+- Other: Fabric, Plastic, Smooth plastic, Neon
+
+The textures match the part [Materials](materials.md), so a brick path lines up with brick parts.
+
+## Change terrain from scripts
+
+Server scripts can read and shape terrain while the world runs (craters, building plots, mining):
+
+```lua
+local terrain = Environment:FindChild("Terrain")
+
+-- Read (x, z)
+local height = terrain:GetHeightAt(10, 20)      -- ground height there
+local hasGround = terrain:HasGroundAt(10, 20)
+local material = terrain:GetMaterialAt(10, 20)  -- e.g. "Grass"
+local all = terrain:GetMaterials()              -- every texture name
+
+-- Shape (center, radius in studs, then amount, height or strength)
+local spot = Vector3.New(0, 0, 0)
+terrain:RaiseAt(spot, 12, 4)      -- negative amount digs
+terrain:FlattenAt(spot, 12, 5)    -- level to height 5
+terrain:GrowAt(spot, 12, 1)
+terrain:ErodeAt(spot, 12, 1)
+terrain:PaintAt(spot, 8, "Sand")
+
+-- Make new land: "Flat", "Hills", "Mountains", "Dunes", "Islands" or "Canyons"
+terrain:Generate("Islands", 2, 1234)
+```
+
+Limits keep a script from slowing the server down:
+
+- Shaping and painting only work in server scripts.
+- Radius and amount are at most 64 studs; at most 30 edits a second.
+- `Generate` runs at most once every 30 seconds, up to 4 × 4 regions.
+- Players see script changes within about 5 seconds.
 
 ## Limits
 
