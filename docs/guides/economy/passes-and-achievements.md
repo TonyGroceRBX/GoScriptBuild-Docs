@@ -26,7 +26,7 @@ A world can have up to 50 passes and 50 achievements. Each one shows its ID in a
 
 Passes follow the same rules as shop items:
 
-- You get your usual creator share of each sale (more with a Builders Pass).
+- You get your usual creator share of each sale (more with a Creator Pass).
 - You and the people who manage your world own every pass of that world for free, for testing.
 - Staff get passes free, and those do not pay you.
 

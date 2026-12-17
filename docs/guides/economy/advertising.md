@@ -17,7 +17,7 @@ You can advertise one of your own worlds or shop assets with a small banner. Ads
 ## Impressions and rates
 
 - 1 GSB Coin buys 10 impressions. 1 GSB Buck buys 100 impressions.
-- Builders Pass members get bonus impressions added to a new campaign.
+- Creator Pass members get bonus impressions added to a new campaign.
 - The serve endpoint books one impression when the card is shown. The card is reused for the rest of the session, so a page reload does not spend another impression.
 - Clicks are counted separately. The Advertise panel shows impressions served, impressions purchased and clicks for each campaign.
 - Pause, resume or stop a campaign from the panel. The spend is deducted when the campaign starts; stopping does not refund it.
