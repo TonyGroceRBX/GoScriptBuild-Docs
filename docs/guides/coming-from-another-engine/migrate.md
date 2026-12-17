@@ -224,7 +224,7 @@ end)
 - The Explorer shows the world tree. Environment is the workspace.
 - The Properties panel edits the selected object. The same names work in code.
 - Linked models replace the other engine packages: drop a model in a File Browser folder, then use Edit Model and Save Model.
-- The Toolbox reads the website library, so models, meshes, images, sounds, animations, shirts, pants and hats go from the site into the world.
+- The Toolbox reads the website library, so models, meshes, decals, sounds, animations, shirts, pants and hats go from the site into the world.
 - Terrain, unions and mesh parts do not exist. Build from parts and models.
 
 ## Clothing is our own map

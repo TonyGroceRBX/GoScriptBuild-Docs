@@ -8,10 +8,15 @@ Studio lets you publish worlds and catalog assets. Every upload is gzip-compress
 
 ## Accepted files per type
 
-- shirt, pants, face: .png only
-- hat, model, mesh: .glb, .gltf or .obj, or a .gsbpacked model from the Creator
+- shirt, pants, face, decal: .png only
+- hat: .glb, .gltf or .obj, or a .gsbpacked model from the Creator
+- model: a .gsbpacked model from the Creator
+- mesh: .glb, .gltf or .obj
+- script: .luau or .lua
 - audio: .mp3, .ogg or .wav
 - gsbanim: .json or .gsbanim
+
+Faces and decals are different types. A face is worn on the front of an avatar's head. A decal is an image for part surfaces in your worlds, such as signs, logos and posters. In the Creator, decals are in the Toolbox's Decals tab; faces are not listed there.
 
 Uploads are rejected if the file extension does not match the chosen asset type or if the file contents are not the right format (for example, a renamed .txt posing as a .png). Set a price in GSB Coins, or leave it blank to keep the asset unlisted.
 
