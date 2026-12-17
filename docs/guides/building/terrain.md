@@ -65,6 +65,22 @@ under it becomes a lake. Run it again to move the sea; **Ctrl+Z** undoes it.
 
 The textures match the part [Materials](materials.md), so a brick path lines up with brick parts.
 
+## Your own images
+
+Terrain can also be painted with up to 8 of your own pictures:
+
+1. On the website, upload the picture as a **Decal** in **Create**. Moderators check it like any decal.
+2. When it is approved, open its shop page and copy the number at the end of the address: that is the decal ID.
+3. In the Terrain tool, click **Add image...**, type the ID and click **Add**. The picture appears under **Custom images**; click it and paint.
+
+The pictures are called Custom 1 to Custom 8, in the order you added them. To remove one, edit the list in the Terrain's **CustomImages** property (for example `1234, 5678`).
+
+!!! note
+
+    A terrain with custom images uses uncompressed textures on every player's device: about 70 to 80 MB more video memory. Worlds without custom images are not affected. Use them where they matter, such as a team logo field or a painted road.
+
+Scripts can set the list too: `terrain.CustomImages = "1234, 5678"`.
+
 ## Change terrain from scripts
 
 Server scripts can read and shape terrain while the world runs (craters, building plots, mining):
@@ -76,7 +92,7 @@ local terrain = Environment:FindChild("Terrain")
 local height = terrain:GetHeightAt(10, 20)      -- ground height there
 local hasGround = terrain:HasGroundAt(10, 20)
 local material = terrain:GetMaterialAt(10, 20)  -- e.g. "Grass"
-local all = terrain:GetMaterials()              -- every texture name
+local all = terrain:GetMaterials()              -- every texture name, then "Custom 1"... for your images
 
 -- Shape (center, radius in studs, then amount, height or strength)
 local spot = Vector3.New(0, 0, 0)
@@ -85,6 +101,7 @@ terrain:FlattenAt(spot, 12, 5)    -- level to height 5
 terrain:GrowAt(spot, 12, 1)
 terrain:ErodeAt(spot, 12, 1)
 terrain:PaintAt(spot, 8, "Sand")
+terrain:PaintAt(spot, 4, "Custom 1") -- your first custom image
 
 -- Make new land: "Flat", "Hills", "Mountains", "Dunes", "Islands" or "Canyons"
 terrain:Generate("Islands", 2, 1234)
