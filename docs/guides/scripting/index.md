@@ -9,6 +9,8 @@ Topics in this section:
 - [Your First Script](script.md)
 - [Client vs Server](clientserver.md)
 - [Client-Server Communication](network.md)
+- [Waiting and Running Code Later](timing.md)
+- [Fixing Script Errors](errors.md)
 - [Handling Input](input.md)
 - [Tweening](tween.md)
 - [Tags](tags.md)
