@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://docs.goscriptbuild.com/sitemap.xml
+Sitemap: https://tonygrocerbx.github.io/GoScriptBuild-Docs/sitemap.xml

@@ -1,7 +1,7 @@
 site_name: GoScriptBuild Documentation
 site_description: Guides, tutorials and the Luau scripting reference for GoScriptBuild, the free platform to build, script and play 3D multiplayer worlds.
 copyright: Copyright &copy; 2024 - 2026 GoScriptBuild
-site_url: https://docs.goscriptbuild.com
+site_url: https://tonygrocerbx.github.io/GoScriptBuild-Docs/
 repo_url: https://github.com/TonyGroceRBX/Go.Script.Build
 repo_name: TonyGroceRBX/Go.Script.Build
 edit_uri: https://github.com/TonyGroceRBX/GoScriptBuild-Docs/

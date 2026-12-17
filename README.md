@@ -2,7 +2,7 @@
 
 Documentation for GoScriptBuild, mirrored from the documentation published on [goscriptbuild.com](https://goscriptbuild.com) — the website is the single source of truth for guides and the Luau reference (the Creator's script editor also pulls the Luau reference from the website).
 
-Live site: **https://docs.goscriptbuild.com**
+Main docs: **https://goscriptbuild.com/docs** · This copy: **https://tonygrocerbx.github.io/GoScriptBuild-Docs/**
 
 ## Contents
 
