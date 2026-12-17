@@ -4,7 +4,9 @@ title: Water
 
 # Water
 
-**Water** is a box of water players can swim in: lakes, rivers, pools and seas.
+**Water** is a box of water players can swim in: lakes, rivers, pools and seas. Players have to
+swim to stay up, run out of air under water, and can drown. Scripts decide how much of that
+applies to each player.
 
 ## Add water
 
@@ -21,18 +23,131 @@ title: Water
 
 Turned or stretched water boxes work too.
 
+!!! tip
+
+    Put walls or ground around your water. A water box has no sides of its own: a player who
+    swims out of its side falls out of the water.
+
 ## Swimming
 
-Players swim when the water reaches their chest:
+Players swim when the water is deeper than their chest. In shallower water they wade (walk).
 
-- Move with the usual keys. Swimming is a little slower than walking.
-- Hold **Jump** to swim up. Let go and you float gently back up to the surface.
-- Walk forward while looking down to dive, or up to rise.
+- **At the top** the player treads water with the head out (the *Swim Idle* animation) and stays
+  there without pressing anything.
+- **Move** and the player lies flat and swims (the *Swim Forward* animation). Swimming is slower
+  than walking (10 studs a second). **Sprint** swims 1.5 times faster while stamina lasts.
+- **Turning** is slow, as in real water: the body turns gradually and swims in a curve, and speed
+  builds up and glides to a stop.
+- **Under the top nothing holds the player up.** Stop swimming and they sink slowly to the bottom.
+  Hold **Jump** to swim up. Swim forward while looking down to dive, or up to rise; looking straight
+  ahead keeps the depth.
+- **On the bottom** players do not walk: moving swims along the bottom.
+- **Climb out** by swimming up to a dock, a bank, a pool edge or a boat and pressing **Jump**. In
+  open water, Jump at the top just keeps the player treading water; holding Jump on the way up
+  stops at the top instead of throwing the player out of the water.
+- A player who jumps or falls in plunges under and has to swim back up.
 
-Players hear a splash when they jump in and a swim sound while they move. The screen turns blue
+Players hear a splash when they jump in and a swim sound while they swim. The screen turns blue
 while their camera is under water.
 
+## Air and drowning
+
+While a player's head is under water, an **air bar** appears above the stamina bar and runs down.
+
+- Players have 15 seconds of air. Above water it refills 5 seconds of air per second.
+- The bar turns red when less than 30% is left.
+- With no air left, the player loses 10 health every second until they reach the surface or die.
+- Air fills up again when the player respawns.
+
+The server keeps track of air and does the damage, so it works the same for every player.
+
+## Player settings
+
+Every player has these properties. Set them on **PlayerDefaults** (in the Explorer, or from a script)
+to change them for everyone; players get those values when they join and each time they respawn.
+Change them on one **Player** from a server script to change just that player, for example while
+they wear scuba gear.
+
+| Property | Default | What it does |
+|---|---|---|
+| CanSwim | true | Off: the player is too heavy to swim. They sink, walk slowly on the bottom and can still drown |
+| CanDrown | true | Off: no air is used under water and there is no drowning damage (scuba gear, a fish, a god mode) |
+| SwimSpeed | 10 | Swimming speed in studs a second (0 to 1000) |
+| MaxOxygen | 15 | Seconds of air (0 to 3600). 0 means no air at all |
+| Oxygen | 15 | Air left now, in seconds. Set it to give air or take it away (player only) |
+| OxygenRegen | 5 | Seconds of air regained per second above water |
+| DrownDamage | 10 | Health lost each second with no air left |
+
+Read-only, on each player:
+
+| Property | What it tells you |
+|---|---|
+| IsSwimming | The player is swimming now |
+| IsUnderwater | The player's head is under water |
+
 ## Water in scripts
+
+Put these in a **ServerScript** (for example in ScriptService).
+
+Longer breath and gentler drowning for everyone:
+
+```lua
+PlayerDefaults.MaxOxygen = 30
+PlayerDefaults.DrownDamage = 5
+```
+
+Scuba gear: touching the gear part lets the player breathe under water; touching the dry-off part
+takes it away again.
+
+```lua
+local gear = Environment:FindChild("ScubaGear")
+local dryOff = Environment:FindChild("DryOff")
+
+gear.Touched:Connect(function(hit)
+    if hit:IsA("Player") then
+        hit.CanDrown = false
+        hit.Oxygen = hit.MaxOxygen
+    end
+end)
+
+dryOff.Touched:Connect(function(hit)
+    if hit:IsA("Player") then
+        hit.CanDrown = true
+    end
+end)
+```
+
+An air pocket in an underwater cave that fills the player's air:
+
+```lua
+local pocket = Environment:FindChild("AirPocket")
+
+pocket.Touched:Connect(function(hit)
+    if hit:IsA("Player") then
+        hit.Oxygen = hit.MaxOxygen
+    end
+end)
+```
+
+Heavy armor that stops a player swimming, and a faster swimmer:
+
+```lua
+Players.PlayerAdded:Connect(function(player)
+    if player.Name == "Diver" then
+        player.SwimSpeed = 16
+        player.MaxOxygen = 60
+    end
+end)
+
+local armor = Environment:FindChild("HeavyArmor")
+armor.Touched:Connect(function(hit)
+    if hit:IsA("Player") then
+        hit.CanSwim = false
+    end
+end)
+```
+
+Change the water itself, and check who is in it:
 
 ```lua
 local lake = Environment:FindChild("Lake")
@@ -40,7 +155,11 @@ local lake = Environment:FindChild("Lake")
 lake.Color = Color.New(0.1, 0.5, 0.3)  -- a green swamp
 lake.Swimmable = false                 -- frozen over
 
-if lake:IsPointInWater(player.Position) then
-    print(player.Name .. " is in the lake")
+for _, player in ipairs(Players:GetPlayers()) do
+    if player.IsUnderwater then
+        print(player.Name .. " is under water with " .. math.floor(player.Oxygen) .. " seconds of air")
+    elseif lake:IsPointInWater(player.Position) then
+        print(player.Name .. " is in the lake")
+    end
 end
 ```
