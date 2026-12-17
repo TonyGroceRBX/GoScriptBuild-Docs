@@ -18,7 +18,7 @@ GSB creators publish places to the website (POST /api/creator/publish). The list
 
 ## Custom: game-event webhook endpoint
 
-To send match results, killfeed summaries, or raid events from your server to your own website, add a Cloudflare Function in /home/tony/gsb-web/functions/api/ and call it from your server.
+To send match results, killfeed summaries, or raid events from your server to your own website, add an endpoint to your own website (for example a Cloudflare Pages Function in your site's `functions/api/` folder) and call it from your server.
 
 ```lua
 -- Example new endpoint: functions/api/webhook/game-event.ts
