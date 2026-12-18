@@ -34,7 +34,18 @@ templates as before.
 Every character can be male or female, and slim, normal or chubby. Both body types share every
 animation. Shirts, pants and hats fit all six bodies.
 
-To change the body from a script, put a `BodyShape` inside the character:
+Every NPC has two settings in the Creator's Properties panel: **BodyType** (Male or Female) and
+**BodyBuild** (Slim, Normal or Chubby). Scripts can set them too:
+
+```lua
+npc.BodyType = Enums.BodyType.Female
+npc.BodyBuild = Enums.BodyBuild.Slim
+```
+
+Wider bodies hold their hanging arms a little further out, so the arms do not go into the body.
+
+To choose the body for one character from a script, you can also put a `BodyShape` inside the
+character. It takes the place of the NPC's settings:
 
 ```lua
 local shape = Instance.New("BodyShape", npc.Character)
