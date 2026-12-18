@@ -6,6 +6,28 @@ title: Tutorial: Fighting
 
 A Fighting game is skill-based combat with hitboxes, cooldowns, and loadouts. Core loop: pick a loadout → enter match → land hits → reduce opponent health → win by KO or time.
 
+## Start from the Clash Ring template
+
+The quickest start is the **Clash Ring** template in the Creator's new-world list. It is a finished
+1v1 fighting game you can publish as it is or change:
+
+- Best of three 60-second rounds in a roped ring, with health bars, a power meter, a timer and
+  round markers.
+- Moves: **J** or left click jab, **K** kick, **L** uppercut, hold **F** to block (a blocked hit
+  does a fifth of its damage), **Q** fire burst when your power meter is full. Three or more hits
+  in a row are a combo and hit a little harder.
+- The winner stays in the ring and the next player in line fights them. Everyone else watches from
+  the stands.
+- Every player has a level from 1 to 10 that rises when they win and falls when they lose. A player
+  on their own fights a sparring bot of their own level, so the bot gets better as they do. Levels
+  are saved in the player's datastore when the server has one.
+- The server decides every hit; a player's game only sends which key was pressed (see the steps
+  below for why).
+
+The rules are in `ScriptService.FightRules` and the screen in `Environment.FightScreen`. The numbers
+at the top of `FightRules` (round time, damage, range and cooldown of each move) are the easiest
+things to change.
+
 ## Required objects in Explorer
 
 - Environment: fighting stage/arena.
