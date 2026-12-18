@@ -10,3 +10,4 @@ Topics in this section:
 - [The Creator](creator.md)
 - [Team Create](team-create.md)
 - [Versions and updates](versions.md)
+- [Graphics settings](graphics.md)
