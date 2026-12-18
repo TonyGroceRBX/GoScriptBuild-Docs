@@ -17,7 +17,9 @@ start from.
    front wheels. **Drive** is on by default; turn it off on the front wheels for rear-wheel drive.
 
 A player who sits in the seat drives with the movement keys: forward and back for throttle and
-brakes, left and right to steer. The car stops by itself when no one drives it.
+brakes, left and right to steer. The car stops by itself when no one drives it. Once it has
+stopped with no throttle, its wheels hold it where it is, like a parking brake, until someone
+drives it or something hits it hard enough to push it faster than a walk.
 
 ### VehicleSeat
 
@@ -58,7 +60,8 @@ Holes, flooding and sinking are on the [Physics](physics.md) page.
 ## A plane
 
 Use a **PlaneSeat** in place of a VehicleSeat. The plane needs speed on the ground to take off,
-then flies with the stick:
+then flies with the stick. Its engine pulls it, not its wheels: the wheels roll freely while the
+throttle is up, and hold the plane still once it has stopped with the throttle off.
 
 | Key | What it does |
 |---|---|
