@@ -17,3 +17,4 @@ Topics in this section:
 - [Saving Data (Datastores)](datastores.md)
 - [JSON](json.md)
 - [Making a Tool](tools.md)
+- [Bullets and Penetration](bullets.md)

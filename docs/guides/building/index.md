@@ -9,4 +9,6 @@ Topics in this section:
 - [Reusable (Linked) Models](models.md)
 - [Terrain](terrain.md)
 - [Water](water.md)
+- [Physics: Floating, Welds and Explosions](physics.md)
+- [Cars, Boats and Planes](vehicles.md)
 - [Materials](materials.md)

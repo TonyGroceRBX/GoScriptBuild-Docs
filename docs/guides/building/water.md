@@ -77,6 +77,7 @@ they wear scuba gear.
 | Oxygen | 15 | Air left now, in seconds. Set it to give air or take it away (player only) |
 | OxygenRegen | 5 | Seconds of air regained per second above water |
 | DrownDamage | 10 | Health lost each second with no air left |
+| CarryWeight | 0 | Kilograms of gear carried in water. Up to about 10 swims nearly as normal; more slows swimming and makes treading water harder; from 25 (a soldier's full kit) the player cannot swim up and sinks |
 
 Read-only, on each player:
 

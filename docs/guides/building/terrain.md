@@ -114,6 +114,36 @@ Limits keep a script from slowing the server down:
 - `Generate` runs at most once every 30 seconds, up to 4 × 4 regions.
 - Players see script changes within about 5 seconds.
 
+## Move, copy and paste ground
+
+In the Terrain tool, pick **Region** and drag to select ground. Then:
+
+- **Copy**, **Cut**, **Paste** (click the ground to put it there) and **Delete**.
+- **Turn** a quarter turn clockwise.
+- **Move by** a number of studs across and up, or **Size** it to a percentage of its width, height
+  and length.
+- **Join with ground**: moved and pasted ground joins the ground where it lands; the higher ground
+  wins and the edges blend in. Off, it replaces that ground.
+
+Scripts do the same on the server:
+
+```lua
+local a, b = Vector3.New(-50, 0, -50), Vector3.New(50, 0, 50)
+local hill = terrain:CopyRegion(a, b)            -- at most 512 studs on a side
+print(hill.Position, hill.Size, hill.HasGround)
+terrain:PasteRegion(hill:Turn(1), Vector3.New(200, 0, 0))   -- joins the ground there
+terrain:PasteRegion(hill:Resize(Vector3.New(2, 1.5, 2)), Vector3.New(-200, 0, 0), false)  -- replaces
+terrain:MoveRegion(a, b, Vector3.New(0, 10, 0))
+terrain:ResizeRegion(a, b, Vector3.New(1, 2, 1))
+terrain:TurnRegion(a, b, -1)
+terrain:ClearRegion(a, b)                        -- leaves a gap
+```
+
+Big edits use more of the 30-edits-a-second budget: a 512-stud area counts as 17.
+
+Explosions can dig craters and scorch the ground (see [Physics](physics.md)), and bullets go
+into and through the ground (see [Bullets and Penetration](../scripting/bullets.md)).
+
 ## Limits
 
 A world holds up to 64 terrain regions of 256 × 256 studs, from -4096 to 4096 studs on each axis.
