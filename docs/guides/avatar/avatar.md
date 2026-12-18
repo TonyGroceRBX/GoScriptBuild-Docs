@@ -26,6 +26,14 @@ The GSB character has human proportions with a slightly stylised, sturdy look:
 - Feet that bend at the ankle and the toes, so they roll while walking and running.
 - Arms and legs that bend at the shoulders, elbows, hips and knees without gaps.
 
+The head follows where the player looks, like a person's: when you turn the camera, the neck and
+head turn toward the same direction (up to 70 degrees to each side, 40 down and 30 up) and ease there
+smoothly. Everyone in the server sees it. When the camera looks back at the character, the head looks
+ahead again. It works with the follow camera; a scripted or free camera leaves the head ahead. Turn
+it off for a player with `player.UseHeadTurning = false`, or for everyone with
+`PlayerDefaults.UseHeadTurning`. Scripts can read where a player's head looks from
+`player.HeadLook` (X: degrees to the left, Y: degrees up).
+
 The character is 2.075 model units tall (about 7.3 studs in a world). Shirts and pants use the same
 templates as before.
 
