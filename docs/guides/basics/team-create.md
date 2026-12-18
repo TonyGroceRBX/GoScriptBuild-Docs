@@ -62,6 +62,12 @@ Everyone in a session needs the same Creator version.
 If two people change the same property at the same moment, everyone ends up with the same value:
 the one the host received last.
 
+## Seeing each other
+
+Everyone else in the session shows up in your 3D view as a coloured head with their name. The
+dark visor faces the way their camera looks. Whatever they have selected gets a box in their
+colour. Only you see these: nothing is added to the world.
+
 ## Scripts: one editor at a time
 
 The first person to save a script holds it. While they keep working on it (and for 90 seconds
