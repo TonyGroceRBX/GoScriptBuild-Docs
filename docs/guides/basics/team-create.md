@@ -40,6 +40,9 @@ The host's Creator listens on UDP port **24222** (you can change it before you s
    You can also type them.
 4. Press **Join**.
 
+Clicking the invite link also works: the Creator opens on the **Join** tab with everything filled
+in. It connects only when you press **Join**.
+
 The Creator downloads the project and opens it. Your copy is saved in the Creator's data
 folder, under `TeamCreate`; the window shows the exact folder. When the session ends, the copy
 stays there and you can open it like any project.
