@@ -233,6 +233,56 @@ while true do
 end
 ```
 
+## Moving parts
+
+Put a **MovingPart** inside a part of a vehicle to make that part move: propellers spin, flaps and
+rudders tilt, landing gear folds, ramps open and sails swing to the wind. Parts inside it move with
+it, and so does its collision: players can walk down an open ramp.
+
+| Motion | Moves with |
+|---|---|
+| Propeller | The throttle. It idles while someone is in the seat and stops when the seat is empty. |
+| Flap | The plane's flaps (F and X). |
+| Aileron | The plane's roll. Turn on Reverse for the other wing. |
+| Elevator | The plane's pitch. |
+| Rudder | The plane's rudder (Q and E), or the steering on boats and cars. |
+| Steering | The steering (A and D), for steering wheels and boat rudders. |
+| Gear | Folds up while the plane's gear is up (L). |
+| Ramp | Opens and closes when the driver presses **Key** (O by default), or when a server script sets `Open` or calls `Toggle()`. |
+| Sail | Swings round to catch the wind. |
+| Custom | Turns to `Target`, set by a script. |
+
+| Property | Default | What it does |
+|---|---|---|
+| Motion | Propeller | What makes it move (the table above). |
+| Axis | Z | The part's own axis it turns about: `Enums.MovingPartAxis.X`, `Y` or `Z`. |
+| Hinge | 0, 0, 0 | The point it turns around, as a share of the part's size on each axis, from -0.5 to 0.5. (0, -0.5, 0) is the middle of the bottom edge. |
+| MaxAngle | 25 | The most it turns, in degrees: a flap fully down, a ramp fully open. |
+| Speed | 20 | Propellers: turns a second at full throttle. Ramp, Gear and Custom: degrees a second. |
+| Reverse | off | Turns the other way. |
+| Open | off | Ramps: open or closed. |
+| Key | O | Ramps: the key the driver presses. |
+| Target | 0 | Custom: the angle to turn to. |
+| Seat | none | The seat whose controls move it. Empty: the vehicle's first VehicleSeat. |
+
+`Angle` is how far it is turned now.
+
+A landing craft ramp that falls forward from its bottom edge:
+
+```lua
+local ramp = Instance.New("MovingPart", boat.Ramp)
+ramp.Motion = Enums.MovingPartMotion.Ramp
+ramp.Axis = Enums.MovingPartAxis.X
+ramp.Hinge = Vector3.New(0, -0.5, 0)
+ramp.MaxAngle = 90
+ramp.Speed = 30
+
+ramp.Open = true   -- from a server script; the driver can also press O
+```
+
+If the part turns the wrong way, turn on **Reverse**. Moving parts don't move while you edit in the
+Creator; press Play to see them.
+
 ## Weapons, armour and tanks
 
 Vehicles can carry guns, cannons and rockets, have armour, and steer on tracks. See
