@@ -11,6 +11,10 @@ gets these scripting guides and the engine's full API list with every message.
 It uses **your own Anthropic account**. You pay Anthropic for what you use; GoScriptBuild doesn't
 charge for it and never sees your key.
 
+The AI Script Helper is part of **Creator Pass** (any tier). Sign in to your GoScriptBuild account
+in the Creator's **Account** panel; before the first message, the Creator checks with
+goscriptbuild.com that your pass is active. Without an active pass it sends nothing.
+
 ## What it can and can't do
 
 - It works on **the one script open in the editor**. It can't see or change other scripts, files,
