@@ -23,7 +23,7 @@ Players sink too when they carry a lot: set a player's **CarryWeight** (kilogram
 | Property or call | What it does |
 |---|---|
 | Leaking | The part has a hole. While it is in water it fills up. |
-| Flooded | How full of water the part is, 0 to 1. A full part no longer holds itself up. Lower it from a script to pump water out. |
+| Flooded | How full of water the part is, 0 to 1. A full part no longer holds itself up; inside a [Boat](vehicles.md#holes-and-sinking) it is heavier than water, so the boat sinks. Lower it from a script to pump water out. |
 | FloodRate | How fast a leaking part fills, as a share per second (0.05 fills it in 20 seconds). |
 | Puncture() | Makes a hole (sets Leaking). |
 | Repair() | Patches the hole. The water already inside stays until Flooded is lowered. |
