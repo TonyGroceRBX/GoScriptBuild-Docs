@@ -233,6 +233,11 @@ while true do
 end
 ```
 
+## Weapons, armour and tanks
+
+Vehicles can carry guns, cannons and rockets, have armour, and steer on tracks. See
+[Tanks and Vehicle Weapons](../scripting/vehicle-weapons.md).
+
 ## Many vehicles in one world
 
 Vehicles are simulated by the server and sent to players like any unanchored part. Far-away

@@ -19,4 +19,5 @@ Topics in this section:
 - [Making a Tool](tools.md)
 - [Bullets and Penetration](bullets.md)
 - [Guns](guns.md)
+- [Tanks and Vehicle Weapons](vehicle-weapons.md)
 - [Playing Animations](animation.md)

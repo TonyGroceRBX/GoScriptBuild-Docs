@@ -24,6 +24,7 @@ Gun that is already set up:
 | Snowball Rifle | semi-automatic, 30 a minute | 5 | scoop snow, one at a time | two body hits or one headshot |
 | Snowball SMG | automatic, 600 a minute | 20 | scoop snow, 4 at a time | |
 | Snowball MG | automatic, 1200 a minute | 60 | scoop snow, 6 at a time | |
+| Bazooka | one rocket at a time | 1 | 4.5 s, 6 spare rockets | the rocket blows up and gets through tank armour |
 
 Insert a plain **Gun** into any Tool to make your own. Name a part in the tool **Muzzle** to set
 where shots leave the gun. If there is no Muzzle part, shots start at the tool.
@@ -72,12 +73,14 @@ kill. While you aim with the wind on, an arrow shows which way the wind carries 
 | Recoil | 1.5 | How far each shot kicks the view up, in degrees. The kick settles back, so automatic fire climbs. |
 | AimZoom | 1.6 | How much aiming zooms in (1 is none, 4 is like a scope). |
 | Power | 4 | How much a shot can go through. See [Bullets and Penetration](bullets.md). |
-| Projectile | Bullet | `Enums.GunProjectile.Bullet` (tracers and bullet holes) or `Snowball` (slow enough to see and dodge). |
+| Projectile | Bullet | `Enums.GunProjectile.Bullet` (tracers and bullet holes), `Snowball` (slow enough to see and dodge), `Shell` or `Rocket`. Snowballs and rockets stop at the first thing they hit. |
+| BlastRadius | 0 | Above 0, shots blow up where they land and hurt everything within this many studs (0 to 60). |
+| BlastDamage | 0 | The blast's damage at its centre. It drops off toward the edge. |
 | WindAffects | true | Whether the wind pushes the shots (only while `Environment.WindEnabled` is on). |
 | FriendlyFire | false | Whether shots hurt players on the holder's own team. |
 | MeleeDamage | 30 | Damage of a hit with the gun (V). 0 turns it off. |
 | MeleeRange | 6 | How far a hit with the gun reaches, in studs. |
-| Sound | Rifle | The built-in shot sound: `Enums.GunSound.Rifle`, `SubmachineGun`, `MachineGun`, `Snowball` or `Silent`. |
+| Sound | Rifle | The built-in shot sound: `Enums.GunSound.Rifle`, `SubmachineGun`, `MachineGun`, `Snowball`, `Cannon`, `Rocket` or `Silent`. |
 | AimAnimation, FireAnimation, ReloadAnimation, MeleeAnimation | Pistol Aim Neutral, Pistol Shoot, Pistol Reload, Melee Hook | The animations the holder plays. Use any clip name, including your own [animations](animation.md). Leave one empty for none. |
 
 `IsReloading` is true during a reload. `IsAiming` is true on the holder's own screen while they aim.
@@ -137,3 +140,6 @@ so it can't catch every aim cheat.
 
 Damage uses the character's Health. A shot that brings Health to 0 counts as a kill. With
 FriendlyFire off, players on the same team can't hurt each other.
+
+Guns also hurt vehicles. Armoured vehicles stop weak shots: see
+[Tanks and Vehicle Weapons](vehicle-weapons.md).
