@@ -75,7 +75,27 @@ time, starting nearest the camera; each region keeps its old ground until its ne
 Click **Sea level...**, drag **Water top** (and **Depth**, 128 studs to start), pick a **Sea floor**
 and press **Fill with water**. A [Water](water.md) box named **Sea** fills the terrain's area up to that
 height, so every valley under it becomes a lake, and the ground under it is painted with the sea
-floor. Run it again to move the sea; **Ctrl+Z** undoes the water (the sea floor paint stays).
+floor. Run it again to move the sea.
+
+- **Water top** starts 2 studs under the land's usual height (never above 0), so a flat world is not
+  flooded. If the world already has a Sea, it starts at that Sea's top.
+- **Slope the ground down into the sea at the edges** (on by default): the terrain's outer edge
+  sinks under the water and rises back to its own height further in, so the land meets the sea
+  with a shore instead of ending in a wall. **Shore width** (16 to 512 studs, 96 to start) sets how
+  far in the shore reaches. It only lowers ground, never raises it.
+- **Rivers, lakes and bays**: use **Lower** to dig ground below the water top anywhere on the map,
+  before or after you add the sea. The sea's water fills it.
+- **Ctrl+Z** undoes the water first, then the shore. The sea floor paint stays.
+
+## Flatten terrain to model
+
+Put a building, a sidewalk or any model where you want it, sunk into the ground as deep as you like.
+Select it (Shift+click to select several), open the **Terrain** panel and click **Flatten terrain to
+model**. The ground under each selected thing becomes a flat pad just under its bottom: hills there are
+cut down, dips are filled up. Around it the ground blends back into the land over a few studs (more
+for big models, up to 16). Holes stay holes. It is one **Ctrl+Z** step.
+
+Each selected thing can be at most 1024 studs on a side.
 
 ## Textures
 
@@ -148,6 +168,9 @@ In the Terrain tool, pick **Region** and drag to select ground. Then:
   and length.
 - **Join with ground**: moved and pasted ground joins the ground where it lands; the higher ground
   wins and the edges blend in. Off, it replaces that ground.
+
+Turning, moving or resizing never leaves a hole: the place the ground left is filled with level ground
+that follows the ground around it. Only **Delete** (and `ClearRegion` in scripts) makes a gap.
 
 Scripts do the same on the server:
 
