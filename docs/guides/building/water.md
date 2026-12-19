@@ -19,6 +19,9 @@ applies to each player.
 |---|---|
 | Color | The water's color |
 | Opacity | How murky the water is: 0 is a clear pool (you see about 32 studs down), 0.7 about 11 studs (default), 1 muddy (about 2 studs) |
+| Look | The kind of water: Default, Ocean (choppy, lots of foam), Lake (calm), Tropical (glassy), Swamp (patches of weed), Murky (patches of mud) or Arctic (floating slush). Color and Opacity still set the colour and how clear it is |
+| SurfaceImage | An approved decal ID drawn floating on the surface, such as leaves, lily pads or oil (0 for none) |
+| SurfaceImageScale | How many studs one copy of the SurfaceImage covers (1 to 512, 16 to start) |
 | WaveSpeed | How fast the surface moves (0 stops the waves) |
 | Swimmable | Off makes the water only for looks: players walk through it |
 | Seabed | The ground the Creator paints on the terrain under the water (Sand for new water; None leaves it alone) |
@@ -119,6 +122,15 @@ Read-only, on each player:
 ## Water in scripts
 
 Put these in a **ServerScript** (for example in ScriptService).
+
+A swamp with lily pads (upload the picture as a Decal on the website first):
+
+```lua
+local pond = Environment:FindChild("Pond")
+pond.Look = Enums.WaterLook.Swamp
+pond.SurfaceImage = 123456   -- your approved decal ID
+pond.SurfaceImageScale = 24
+```
 
 Longer breath and gentler drowning for everyone:
 

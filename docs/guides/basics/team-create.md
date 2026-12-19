@@ -12,7 +12,8 @@ a copy of the project that stays in step with the host's.
 
 1. Sign in on the **Account** panel.
 2. Open the world you want to share.
-3. Choose **File → Team Create…**, stay on **Host this world**.
+3. Press **Team Create** on the ribbon (right of Insert), or choose **File → Team Create…**, and
+   stay on **Host this world**.
 4. Under **Who may join**, type the usernames of the people you invite, separated by commas.
 5. Press **Start hosting**. The window shows a **session code** and an **invite**.
 6. Press **Copy invite** and send it privately to the people on your list.

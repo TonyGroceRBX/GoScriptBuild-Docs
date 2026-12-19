@@ -108,6 +108,25 @@ Each selected thing can be at most 1024 studs on a side.
 
 The textures match the part [Materials](materials.md), so a brick path lines up with brick parts.
 
+## Texture variants
+
+Each texture can show one of its part material's variants instead of its own picture, as parts can
+(Rock and Cobblestone use Stone's variants; Mud and Forest floor use Dirt's). In the Terrain panel,
+click a texture, then pick a **Variant** under the textures. Everything already painted with that
+texture changes on this terrain; **Ctrl+Z** undoes it. **Default** puts the texture's own picture
+back.
+
+Scripts can do the same:
+
+```lua
+terrain:SetTextureVariant("Grass", "grass003")   -- "" for the texture's own picture
+print(terrain:GetTextureVariant("Grass"))
+print(terrain.TextureVariants)                     -- "Grass=grass003"
+```
+
+Like custom images, a terrain with any variant uses about 80 MB more video memory on every player's
+device.
+
 ## Your own images
 
 Terrain can also be painted with up to 8 of your own pictures:

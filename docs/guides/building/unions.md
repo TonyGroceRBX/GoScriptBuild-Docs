@@ -19,7 +19,8 @@ All four commands are in the **Model** menu.
 ## Make a union
 
 1. Select two or more parts. Hold Shift and click to add parts to the selection, or use Ctrl+A.
-2. Press **Model > Union** (Ctrl+Shift+U).
+2. Press **Union** on the ribbon (right of Insert), or **Model > Union** (Ctrl+Shift+U). Negate,
+   Intersect and Separate have ribbon buttons too.
 
 The parts become one object named **Union**. Anything selected that is not a part, such as a
 camera or a light, is left out and stays where it is. The status bar names what was left out.
