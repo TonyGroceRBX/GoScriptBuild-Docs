@@ -17,7 +17,7 @@ applies to each player.
 | Property | What it does |
 |---|---|
 | Color | The water's color |
-| Opacity | 0 is clear, 1 is solid color (default 0.7) |
+| Opacity | How murky the water is: 0 is a clear pool (you see about 32 studs down), 0.7 about 11 studs (default), 1 muddy (about 2 studs) |
 | WaveSpeed | How fast the surface moves (0 stops the waves) |
 | Swimmable | Off makes the water only for looks: players walk through it |
 
@@ -49,6 +49,20 @@ Players swim when the water is deeper than their chest. In shallower water they 
 
 Players hear a splash when they jump in and a swim sound while they swim. The screen turns blue
 while their camera is under water.
+
+## How it looks from above
+
+Light fades the farther it travels through the water, so depth shows the way it does in real water:
+
+- In shallow water you see the bottom, bent by the ripples, with moving bright lines of sunlight on it.
+- Deeper down, the bottom and anything on it fade into the water's deep colour. Players swimming deep
+  are hidden from people above the water.
+- Foam forms where the water meets the shore, rocks and anything standing in it.
+- The surface reflects more of the sky toward the horizon.
+
+**Opacity** sets how far down you can see. On **Low** effects quality (Settings → Graphics) the water
+is drawn the cheap way, as tinted glass without the depth fade; it stays mostly solid so deep things
+do not show.
 
 ## Under the water
 
