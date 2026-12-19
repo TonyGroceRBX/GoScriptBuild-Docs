@@ -48,6 +48,10 @@ Click **Generate terrain...** in the Terrain panel:
 
 Generating replaces the world's terrain. **Ctrl+Z** brings the old terrain back.
 
+The land is made in the background, so the Creator keeps running: the button shows
+**Generating... %** until it is done. On a big terrain the ground becomes solid a few regions at a
+time, starting nearest the camera; each region keeps its old ground until its new ground is ready.
+
 ## Sea level
 
 Click **Sea level...**, set **Water top** (and **Depth** if you like) and press **Fill with water**.
@@ -104,6 +108,7 @@ terrain:PaintAt(spot, 8, "Sand")
 terrain:PaintAt(spot, 4, "Custom 1") -- your first custom image
 
 -- Make new land: "Flat", "Hills", "Mountains", "Dunes", "Islands" or "Canyons"
+-- It waits (yields) until the land is made; the server keeps running meanwhile.
 terrain:Generate("Islands", 2, 1234)
 ```
 
