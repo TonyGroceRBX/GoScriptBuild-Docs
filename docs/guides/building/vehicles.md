@@ -74,6 +74,12 @@ These are on the Vehicle (and on Boat and Plane, which are kinds of Vehicle).
 | SpeedSteering | 0.6 | How much the steering eases off at top speed, so fast cars don't spin. |
 | Downforce | 0.3 | Extra push into the road at speed. |
 
+**Weight.** A Vehicle (or Boat or Plane) left at the default **Mass** of 1 weighs what its parts
+weigh: each part's size times its density (its Density, or its material's). A steel tank is
+thousands of times heavier than a player, so players can't shove it or flip it, and a car doesn't
+get thrown around when someone climbs in. It drives, flies and floats the same at any weight.
+Set Mass to any other number to choose the weight yourself.
+
 ### Crash damage
 
 Off by default. Turn on **CrashDamage** on the Vehicle.
