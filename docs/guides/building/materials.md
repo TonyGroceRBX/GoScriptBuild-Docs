@@ -53,3 +53,16 @@ Players download each picture once. Until it arrives, the part shows its materia
 All textures are realistic CC0 (public domain) textures from [ambientCG](https://ambientcg.com).
 Terrain uses the same textures at the same size, so a Grass part matches grass terrain.
 Textures are placed with a little random offset, so large surfaces do not show repeating rows.
+
+## Transparency
+
+Every part has a **Transparency** setting from 0 (solid) to 1 (invisible). A part at 1 is not drawn
+at all but still collides, so you can use it for invisible walls, floors and trigger areas. Turn off
+**CanCollide** as well if players should walk through it.
+
+```lua
+part.Transparency = 0.5 -- half see-through
+part.Transparency = 1   -- invisible
+```
+
+Transparency is the same value as the alpha of the part's **Color**: changing one changes the other.

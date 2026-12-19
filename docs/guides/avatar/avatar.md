@@ -37,6 +37,37 @@ it off for a player with `player.UseHeadTurning = false`, or for everyone with
 The character is 2.075 model units tall (about 7.3 studs in a world). Shirts and pants use the same
 templates as before.
 
+## Feet on the ground
+
+Characters keep their feet on whatever they stand on (foot IK):
+
+- On a step or a part's edge, one foot stands on the part and the other reaches down to the ground
+  below, with the knee and hips bending to match. Going up, the higher foot's knee bends instead.
+- On slopes and terrain both feet follow the ground and the ankles tilt with it.
+- Standing still the feet match the ground fully; while walking they follow it more lightly, so the
+  walk keeps its stride. Jumping, falling, swimming and sitting play the animation as it is.
+- A foot reaches down at most about 1.6 studs. If the middle of the body is over a bigger drop, the
+  character slides off the ledge and falls, as a person would.
+
+Players spawn with their feet on the spawn point, also on terrain. Every player's screen works this
+out on its own, so nothing extra is sent over the network.
+
+## Dying
+
+When a player dies, the body goes limp and falls with physics (a ragdoll): it tips over, rolls down
+slopes and drapes over edges. It stands back up when the player respawns. Each player's screen runs
+the ragdoll on its own, so the pose can differ a little between screens.
+
+To use the death animation instead, turn off **RagdollOnDeath** on `Players` in the Creator's
+Properties panel, or from a server script:
+
+```lua
+Players.RagdollOnDeath = false
+```
+
+With the ragdoll off, the death animation lays the body down on the ground under it, also on slopes
+and terrain.
+
 ## Body type and build
 
 Every character can be male or female, and slim, normal or chubby. Both body types share every

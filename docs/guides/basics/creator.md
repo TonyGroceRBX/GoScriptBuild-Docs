@@ -16,4 +16,4 @@ The Creator is where you build worlds. The main panels are the Explorer (the obj
 
 ## Publishing
 
-Use Publish in the Creator and pick a title, genre and player limit. Publishing uploads a gzip-compressed copy of your world (max 2 MB compressed). Identical content is deduplicated automatically, so re-publishing an unchanged world costs no extra storage.
+Use Publish in the Creator and pick a title, genre and player limit. The genres are the same as on the website: Arena, Obby, Tycoon, Creative, Adventure, Horror, Fighting, RPG, Roleplay, Shooter, Simulator and Hangout (the default). Publishing uploads a gzip-compressed copy of your world (max 2 MB compressed). Identical content is deduplicated automatically, so re-publishing an unchanged world costs no extra storage.
