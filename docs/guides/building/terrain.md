@@ -39,14 +39,15 @@ Click **Generate terrain...** in the Terrain panel. Drag the sliders; the value 
 
 | Setting | What it does |
 |---|---|
-| Land | Flat, Hills, Mountains, Dunes, Islands or Canyons |
+| Land | Flat, Hills, Mountains, Dunes, Islands, Canyons or Coast |
 | World size | From 256 × 256 up to 16384 × 16384 studs |
 | Seed | The same seed always makes the same land; **New** picks another |
 | Hill height | Taller or flatter land (0.25× to 4×) |
 | Ground at | The height of the land's base (and of the sea for Islands) |
 | Paint grass, rock, sand and snow | Grass on flat ground, rock on slopes, sand low down, snow on peaks. Turn it off to use one **Texture** everywhere |
-| Fill the sea with water (Islands) | Adds a 128-stud-deep **Sea** over the whole map when the land is ready |
-| Sea floor (Islands) | The ground the sea paints under itself (see [Water](water.md#sea-floor)) |
+| Sea on (Coast) | The edge of the map that is open sea |
+| Fill the sea with water (Islands, Coast) | Adds a 128-stud-deep **Sea** over the whole map when the land is ready |
+| Sea floor (Islands, Coast) | The ground the sea paints under itself (see [Water](water.md#sea-floor)) |
 
 Worlds up to 2048 studs wide have a height point every stud. Bigger worlds space the points out
 (2, 4 or 8 studs apart, shown beside the slider) so the same amount of data covers more ground: hills
@@ -55,6 +56,13 @@ and coasts stay smooth, small bumps are coarser.
 **Islands** makes separate islands of different sizes and shapes with deep sea between them: the
 sea floor drops off a short way from each beach to about 90 studs down, and the edges of the map are
 open sea.
+
+**Coast** makes a landing coast, for maps such as a beach assault: the edge you pick in **Sea on** is
+open sea about 60 studs deep (deep enough for ships), then the sea floor rises to a wide sand beach,
+then steep bluffs about 32 studs high. Every few hundred studs a gentle valley leads up through the
+bluffs, a way up for players and vehicles. Behind the bluffs is rolling farmland with three flat
+spots for towns, and the land rises into hills and mountains toward the far edge. **Fill the sea with
+water** fills only the sea side, up to the beach, so trenches you dig inland stay dry.
 
 Generating replaces the world's terrain. **Ctrl+Z** brings the old terrain back.
 
