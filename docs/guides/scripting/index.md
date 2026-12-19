@@ -18,3 +18,4 @@ Topics in this section:
 - [JSON](json.md)
 - [Making a Tool](tools.md)
 - [Bullets and Penetration](bullets.md)
+- [Playing Animations](animation.md)
