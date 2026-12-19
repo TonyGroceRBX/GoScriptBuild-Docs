@@ -44,8 +44,9 @@ Characters keep their feet on whatever they stand on (foot IK):
 - On a step or a part's edge, one foot stands on the part and the other reaches down to the ground
   below, with the knee and hips bending to match. Going up, the higher foot's knee bends instead.
 - On slopes and terrain both feet follow the ground and the ankles tilt with it.
-- Standing still the feet match the ground fully; while walking they follow it more lightly, so the
-  walk keeps its stride. Jumping, falling, swimming and sitting play the animation as it is.
+- Standing and walking, a foot near the ground is set down on it, so feet don't hover; the walk keeps
+  its stride and kicks keep their height. Jumping, falling, swimming and sitting play the animation
+  as it is.
 - A foot reaches down at most about 1.6 studs. If the middle of the body is over a bigger drop, the
   character slides off the ledge and falls, as a person would.
 

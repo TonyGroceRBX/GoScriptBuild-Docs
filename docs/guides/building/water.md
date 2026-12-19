@@ -50,6 +50,12 @@ Players swim when the water is deeper than their chest. In shallower water they 
 Players hear a splash when they jump in and a swim sound while they swim. The screen turns blue
 while their camera is under water.
 
+## Under the water
+
+When the camera goes under the water, the view takes on the water's colour and fades into murk with
+distance: about 60 studs at full **Opacity**, up to twice as far in clear water. Looking up, the surface
+shows a bright window overhead and turns dark and mirror-like toward the sides, as real water does.
+
 ## Air and drowning
 
 While a player's head is under water, an **air bar** appears above the stamina bar and runs down.
