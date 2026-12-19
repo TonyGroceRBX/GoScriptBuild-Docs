@@ -38,7 +38,7 @@ type into their worlds: `Filter:Filter(text)` returns the safe version.
 ## Picture checks
 
 Every picture uploaded to the website (world icons and thumbnails, shirts, pants, faces, decals, ad banners
-and report screenshots) waits for a moderator before anyone else sees it. Clear nudity or sexual content,
+and report screenshots) is first checked on your own device by a free nudity detector (nothing is sent anywhere for this check), and then waits for a moderator before anyone else sees it. Clear nudity or sexual content,
 including drawn and game characters, is refused, and repeated tries lead to a ban. Report screenshots are only
 ever opened by moderators.
 
