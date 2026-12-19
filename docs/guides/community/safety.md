@@ -38,10 +38,8 @@ type into their worlds: `Filter:Filter(text)` returns the safe version.
 ## Picture checks
 
 Every picture uploaded to the website (world icons and thumbnails, shirts, pants, faces, decals, ad banners
-and report screenshots) is looked at by an automatic check before anyone else sees it. Clear nudity or sexual
-content, including drawn and game characters, is refused, and repeated tries lead to a ban. Pictures the check
-isn't sure about go to a moderator, who sees them blurred. Ads, which have no moderator step, are refused when
-there is any doubt.
+and report screenshots) waits for a moderator before anyone else sees it. Clear nudity or sexual content,
+including drawn and game characters, is refused, and repeated tries lead to a ban. Report screenshots are only
+ever opened by moderators.
 
-The check is a safety net, not a green light: moderators still review uploads, and you are responsible for
-what you upload.
+You are responsible for what you upload.
