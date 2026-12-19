@@ -15,11 +15,29 @@ a copy of the project that stays in step with the host's.
 3. Press **Team Create** on the ribbon (right of Insert), or choose **File → Team Create…**, and
    stay on **Host this world**.
 4. Under **Who may join**, type the usernames of the people you invite, separated by commas.
-5. Press **Start hosting**. The window shows a **session code** and an **invite**.
-6. Press **Copy invite** and send it privately to the people on your list.
+5. Press **Start hosting**. The window closes and the **Team Create box** opens in the top-right
+   corner of the 3D view.
+6. Press **Copy invite** in the box and send the invite privately to the people on your list.
 
-The window lists who is in the session. Select someone and press **Remove from session** to
-send them out. **Stop hosting** ends the session for everyone; members keep their copy.
+## The Team Create box
+
+While a session runs, a small box sits in the top-right corner of the 3D view (below the view
+cube). It shows:
+
+- **Team Create · N online** at the top. Click it, or the **–** button, to fold the box down to that
+  one line and give the view more room. Hover over it to see the port and session code.
+- Everyone in the session, each with their colour (the same colour as their head and selection
+  boxes in the view). **(host)** marks the host and **(you)** marks you.
+- **Remove** next to a member (host only) sends them out of the session.
+- **Copy invite** (host only), and **Stop hosting** or **Leave**. Stopping ends the session for
+  everyone; members keep their copy.
+- The session **chat**. Type in the box at the bottom and press Enter or **Send**. Only the people in
+  this session see it, and it is not saved. Messages are plain text, up to 300 characters, and
+  a few per second at most.
+- The last Team Create message (someone joined, a script is held, …). Hover over it to read the
+  whole line.
+
+**File → Team Create…** and the ribbon button bring the box back while a session runs.
 
 Each session gets a new code. If you think the code reached someone you did not invite, stop
 hosting and start again: the old code stops working. After ten wrong codes, a session takes no
@@ -45,10 +63,11 @@ Clicking the invite link also works: the Creator opens on the **Join** tab with 
 in. It connects only when you press **Join**.
 
 The Creator downloads the project and opens it. Your copy is saved in the Creator's data
-folder, under `TeamCreate`; the window shows the exact folder. When the session ends, the copy
+folder, under `TeamCreate`; hover over the box's title to see the exact folder. When the session ends, the copy
 stays there and you can open it like any project.
 
-Everyone in a session needs the same Creator version.
+Everyone in a session needs the same Creator version. Creators from before the chat was added
+cannot join newer hosts: they get a message that the host uses a different version.
 
 ## What is shared
 

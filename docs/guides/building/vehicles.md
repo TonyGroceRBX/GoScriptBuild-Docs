@@ -162,6 +162,11 @@ The pilot flies with the mouse: the plane turns toward where they look, banking 
 itself. A circle shows where the mouse aims, a cross where the nose points. The keys take over
 from the mouse while held.
 
+While you fly, the camera sits higher above the plane so your character does not block the view,
+and it never hides behind the plane you sit in, at any angle. The HUD (bottom left) shows speed,
+throttle, flaps and gear. Glass parts in the templates (canopy, windshields) do not collide, so you
+can walk to the seat.
+
 | Key | What it does |
 |---|---|
 | Mouse | Where to fly |
