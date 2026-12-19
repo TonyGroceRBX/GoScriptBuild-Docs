@@ -251,6 +251,7 @@ it, and so does its collision: players can walk down an open ramp.
 | Ramp | Opens and closes when the driver presses **Key** (O by default), or when a server script sets `Open` or calls `Toggle()`. |
 | Sail | Swings round to catch the wind. |
 | Custom | Turns to `Target`, set by a script. |
+| Track | Doesn't turn: tank-track links run round the part with the wheels on its side. The part's long side must be its Z. |
 
 | Property | Default | What it does |
 |---|---|---|

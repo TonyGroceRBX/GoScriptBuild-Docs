@@ -16,17 +16,23 @@ Shells and rockets can also blow up where they land, and vehicles can have armou
 
 In the Creator, open **Insert → Weapons → Tank**. You get a Vehicle with:
 
-- a hull and two tracks;
+- a hull and two tracks whose links run round as it drives;
 - 8 wheels;
-- a CommanderSeat;
+- a DriverSeat at the front and a GunnerSeat in the turret hatch (it turns with the turret);
 - a turret that turns 25° a second;
 - a 75 mm cannon (left mouse);
-- a machine gun beside it (right mouse).
+- a machine gun beside it (right mouse);
+- armour zones and weak spots (see [Armour zones and weak spots](#armour-zones-and-weak-spots)).
 
-Its armour is 50 mm, so its own machine gun only scratches another tank, but its cannon goes
-through the front.
+Its hull armour is 50 mm, the front plate 80 and the gun mantlet 100. Its own machine gun only
+scratches another tank. Its cannon goes through the sides and the lower front, and through the
+front plate only when it hits square on.
 
-Sit in the seat to drive and shoot:
+One player can run the tank alone: the driver also aims and fires while the GunnerSeat is empty
+(the tank has **DriverUsesEmptyGuns** on). When a second player sits in the GunnerSeat, they take
+over the turret and both guns, and the driver just drives.
+
+Sit in the DriverSeat to drive (and shoot, when alone):
 
 | Input | What it does |
 |---|---|
@@ -69,14 +75,15 @@ print(table.concat(w:GetPresets(), ", "))
 
 The snowball presets throw snowballs: slow enough to see, pushed by the wind, and a snowball to the
 head counts double. A Snowball Cannon's snowball is drawn bigger and bursts into a cloud of snow
-that hurts everyone close by, with no fire, push or crater. It gets through a tank's front armour
-(50) when it hits square on, but glances off at a steep angle. The Snowball Machine Gun and Plane
+that hurts everyone close by, with no fire, push or crater. It gets through a tank's hull armour (50)
+when it hits square on, but glances off at a steep angle and can't get through the front plate
+(80); aim for the weak spots. The Snowball Machine Gun and Plane
 Guns hurt thin plate (landing craft, jeeps, planes) but not tank or bunker armour.
 
 | Property | Default | What it does |
 |---|---|---|
 | Button | Primary | `Enums.WeaponButton.Primary` fires on the left mouse button, `Secondary` on the right. |
-| Seat | none | The seat whose player fires it. Empty: the vehicle's first VehicleSeat. |
+| Seat | none | The seat whose player fires it. Empty: the vehicle's first VehicleSeat. If set and nobody sits there, the driver fires it when the Vehicle has DriverUsesEmptyGuns. |
 | RoundsPerMinute | 550 | The fastest it fires (1 to 3000). |
 | MagazineSize | 105 | Rounds before a reload. It reloads by itself when empty. |
 | Ammo | 105 | Rounds loaded now. |
@@ -110,7 +117,7 @@ turn and tilt with it.
 | Property | Default | What it does |
 |---|---|---|
 | PitchPart | none | The part that tilts. Empty: the turret only turns. |
-| Seat | none | The seat whose player aims it. Empty: the vehicle's first VehicleSeat. |
+| Seat | none | The seat whose player aims it. Empty: the vehicle's first VehicleSeat. If set and nobody sits there, the driver aims it when the Vehicle has DriverUsesEmptyGuns. |
 | TraverseSpeed | 25 | How fast it turns, in degrees a second. |
 | ElevationSpeed | 8 | How fast the gun tilts, in degrees a second. |
 | MinPitch | -8 | The lowest the gun points, in degrees. |
@@ -139,10 +146,52 @@ Damage takes the Vehicle's Health. With **ExplodeWhenDestroyed** on, it blows up
 The [Bazooka](guns.md#ready-made-guns) is a hand-held Gun with a Rocket and a blast, so infantry can
 fight tanks.
 
+## Armour zones and weak spots
+
+Put an **ArmorZone** (Insert → Weapons → ArmorZone) inside a part of a Vehicle. That part then has
+its own armour instead of the Vehicle's, and its **Type** says what sits behind it:
+
+| Type | A shot that gets through... |
+|---|---|
+| Plate | ...only does its damage. Use it for thicker or thinner plates. |
+| AmmoRack | ...blows the vehicle up at once. |
+| Engine | ...does a quarter more damage and stops the engine: the vehicle can't drive until `Repair()`. |
+| Crew | ...also hurts the seated player nearest the hit (within 8 studs). |
+
+| Property | Default | What it does |
+|---|---|---|
+| Armor | 50 | This part's armour in mm (0 to 10000). Angled hits count it thicker, as above. |
+| Type | Plate | `Enums.ArmorZoneType.Plate`, `AmmoRack`, `Engine` or `Crew`. |
+
+A weak spot is a part on the outside of the vehicle that a shot reaches first. The ready-made tank
+has thin ammo racks on both sides above the tracks (30 mm), the engine grille at the back (25 mm)
+and the driver's visor on the front plate (40 mm). Only shots from guns and vehicle weapons use
+zones; blasts always hurt the vehicle as a whole.
+
+On the Vehicle:
+
+| Member | What it does |
+|---|---|
+| `EngineDisabled` | True after a shot to the engine. `Repair()` starts it again. |
+| `DriverUsesEmptyGuns` | When a turret's or weapon's own seat is empty, the driver aims and fires it. |
+| `ZoneHit(zone, penetrated)` | Event (server): a shot hit a part with an ArmorZone, and whether it got through. |
+
+```lua
+tank.ZoneHit:Connect(function(zone, penetrated)
+    if penetrated and zone.Type == Enums.ArmorZoneType.Engine then
+        print(tank.Name .. "'s engine is out")
+    end
+end)
+```
+
 ## Tracks
 
 Turn on **TrackSteering** on a Vehicle to steer like a tank: A and D drive one track forward and
 the other back, so it turns on the spot. The wheels don't turn sideways. Mark every wheel as Drive.
+
+To make the track links run round, put a MovingPart with **Motion** = Track inside each track
+part. The part's long side must be its Z (front to back). Each screen draws the links from the
+wheels on that side, so nothing extra is sent over the network.
 
 ## Bots
 
