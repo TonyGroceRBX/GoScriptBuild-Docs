@@ -26,6 +26,9 @@ Gun that is already set up:
 | Snowball MG | automatic, 1200 a minute | 60 | scoop snow, 6 at a time | |
 | Bazooka | one rocket at a time | 1 | 4.5 s, 6 spare rockets | the rocket blows up and gets through tank armour |
 
+The snowball guns have giant barrels, wide enough to hold a snowball, with a ring of packed snow
+at the mouth.
+
 Insert a plain **Gun** into any Tool to make your own. Name a part in the tool **Muzzle** to set
 where shots leave the gun. If there is no Muzzle part, shots start at the tool.
 

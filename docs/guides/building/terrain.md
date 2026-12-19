@@ -175,7 +175,9 @@ Limits keep a script from slowing the server down:
 - Shaping and painting only work in server scripts.
 - Radius and amount are at most 64 studs; at most 30 edits a second.
 - `Generate` runs at most once every 30 seconds, up to 4 × 4 regions.
-- Players see script changes within about 5 seconds.
+- Players see shaping and painting (`RaiseAt`, `FlattenAt`, `GrowAt`, `ErodeAt`, `PaintAt`,
+  `ReplaceMaterialAt`) straight away: each edit is sent as a few numbers, so a full server can dig
+  trenches. Region changes and `Generate` reach players within about 5 seconds.
 
 ## Move, copy and paste ground
 

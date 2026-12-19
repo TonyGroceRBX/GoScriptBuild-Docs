@@ -51,7 +51,8 @@ Scripts can start from a ready-made setup:
 
 ```lua
 local w = Instance.New("VehicleWeapon", barrelPart)
-w:UsePreset("Machine Gun")   -- or "Aircraft Guns", "Tank Cannon", "Rockets", "Ship Cannon"
+w:UsePreset("Machine Gun")   -- or "Aircraft Guns", "Tank Cannon", "Rockets", "Ship Cannon",
+                             -- "Snowball Cannon", "Snowball Machine Gun", "Snowball Plane Guns"
 print(table.concat(w:GetPresets(), ", "))
 ```
 
@@ -62,6 +63,15 @@ print(table.concat(w:GetPresets(), ", "))
 | Tank Cannon | one shell every 6.5 s (the reload) | 60 shells | 90 | 5 studs |
 | Rockets | 2 a second | 8 rockets, no reloading | 60 | 10 studs |
 | Ship Cannon | one shell every 8 s | never runs out | 150 | 10 studs |
+| Snowball Cannon | one big snowball every 4 s | never runs out | 60 | 5 studs of snow splash |
+| Snowball Machine Gun | 900 a minute | 150, 4 s reload, never runs out | 8 | none |
+| Snowball Plane Guns | 1000 a minute | 300, 6 s reload, never runs out | 10 | none |
+
+The snowball presets throw snowballs: slow enough to see, pushed by the wind, and a snowball to the
+head counts double. A Snowball Cannon's snowball is drawn bigger and bursts into a cloud of snow
+that hurts everyone close by, with no fire, push or crater. It gets through a tank's front armour
+(50) when it hits square on, but glances off at a steep angle. The Snowball Machine Gun and Plane
+Guns hurt thin plate (landing craft, jeeps, planes) but not tank or bunker armour.
 
 | Property | Default | What it does |
 |---|---|---|
