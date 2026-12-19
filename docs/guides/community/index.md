@@ -9,6 +9,7 @@ Topics in this section:
 - [Guilds, Forums & Trade](social.md)
 - [Account Security](security.md)
 - [Roles & Moderation](roles.md)
+- [Safety, Reports & Filters](safety.md)
 - [IP Bans & Mass Ban](ip-bans.md)
 - [Account Settings](account-settings.md)
 - [Guilds (Groups)](guilds.md)
