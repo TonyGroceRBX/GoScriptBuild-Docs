@@ -8,7 +8,7 @@ Go.Script.Build() (GSB) is a community platform for building, scripting and play
 
 ## Your first 10 minutes
 
-- Create an account (Log in / Sign up) — sign-up is protected by a Turnstile CAPTCHA and claim your free daily GSB Coins from the top bar.
+- Create an account (Log in / Sign up). Sign-up is protected by a Turnstile CAPTCHA, and the account is made when you open the link mailed to you. Then claim your free daily GSB Coins from the top bar.
 - Download the GSB client and Creator from the Download Client link in the footer (hosted on GitHub Releases).
 - After that, the **GoScriptBuild** shortcut keeps you up to date. See [Versions and updates](versions.md).
 - Open Creator, make a world, then publish it with the Publish dialog. It appears in Worlds once published.
