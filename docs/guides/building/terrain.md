@@ -35,16 +35,26 @@ makes just the hill. Grow, Erode, Replace and Plane lock change ground that alre
 
 ## Generate terrain
 
-Click **Generate terrain...** in the Terrain panel:
+Click **Generate terrain...** in the Terrain panel. Drag the sliders; the value shows beside each one.
 
 | Setting | What it does |
 |---|---|
 | Land | Flat, Hills, Mountains, Dunes, Islands or Canyons |
-| Size | Regions per side (1–8); each region is 256 × 256 studs |
-| Seed | The same seed always makes the same land; change it for a new one |
-| Height | Taller or flatter land (0.25× to 4×) |
-| Ground at | The height of the land's base |
+| World size | From 256 × 256 up to 16384 × 16384 studs |
+| Seed | The same seed always makes the same land; **New** picks another |
+| Hill height | Taller or flatter land (0.25× to 4×) |
+| Ground at | The height of the land's base (and of the sea for Islands) |
 | Paint grass, rock, sand and snow | Grass on flat ground, rock on slopes, sand low down, snow on peaks. Turn it off to use one **Texture** everywhere |
+| Fill the sea with water (Islands) | Adds a 128-stud-deep **Sea** over the whole map when the land is ready |
+| Sea floor (Islands) | The ground the sea paints under itself (see [Water](water.md#sea-floor)) |
+
+Worlds up to 2048 studs wide have a height point every stud. Bigger worlds space the points out
+(2, 4 or 8 studs apart, shown beside the slider) so the same amount of data covers more ground: hills
+and coasts stay smooth, small bumps are coarser.
+
+**Islands** makes separate islands of different sizes and shapes with deep sea between them: the
+sea floor drops off a short way from each beach to about 90 studs down, and the edges of the map are
+open sea.
 
 Generating replaces the world's terrain. **Ctrl+Z** brings the old terrain back.
 
@@ -54,9 +64,10 @@ time, starting nearest the camera; each region keeps its old ground until its ne
 
 ## Sea level
 
-Click **Sea level...**, set **Water top** (and **Depth** if you like) and press **Fill with water**.
-A [Water](water.md) box named **Sea** fills the terrain's area up to that height, so every valley
-under it becomes a lake. Run it again to move the sea; **Ctrl+Z** undoes it.
+Click **Sea level...**, drag **Water top** (and **Depth**, 128 studs to start), pick a **Sea floor**
+and press **Fill with water**. A [Water](water.md) box named **Sea** fills the terrain's area up to that
+height, so every valley under it becomes a lake, and the ground under it is painted with the sea
+floor. Run it again to move the sea; **Ctrl+Z** undoes the water (the sea floor paint stays).
 
 ## Textures
 
@@ -151,5 +162,6 @@ into and through the ground (see [Bullets and Penetration](../scripting/bullets.
 
 ## Limits
 
-A world holds up to 64 terrain regions of 256 × 256 studs, from -4096 to 4096 studs on each axis.
+A world holds up to 64 terrain regions of 256 × 256 height points. With points 1 stud apart that is
+2048 × 2048 studs of generated land; with points 8 studs apart, 16384 × 16384 studs.
 Terrain is saved inside the world file.

@@ -11,7 +11,8 @@ applies to each player.
 ## Add water
 
 1. Open **Insert** and pick **Water** (or click **Sea level...** in the [Terrain](terrain.md) panel).
-2. Move and resize it like a part. The top of the box is the water surface.
+2. Move it, and resize it with the **Scale** tool's handles like a part. The top of the box is the
+   water surface.
 3. Set its properties:
 
 | Property | What it does |
@@ -20,6 +21,7 @@ applies to each player.
 | Opacity | How murky the water is: 0 is a clear pool (you see about 32 studs down), 0.7 about 11 studs (default), 1 muddy (about 2 studs) |
 | WaveSpeed | How fast the surface moves (0 stops the waves) |
 | Swimmable | Off makes the water only for looks: players walk through it |
+| Seabed | The ground the Creator paints on the terrain under the water (Sand for new water; None leaves it alone) |
 
 Turned or stretched water boxes work too.
 
@@ -49,6 +51,14 @@ Players swim when the water is deeper than their chest. In shallower water they 
 
 Players hear a splash when they jump in and a swim sound while they swim. The screen turns blue
 while their camera is under water.
+
+## Sea floor
+
+Pick a **Seabed** (Sand, Rock, Dirt, Mud, Grass, Snow, Ice or Cobblestone) and the Creator paints the
+terrain under the water with it: every point inside the box's outline and under its top. Move or
+resize the water and, half a second after you let go, the ground under its new place is painted too.
+Ground the water no longer covers keeps the paint, like a dried-up shore; repaint it with the
+Terrain tool's **Paint**. Opening a world never repaints anything.
 
 ## How it looks from above
 
