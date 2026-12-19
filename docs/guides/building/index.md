@@ -12,4 +12,5 @@ Topics in this section:
 - [Water](water.md)
 - [Physics: Floating, Welds and Explosions](physics.md)
 - [Cars, Boats and Planes](vehicles.md)
+- [Weather, Time of Day and Seasons](weather.md)
 - [Materials](materials.md)
