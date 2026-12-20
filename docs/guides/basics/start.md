@@ -14,6 +14,15 @@ Go.Script.Build() (GSB) is a community platform for building, scripting and play
 - Open Creator, make a world, then publish it with the Publish dialog. It appears in Worlds once published.
 - Optional: turn on authenticator 2FA (TOTP/Google Authenticator) from the Security button — required before you can upload assets.
 
+## In a game
+
+Press **Esc** to open the game menu. Press **Esc** again, or the orange **Resume** button, to go back
+to the game. **Screenshot** takes a picture, **Respawn** starts you again at a spawn point (when the
+world allows it) and **Leave** exits the world. The **Players** and **Settings** tabs are at the top.
+
+In every GoScriptBuild app the orange button is the main action of a window (**Play**, **Publish**,
+**Join Server**, **Resume**) and blue marks what is selected.
+
 !!! note
 
     The website never hosts installers. Always download the client from the GitHub Releases link in the footer.
