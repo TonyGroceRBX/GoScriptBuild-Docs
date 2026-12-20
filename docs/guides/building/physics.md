@@ -15,6 +15,9 @@ Every unanchored part floats or sinks in water by its **Density**, compared with
 For a hull that holds air, give the hull parts a low Density. **WaterDrag** (default 1, 0 to 10)
 sets how much water slows the part.
 
+A part that falls into water starts to float within a tenth of a second: the engine looks through
+each water for new parts six times a second, and pushes the parts already in it on every physics step.
+
 Players sink too when they carry a lot: set a player's **CarryWeight** (kilograms of gear) and from
 25 kg they cannot swim up (see [Water](water.md)).
 

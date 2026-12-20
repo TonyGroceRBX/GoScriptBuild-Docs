@@ -129,6 +129,24 @@ while task.wait(0.1) do
 end
 ```
 
+### How the server runs bots
+
+A world can hold a hundred armed bots. Three things keep that cheap, and a script can notice them:
+
+- **A bot away from every player moves in bigger, fewer steps.** Players only see a bot where it was
+  when its place was last sent, 20 times a second. So with no player within 30 studs the server
+  moves a walking bot 20 times a second, and 10 times a second when the nearest player is more than
+  200 studs away (or nobody is in the world). It covers the same ground at the same `WalkSpeed`.
+  Within 30 studs of a player, in the air, or standing on something that moves (a boat, a lift),
+  it moves on every physics step as before. A server script that reads a far bot's `Position`
+  every step sees it change in those bigger steps.
+- **A held tool takes no part in physics.** While a tool is in a hand or a backpack its parts are
+  frozen to it and cannot be touched, so other parts' `Touched` events do not fire for them.
+  Connect to `Touched` on the tool or on one of its parts (a sword's blade) and the whole tool
+  takes part again for as long as it is held.
+- **A server without a window runs 30 frames a second**, like the hosted servers. Physics and
+  scripts still step 60 times a second.
+
 ## Fair play
 
 The server checks every shot:
