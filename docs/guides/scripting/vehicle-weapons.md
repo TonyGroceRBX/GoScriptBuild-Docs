@@ -16,7 +16,8 @@ Shells and rockets can also blow up where they land, and vehicles can have armou
 
 In the Creator, open **Insert → Weapons → Tank**. You get a Vehicle with:
 
-- a hull and two tracks whose links run round as it drives;
+- a hull and two tracks whose links run round as it drives (the tracks are for looks: the tank
+  rides on its wheels, and a hidden guard inside each track takes the knocks);
 - 8 wheels;
 - a DriverSeat at the front and a GunnerSeat in the turret hatch (it turns with the turret);
 - a turret that turns 25° a second;

@@ -26,9 +26,12 @@ still works as before.)
 
 A player who sits in the seat drives with the movement keys: forward and back for throttle and
 brakes, left and right to steer, **Shift** for the handbrake (the back wheels lock and slide, for
-drifting). Space gets out. The car stops by itself when no one drives it. Once it has
-stopped with no throttle, its wheels hold it where it is, like a parking brake, until someone
-drives it or something hits it hard enough to push it faster than a walk.
+drifting). Space gets out: you step onto the ground beside the vehicle, on your seat's side.
+
+A vehicle with nobody in the driver's seat has its brakes on. It stops quickly, also on a hill,
+and then its wheels hold it where it is, like a parking brake, until someone drives it or
+something hits it hard enough to push it faster than a walk. It does not creep down or across a
+slope. A driver who lets go of the keys only rolls to a stop, without the brakes.
 
 ### VehicleSeat
 
@@ -59,6 +62,16 @@ The wheel's size sets its radius (half of Size.Y).
 
 Heavy vehicles such as tanks use the same parts: more wheels, a lower MaxSpeed, a higher
 Acceleration and BrakePower, and a high Grip.
+
+**Hills.** From a standstill a vehicle gets up a slope only when its Acceleration is stronger than
+gravity's pull along that slope. With the default gravity, Acceleration 10 starts on slopes up to
+about 17°, 16 up to about 28° and 30 on anything it can grip. Faster vehicles also get up with a
+run-up.
+
+**Ride on the wheels.** The wheels carry the vehicle; its other parts should stay clear of the
+ground. A part that collides and hangs lower than about one stud above the wheels' bottoms (a
+track box, a low bumper) wedges on banks and in ditches and the vehicle stops. Turn off
+**CanCollide** on such parts and keep the collision higher up.
 
 ### Vehicle handling
 
