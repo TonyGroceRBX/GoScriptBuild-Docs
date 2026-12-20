@@ -229,12 +229,12 @@ end)
 
 ## Clothing is our own map
 
-GSB clothing uses its own map: one PNG with a box for each face of the torso, the hips, the arms and the legs. The map is being rebuilt, so a shirt or pants may not line up on the avatar yet.
+GSB clothing uses its own map: one PNG with a box for each side of the torso, the arms and the legs. A face is a square PNG laid on the front of the head.
 
 - A shirt paints the torso and both arms.
-- Pants paint the hips and both legs.
+- Pants paint both legs, from the belt to the sole.
 - The head and the hands stay clear.
-- Download the labelled map and the outline-only map from the Clothing Templates page.
+- Download the templates from the [Clothing and Faces (Templates)](../creation/clothing-templates.md) page.
 
 ## Publishing and accounts
 

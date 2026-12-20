@@ -10,19 +10,23 @@ The Avatar Rig tab shows a live 3D preview of your GSB avatar. Set per-part body
 
 !!! note
 
-    Clothing uses the GSB shirt and pants maps: a new 1170 x 1118 high-resolution template (2x) and the original 585 x 559 template, both kept and named by size. Download the blank paint layer and guide overlay from the Clothing (Shirt & Pants) page, paint the panels, and upload the PNG.
+    Clothing uses the GSB shirt and pants maps: a 1170 x 1118 PNG (the old 585 x 559 size still works). Download the templates from the [Clothing and Faces (Templates)](../creation/clothing-templates.md) page, paint under the guide, and upload the PNG.
 
-Shirts paint the torso and both arms; pants paint both legs. The engine bakes each triangle's panel UV from the rest pose, so the picture stays in place while the avatar animates. Upload a shirt or pants from Studio; it goes through review like any other asset.
+Shirts paint the torso and both arms; pants paint both legs. The character is one smooth body, and its file stores where every triangle sits on the map, so the picture stays in place and bends with the body at the shoulders, elbows, hips and knees. Upload a shirt or pants from Create on the website or from the Creator; it goes through review like any other asset.
 
-Hats are attached to the Head, Torso, Arms or Legs of the rig. Faces are a PNG applied to the front of the head. To make a hat or helmet that fits, see [Making Hats and Helmets](hats.md).
+Hats sit on top of the skull and are sized to it. To make a hat or helmet that fits, see [Making Hats and Helmets](hats.md).
+
+A face is a square PNG laid on the front of the head. The head has its own nose, lips, chin and ears, so a face paints the eyes, the brows and the lips. With no face worn, a character shows the default face of its body: a man's on the male body and a woman's on the female body. The face template is on the [Clothing and Faces (Templates)](../creation/clothing-templates.md) page.
 
 ## The character
 
-The GSB character has human proportions with a slightly stylised, sturdy look:
+The GSB character is one smooth body with human proportions, about five and a half heads tall:
 
-- A head about one fifth of the height, on a neck, with ears. The head turns and nods on the neck
-  with each animation. Hats move with the head and are scaled to fit it.
-- Five fingers on each hand, with three joints each, and a thumb that closes around a grip.
+- A sculpted head with a nose, lips, a chin and ears, joined to the shoulders by the neck without a
+  seam. The head turns and nods on the neck with each animation. Hats move with the head and are
+  sized to its skull.
+- Hands that grow out of the wrists, with five fingers of three joints each and a thumb that closes
+  around a grip.
 - Feet that bend at the ankle and the toes, so they roll while walking and running.
 - Arms and legs that bend at the shoulders, elbows, hips and knees without gaps.
 
@@ -34,8 +38,9 @@ it off for a player with `player.UseHeadTurning = false`, or for everyone with
 `PlayerDefaults.UseHeadTurning`. Scripts can read where a player's head looks from
 `player.HeadLook` (X: degrees to the left, Y: degrees up).
 
-The character is 2.075 model units tall (about 7.3 studs in a world). Shirts and pants use the same
-templates as before.
+The character is 2.07 model units tall (about 7.3 studs in a world). Shirts and pants use the same
+boxes as before; the [templates](../creation/clothing-templates.md) now show where the body is in
+each box.
 
 ## Feet on the ground
 

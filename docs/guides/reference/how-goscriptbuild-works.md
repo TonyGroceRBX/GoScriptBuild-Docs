@@ -65,8 +65,8 @@ Meshes, images, audio, models and other uploads each have a number, the asset ID
 ## Avatars and clothing
 
 - Your avatar is saved on the website: body colors and the items you wear. A game receives it as a list of colors and items, each with its type.
-- Shirts and pants are painted on a template: 1170 × 1118 (high resolution) or 585 × 559 (original). A shirt covers the torso and both arms; pants cover both legs. See [Clothing (Shirt & Pants)](../creation/clothing-templates.md).
-- The engine maps clothing from the avatar's rest pose, so the picture stays in place while the avatar animates.
+- Shirts and pants are painted on a template: 1170 × 1118 (high resolution) or 585 × 559 (original). A shirt covers the torso and both arms; pants cover both legs. A face is a square picture on the front of the head. See [Clothing and Faces (Templates)](../creation/clothing-templates.md).
+- The avatar file stores where every triangle of the body sits on the template, so the picture stays in place and bends with the body while the avatar animates.
 - Hats sit on the head the same way in the website preview and in a game.
 
 ## Achievements, purchases and saved data

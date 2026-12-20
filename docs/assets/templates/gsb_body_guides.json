@@ -1,0 +1,99 @@
+{
+  "version": 7,
+  "note": "Heights are fractions down a panel: 0 is its top edge, 1 its bottom edge.",
+  "Torso": {
+    "sides": [
+      "Front",
+      "Back",
+      "Left",
+      "Right"
+    ],
+    "lines": [
+      {
+        "name": "armpit",
+        "down": 0.4552
+      },
+      {
+        "name": "belt",
+        "down": 1.0
+      }
+    ]
+  },
+  "Arm": {
+    "sides": [
+      "Front",
+      "Back",
+      "Left",
+      "Right"
+    ],
+    "lines": [
+      {
+        "name": "shoulder",
+        "down": 0.0
+      },
+      {
+        "name": "elbow",
+        "down": 0.5635
+      },
+      {
+        "name": "wrist",
+        "down": 1.0
+      }
+    ]
+  },
+  "Leg": {
+    "sides": [
+      "Front",
+      "Back",
+      "Left",
+      "Right"
+    ],
+    "lines": [
+      {
+        "name": "belt",
+        "down": 0.0
+      },
+      {
+        "name": "crotch",
+        "down": 0.1448
+      },
+      {
+        "name": "knee",
+        "down": 0.4757
+      },
+      {
+        "name": "ankle",
+        "down": 0.8981
+      },
+      {
+        "name": "sole",
+        "down": 1.0
+      }
+    ]
+  },
+  "panelsUsed": {
+    "LeftArm.Back": 456,
+    "LeftArm.Front": 419,
+    "LeftArm.Left": 392,
+    "LeftArm.Right": 421,
+    "LeftLeg.Back": 940,
+    "LeftLeg.Bottom": 201,
+    "LeftLeg.Front": 954,
+    "LeftLeg.Left": 475,
+    "LeftLeg.Right": 614,
+    "RightArm.Back": 456,
+    "RightArm.Front": 419,
+    "RightArm.Left": 421,
+    "RightArm.Right": 392,
+    "RightLeg.Back": 940,
+    "RightLeg.Bottom": 193,
+    "RightLeg.Front": 954,
+    "RightLeg.Left": 614,
+    "RightLeg.Right": 475,
+    "Torso.Back": 1254,
+    "Torso.Front": 1152,
+    "Torso.Left": 334,
+    "Torso.Right": 334,
+    "Torso.Top": 468
+  }
+}

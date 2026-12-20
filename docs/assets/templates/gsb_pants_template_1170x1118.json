@@ -1,0 +1,138 @@
+{
+  "template": "gsb_pants_template_1170x1118",
+  "description": "GoScriptBuild pants map. Paint the listed faces only.",
+  "image_size": [
+    1170,
+    1118
+  ],
+  "logical_size": [
+    585,
+    559
+  ],
+  "scale": 2,
+  "covers": [
+    "RightLeg",
+    "LeftLeg"
+  ],
+  "panels": {
+    "RightLeg.Top": [
+      434,
+      578,
+      128,
+      128
+    ],
+    "RightLeg.Left": [
+      38,
+      710,
+      128,
+      256
+    ],
+    "RightLeg.Back": [
+      170,
+      710,
+      128,
+      256
+    ],
+    "RightLeg.Right": [
+      302,
+      710,
+      128,
+      256
+    ],
+    "RightLeg.Front": [
+      434,
+      710,
+      128,
+      256
+    ],
+    "RightLeg.Bottom": [
+      434,
+      970,
+      128,
+      128
+    ],
+    "LeftLeg.Top": [
+      616,
+      578,
+      128,
+      128
+    ],
+    "LeftLeg.Front": [
+      616,
+      710,
+      128,
+      256
+    ],
+    "LeftLeg.Left": [
+      748,
+      710,
+      128,
+      256
+    ],
+    "LeftLeg.Back": [
+      880,
+      710,
+      128,
+      256
+    ],
+    "LeftLeg.Right": [
+      1012,
+      710,
+      128,
+      256
+    ],
+    "LeftLeg.Bottom": [
+      616,
+      970,
+      128,
+      128
+    ]
+  },
+  "body": "gsb_pants_body_1170x1118.png",
+  "guides": {
+    "RightLeg": [
+      {
+        "name": "belt",
+        "down": 0.0
+      },
+      {
+        "name": "crotch",
+        "down": 0.1448
+      },
+      {
+        "name": "knee",
+        "down": 0.4757
+      },
+      {
+        "name": "ankle",
+        "down": 0.8981
+      },
+      {
+        "name": "sole",
+        "down": 1.0
+      }
+    ],
+    "LeftLeg": [
+      {
+        "name": "belt",
+        "down": 0.0
+      },
+      {
+        "name": "crotch",
+        "down": 0.1448
+      },
+      {
+        "name": "knee",
+        "down": 0.4757
+      },
+      {
+        "name": "ankle",
+        "down": 0.8981
+      },
+      {
+        "name": "sole",
+        "down": 1.0
+      }
+    ]
+  }
+}

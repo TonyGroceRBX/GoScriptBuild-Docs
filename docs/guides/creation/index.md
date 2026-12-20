@@ -6,5 +6,5 @@ title: Creation
 
 Topics in this section:
 
-- [Clothing (Shirt & Pants)](clothing-templates.md)
+- [Clothing and Faces (Templates)](clothing-templates.md)
 - [Animation Editor](animation-editor.md)

@@ -1,0 +1,31 @@
+{
+  "template": "gsb_face_template_1024x1024",
+  "description": "GoScriptBuild face map: a square picture laid flat on the front of the head. Positions are fractions of the picture, from its left and top edge.",
+  "eyes": [
+    [
+      0.34375,
+      0.41
+    ],
+    [
+      0.65625,
+      0.41
+    ]
+  ],
+  "brows": 0.345,
+  "under_the_nose": 0.668,
+  "lips": {
+    "y": 0.7616,
+    "left": 0.363,
+    "right": 0.637
+  },
+  "sizes": [
+    [
+      512,
+      512
+    ],
+    [
+      1024,
+      1024
+    ]
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "template": "gsb_pants_template_585x559",
+  "description": "GoScriptBuild pants map. Paint the listed faces only.",
+  "image_size": [
+    585,
+    559
+  ],
+  "logical_size": [
+    585,
+    559
+  ],
+  "scale": 1,
+  "covers": [
+    "RightLeg",
+    "LeftLeg"
+  ],
+  "panels": {
+    "RightLeg.Top": [
+      217,
+      289,
+      64,
+      64
+    ],
+    "RightLeg.Left": [
+      19,
+      355,
+      64,
+      128
+    ],
+    "RightLeg.Back": [
+      85,
+      355,
+      64,
+      128
+    ],
+    "RightLeg.Right": [
+      151,
+      355,
+      64,
+      128
+    ],
+    "RightLeg.Front": [
+      217,
+      355,
+      64,
+      128
+    ],
+    "RightLeg.Bottom": [
+      217,
+      485,
+      64,
+      64
+    ],
+    "LeftLeg.Top": [
+      308,
+      289,
+      64,
+      64
+    ],
+    "LeftLeg.Front": [
+      308,
+      355,
+      64,
+      128
+    ],
+    "LeftLeg.Left": [
+      374,
+      355,
+      64,
+      128
+    ],
+    "LeftLeg.Back": [
+      440,
+      355,
+      64,
+      128
+    ],
+    "LeftLeg.Right": [
+      506,
+      355,
+      64,
+      128
+    ],
+    "LeftLeg.Bottom": [
+      308,
+      485,
+      64,
+      64
+    ]
+  },
+  "body": "gsb_pants_body_1170x1118.png",
+  "guides": {
+    "RightLeg": [
+      {
+        "name": "belt",
+        "down": 0.0
+      },
+      {
+        "name": "crotch",
+        "down": 0.1448
+      },
+      {
+        "name": "knee",
+        "down": 0.4757
+      },
+      {
+        "name": "ankle",
+        "down": 0.8981
+      },
+      {
+        "name": "sole",
+        "down": 1.0
+      }
+    ],
+    "LeftLeg": [
+      {
+        "name": "belt",
+        "down": 0.0
+      },
+      {
+        "name": "crotch",
+        "down": 0.1448
+      },
+      {
+        "name": "knee",
+        "down": 0.4757
+      },
+      {
+        "name": "ankle",
+        "down": 0.8981
+      },
+      {
+        "name": "sole",
+        "down": 1.0
+      }
+    ]
+  }
+}

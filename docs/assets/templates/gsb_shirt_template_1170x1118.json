@@ -1,0 +1,169 @@
+{
+  "template": "gsb_shirt_template_1170x1118",
+  "description": "GoScriptBuild shirt map. Paint the listed faces only.",
+  "image_size": [
+    1170,
+    1118
+  ],
+  "logical_size": [
+    585,
+    559
+  ],
+  "scale": 2,
+  "covers": [
+    "Torso",
+    "RightArm",
+    "LeftArm"
+  ],
+  "panels": {
+    "Torso.Top": [
+      462,
+      16,
+      256,
+      128
+    ],
+    "Torso.Right": [
+      330,
+      148,
+      128,
+      256
+    ],
+    "Torso.Front": [
+      462,
+      148,
+      256,
+      256
+    ],
+    "Torso.Left": [
+      722,
+      148,
+      128,
+      256
+    ],
+    "Torso.Back": [
+      854,
+      148,
+      256,
+      256
+    ],
+    "Torso.Bottom": [
+      462,
+      408,
+      256,
+      128
+    ],
+    "RightArm.Top": [
+      434,
+      578,
+      128,
+      128
+    ],
+    "RightArm.Left": [
+      38,
+      710,
+      128,
+      256
+    ],
+    "RightArm.Back": [
+      170,
+      710,
+      128,
+      256
+    ],
+    "RightArm.Right": [
+      302,
+      710,
+      128,
+      256
+    ],
+    "RightArm.Front": [
+      434,
+      710,
+      128,
+      256
+    ],
+    "RightArm.Bottom": [
+      434,
+      970,
+      128,
+      128
+    ],
+    "LeftArm.Top": [
+      616,
+      578,
+      128,
+      128
+    ],
+    "LeftArm.Front": [
+      616,
+      710,
+      128,
+      256
+    ],
+    "LeftArm.Left": [
+      748,
+      710,
+      128,
+      256
+    ],
+    "LeftArm.Back": [
+      880,
+      710,
+      128,
+      256
+    ],
+    "LeftArm.Right": [
+      1012,
+      710,
+      128,
+      256
+    ],
+    "LeftArm.Bottom": [
+      616,
+      970,
+      128,
+      128
+    ]
+  },
+  "body": "gsb_shirt_body_1170x1118.png",
+  "guides": {
+    "Torso": [
+      {
+        "name": "armpit",
+        "down": 0.4552
+      },
+      {
+        "name": "belt",
+        "down": 1.0
+      }
+    ],
+    "RightArm": [
+      {
+        "name": "shoulder",
+        "down": 0.0
+      },
+      {
+        "name": "elbow",
+        "down": 0.5635
+      },
+      {
+        "name": "wrist",
+        "down": 1.0
+      }
+    ],
+    "LeftArm": [
+      {
+        "name": "shoulder",
+        "down": 0.0
+      },
+      {
+        "name": "elbow",
+        "down": 0.5635
+      },
+      {
+        "name": "wrist",
+        "down": 1.0
+      }
+    ]
+  }
+}
