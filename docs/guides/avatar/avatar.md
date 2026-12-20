@@ -38,7 +38,7 @@ it off for a player with `player.UseHeadTurning = false`, or for everyone with
 `PlayerDefaults.UseHeadTurning`. Scripts can read where a player's head looks from
 `player.HeadLook` (X: degrees to the left, Y: degrees up).
 
-The character is 2.07 model units tall (about 7.3 studs in a world). Shirts and pants use the same
+The character is 2.07 model units tall (about 7.7 studs in a world). Shirts and pants use the same
 boxes as before; the [templates](../creation/clothing-templates.md) now show where the body is in
 each box.
 
