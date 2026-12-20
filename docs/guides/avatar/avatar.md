@@ -4,7 +4,7 @@ title: Avatar & Clothing
 
 # Avatar & Clothing
 
-The Avatar Rig tab shows a live 3D preview of your GSB avatar. Set per-part body colors and equip owned shirts, pants, hats and faces; the preview updates as you change them. Your saved rig loads when you join a world.
+The Avatar page shows a live 3D preview of your GSB avatar. Pick a body type, a build and skin colors, then choose a face, a shirt, pants and a hat or hair from the wardrobe, which lists the items you own and the free ones. The preview updates as you change them, and your saved avatar loads when you join a world.
 
 ## Clothing
 
@@ -14,7 +14,9 @@ The Avatar Rig tab shows a live 3D preview of your GSB avatar. Set per-part body
 
 Shirts paint the torso and both arms; pants paint both legs. The character is one smooth body, and its file stores where every triangle sits on the map, so the picture stays in place and bends with the body at the shoulders, elbows, hips and knees. Upload a shirt or pants from Create on the website or from the Creator; it goes through review like any other asset.
 
-Hats sit on top of the skull and are sized to it. To make a hat or helmet that fits, see [Making Hats and Helmets](hats.md).
+A character always wears a shirt and pants. Where an avatar has none of its own, it wears the default GSB shirt or pants, on the website and in every world.
+
+Hats sit on top of the skull and are sized to it. Hair is a hat item too, so a character wears a hat or a hair, not both. The GSB Cap, Short Hair and Bob Cut are free. To make a hat, a helmet or a hair that fits, see [Making Hats and Helmets](hats.md).
 
 A face is a square PNG laid on the front of the head. The head has its own nose, lips, chin and ears, so a face paints the eyes, the brows and the lips. With no face worn, a character shows the default face of its body: a man's on the male body and a woman's on the female body. The face template is on the [Clothing and Faces (Templates)](../creation/clothing-templates.md) page.
 

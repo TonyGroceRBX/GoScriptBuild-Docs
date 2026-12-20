@@ -8,6 +8,10 @@ A hat is a model (`.glb`, `.gltf` or `.obj`) uploaded as the hat asset type. The
 the top of the character's skull, sizes it to the skull and moves it with the head. Make it in hat
 space, using the sizes on this page, and it fits both the male and the female head.
 
+Hair is made the same way and uploaded as a hat, so a character wears a hat or a hair, not both.
+For strands with ragged tips in a `.glb`, give the texture a clear (transparent) background and set
+the material's alpha mode to `MASK`: the website and the game then cut the clear parts away.
+
 ## Hat space
 
 - The origin (0, 0, 0) is the **crown**: the top centre of the skull.

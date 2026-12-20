@@ -9,6 +9,7 @@ Shirts, pants and faces are flat PNG pictures. The character is one smooth body 
 - A **shirt** or **pants** map is **1170 x 1118 pixels**. The old **585 x 559** size still works.
 - A **face** is a **square** picture, **512 x 512** or **1024 x 1024**.
 - Transparent pixels show the skin.
+- A character with no shirt or no pants wears the default GSB shirt or pants, so no character goes bare.
 
 You do not need any other tool: paint a template in any picture editor and upload the PNG.
 
