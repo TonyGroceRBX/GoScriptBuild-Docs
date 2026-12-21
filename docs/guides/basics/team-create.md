@@ -4,9 +4,9 @@ title: Team Create
 
 # Team Create
 
-Team Create lets several people edit one world at the same time, each in their own Creator. One
-person hosts: their Creator holds the real project and its saves. Everyone else joins and gets
-a copy of the project that stays in step with the host's.
+Team Create lets several people edit one world at the same time, each in their own Creator, from
+anywhere in the world. One person hosts: the real project and its saves stay on their computer.
+Everyone else joins and gets a copy of the project that stays in step with the host's.
 
 ## Host a world
 
@@ -15,9 +15,26 @@ a copy of the project that stays in step with the host's.
 3. Press **Team Create** on the ribbon (right of Insert), or choose **File → Team Create…**, and
    stay on **Host this world**.
 4. Under **Who may join**, type the usernames of the people you invite, separated by commas.
-5. Press **Start hosting**. The window closes and the **Team Create box** opens in the top-right
-   corner of the 3D view.
-6. Press **Copy invite** in the box and send the invite privately to the people on your list.
+5. Leave **Run as its own server** and **Open the port on my router automatically (UPnP)** ticked.
+6. Press **Start hosting**. The Creator saves the world and starts your **Team Create server**. After
+   a few seconds you join it, and the **Team Create box** opens in the top-right corner of the 3D view.
+7. Press **Copy invite** in the box and send the invite privately to the people on your list.
+
+### Your Team Create server
+
+With **Run as its own server**, the session runs in a separate GoScriptBuild program with no window:
+
+- It keeps running when you close your Creator. To get back in, open the same project and press
+  **Start hosting** again: you join the server that is already running.
+- It saves the team's changes to your project every minute, and once more when it stops.
+- **Stop server** in the Team Create box saves and ends it for everyone.
+- You join it like everyone else, so you work in a copy too (in the Creator's data folder under
+  `TeamCreate`). The real project is the one the server saves. Do not edit the original project in
+  another tab while the server runs.
+- Its log is `logs/team-server.log` in the GoScriptBuild data folder.
+
+Untick **Run as its own server** to host inside your own Creator, as before: the session then ends
+when you close it.
 
 ## The Team Create box
 
@@ -29,8 +46,8 @@ cube). It shows:
 - Everyone in the session, each with their colour (the same colour as their head and selection
   boxes in the view). **(host)** marks the host and **(you)** marks you.
 - **Remove** next to a member (host only) sends them out of the session.
-- **Copy invite** (host only), and **Stop hosting** or **Leave**. Stopping ends the session for
-  everyone; members keep their copy.
+- **Copy invite** (host only), and **Stop server**, **Stop hosting** or **Leave**. Stopping ends the
+  session for everyone; members keep their copy.
 - The session **chat**. Type in the box at the bottom and press Enter or **Send**. Only the people in
   this session see it, and it is not saved. Messages are plain text, up to 300 characters, and
   a few per second at most.
@@ -45,11 +62,15 @@ more joins.
 
 ### Can others reach you?
 
-The host's Creator listens on UDP port **24222** (you can change it before you start).
+The host listens on UDP port **24222** (you can change it before you start).
 
-- **Same home or office network:** nothing to set up. The invite already has your local address.
-- **Over the internet:** forward the port on your router (UDP, to the computer that hosts), and
-  replace the address in the invite with your public address.
+- **Your own server with UPnP ticked:** the server asks your router to open the port and puts your
+  public address in the invite, so people in other countries can join. The router rule is removed
+  when the server stops.
+- **If your router has UPnP turned off:** forward the UDP port on your router to the computer that
+  hosts. The invite still has your public address.
+- **Same home or office network:** someone on your network can replace the address in the invite
+  with your computer's local address, if the public one does not work for them.
 
 ## Join a session
 
