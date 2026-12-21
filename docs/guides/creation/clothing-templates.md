@@ -131,7 +131,7 @@ Faces drawn for the old round head still work and their eyes land on the eyes. T
 
 !!! note
 
-    Set up an authenticator app and verify your email before you upload. Clothing costs 10 GSB Bucks per upload. Worlds are free.
+    Set up an authenticator app and verify your email before you upload. Clothing usually costs 10 GSB Bucks per upload (the upload page shows the current price, which can be lower during deals). Worlds are free.
 
 ## How it renders
 

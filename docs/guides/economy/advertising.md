@@ -31,7 +31,7 @@ You can advertise one of your own worlds or shop assets with a banner. Ads appea
 
 ## Impressions and rates
 
-- In the bar, 1 GSB Coin buys 10 impressions and 1 GSB Buck buys 100 impressions. A side card gets half as many.
+- In the bar, 1 GSB Coin usually buys 10 impressions and 1 GSB Buck 100 impressions. A side card gets half as many. The Advertise page shows the current rates, which can change during deals.
 - Creator Pass members get bonus impressions added to a new campaign.
 - The serve endpoint books one impression when the card is shown. The card is reused for the rest of the session, so a page reload does not spend another impression.
 - Clicks are counted separately. The Advertise panel shows impressions served, impressions purchased and clicks for each campaign.

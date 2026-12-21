@@ -241,7 +241,7 @@ GSB clothing uses its own map: one PNG with a box for each side of the torso, th
 - Upload from the website Studio page or straight from the Creator with Publish.
 - A verified email address is needed for any upload.
 - An authenticator app (TOTP) is needed for any upload.
-- Shirts, pants, faces, sounds and animations cost 10 GSB Bucks. Hats, models and meshes cost 25. Worlds are free.
+- Shirts, pants, faces, sounds and animations usually cost 10 GSB Bucks. Hats, models and meshes usually cost 25. The upload page shows the current price, which can change during deals. Worlds are free.
 - The site stores gzip files up to 2 MB and rejects any file that unpacks past its limit.
 - The website API is documented on the API Reference page. Every call needs the same bearer token the Creator uses.
 

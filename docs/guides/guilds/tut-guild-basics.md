@@ -9,7 +9,7 @@ Guilds are player groups on goscriptbuild.com. This tutorial walks through creat
 ## Create a guild
 
 - Go to the Guilds tab and click "Create guild."
-- Non-staff accounts pay 500 GSB Coins (staff/founders create free).
+- Non-staff accounts pay 500 GSB Coins (staff/founders create free). The price can change during deals; the Create guild button shows the current one.
 - Enter a name (3-32 characters) and optional description.
 - You become the Owner of the new guild.
 
