@@ -15,10 +15,12 @@ Everyone else joins and gets a copy of the project that stays in step with the h
 3. Press **Team Create** on the ribbon (right of Insert), or choose **File → Team Create…**, and
    stay on **Host this world**.
 4. Under **Who may join**, type the usernames of the people you invite, separated by commas.
-5. Leave **Run as its own server** and **Open the port on my router automatically (UPnP)** ticked.
+5. Leave **Run as its own server**, **Open the port on my router automatically (UPnP)** and
+   **Show it on the website to the people on my list** ticked.
 6. Press **Start hosting**. The Creator saves the world and starts your **Team Create server**. After
    a few seconds you join it, and the **Team Create box** opens in the top-right corner of the 3D view.
-7. Press **Copy invite** in the box and send the invite privately to the people on your list.
+7. The people on your list now find the session on the **Create** page of goscriptbuild.com. You
+   can also press **Copy invite** in the box and send the invite privately.
 
 ### Your Team Create server
 
@@ -74,6 +76,18 @@ The host listens on UDP port **24222** (you can change it before you start).
 
 ## Join a session
 
+### From the website
+
+1. Sign in on goscriptbuild.com and in the Creator (**Account** panel), with the same account.
+2. Open the **Create** page. Sessions you are invited to are listed under **Team Create**.
+3. Press **Join in Creator**. The Creator opens on the **Join** tab.
+4. Press **Join**. No code is needed: the website tells the host who you are.
+
+A session shows only to the people on the host's list, and only while the host's Team Create server
+is running.
+
+### With an invite
+
 1. Sign in on the **Account** panel. Your username must be on the host's list.
 2. Choose **File → Team Create…**, then the **Join** tab.
 3. Paste the invite into **Invite**. The address, port and code fill in by themselves.
@@ -125,6 +139,9 @@ unsaved changes in it. Then you see a message instead, so your work is not overw
 - Members can only write inside the project folder. The Creator's own settings, add-ons and the
   project file cannot be changed through Team Create.
 - The session code is never sent over the network; joining proves the code another way.
+- Joining from the website uses a one-time ticket that works for that session only, for 5 minutes.
+  The host's server asks the website whose ticket it is, so nobody can join under someone else's
+  name. Your sign-in is sent only to the website, never to the host.
 - Edits are not encrypted on the way. Host on networks you trust.
 - The host's Creator checks every edit and every file a member sends, and members check what the
   host sends.
