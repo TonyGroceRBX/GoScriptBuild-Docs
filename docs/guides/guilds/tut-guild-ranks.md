@@ -11,7 +11,7 @@ Your website guild roles should map directly to in-game squads or ranks. This ke
 - Guild Owner → Commander (can call in support, access officer spawn).
 - Guild Admin → NCO (leads a squad, can promote Riflemen within limits).
 - Guild Member → Rifleman (standard infantry).
-- Custom ranks (up to 20 total) → extra squads such as Medic, Sniper or Engineer. A new rank costs 25 GSB Bucks; the Founder adds ranks free.
+- Custom ranks (up to 20 total) → extra squads such as Medic, Sniper or Engineer. A new rank usually costs 25 GSB Bucks (the rank editor shows the current price); the Founder adds ranks free.
 
 ```lua
 -- Example role → squad mapping (server-side Lua)

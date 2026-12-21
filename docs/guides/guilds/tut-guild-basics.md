@@ -18,7 +18,7 @@ Guilds are player groups on goscriptbuild.com. This tutorial walks through creat
 - Owner: full control (guild creator). Can change any role, edit description, set allies/enemies, delete the guild.
 - Admin: can change member roles below rank 50, edit settings, invite, kick/ban lower-ranked members and moderate the wall.
 - Member: default role. Can chat and post to the wall.
-- A guild can have at most 20 ranks. A new rank costs 25 GSB Bucks (Founder free); renaming the guild costs 100 GSB Bucks (Founder free).
+- A guild can have at most 20 ranks. A new rank usually costs 25 GSB Bucks (Founder free); renaming the guild usually costs 100 GSB Bucks (Founder free). The guild page shows the current prices, which can change during deals.
 
 ## Invite and join
 

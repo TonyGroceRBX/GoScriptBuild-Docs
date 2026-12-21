@@ -25,8 +25,8 @@ Guilds are player groups on goscriptbuild.com. Create a guild, invite friends, m
 ## Ranks, fees and limits
 
 - A guild can have at most 20 ranks, including Owner, Admin and Member.
-- Adding a rank costs 25 GSB Bucks. Editing an existing rank is free. The Founder account adds ranks free.
-- Renaming the guild costs 100 GSB Bucks. Other guild settings are free. The Founder account renames free.
+- Adding a rank usually costs 25 GSB Bucks (the rank editor shows the current price). Editing an existing rank is free. The Founder account adds ranks free.
+- Renaming the guild usually costs 100 GSB Bucks (the settings page shows the current price). Other guild settings are free. The Founder account renames free.
 - The server checks the balance and the 20-rank limit in the same database batch as the write, so two requests cannot spend the same Bucks or create rank 21.
 - Rank hierarchy is shown highest first. Keep ranks below your own when you create or assign them.
 
