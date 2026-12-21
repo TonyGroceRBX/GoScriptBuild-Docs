@@ -10,6 +10,7 @@ Topics in this section:
 - [The Creator](creator.md)
 - [Team Create](team-create.md)
 - [AI Script Helper](ai-helper.md)
+- [Host a server](hosting-a-server.md)
 - [Share a project as one file](sharing-projects.md)
 - [Version history](version-history.md)
 - [Versions and updates](versions.md)
