@@ -27,6 +27,15 @@ The quickest start is the **Clash Ring** template in the Creator's new-world lis
   moves short. A key pressed just before a move ends is kept and done next. Getting hit stops your
   own move, so its hit does not land.
 - Fighters hold their guard up between moves.
+- Finishing moves: the knockout that wins the match shows **FINISH HIM!** or **FINISH HER!** (by
+  the loser's body type). The loser stands dazed and the winner has 5 seconds to walk up and press
+  a move: **J**, **U**, **I** or **L** is a sky launch, **K** a whirlwind kick, **O** a ninja slam,
+  and **Q** or **P** a fire blast (from any distance). If time runs out, the loser simply falls.
+  The sparring bot does finishers too.
+- Sound and effects: every hit plays a punch sound (a heavier one for big hits, a dull one for a
+  blocked hit), an announcer calls the rounds, "Fight!", "Final round", "Flawless victory" and
+  the winner, and hits throw red sparks (yellow when blocked). To turn the red sparks off, set
+  `BLOOD = false` at the top of `FightRules`: every hit then throws yellow sparks.
 - The winner stays in the ring and the next player in line fights them. Everyone else watches from
   the stands.
 - Every player has a level from 1 to 10 that rises when they win and falls when they lose. A player
@@ -45,6 +54,13 @@ The side view uses the scripted camera (`Camera.Mode = Enums.CameraMode.Scripted
 movement (`Player.MovementMode = Enums.PlayerMovementMode.Scripted`): the screen script moves the
 fighter with `Player:Move` and picks the walk, idle and jump animations itself. Moves play as
 animation layers (`Animator:PlayLayer`), which can run faster than the clip's own speed.
+
+The sounds are files in the project's `assets/local/sounds` folder (free CC0 sounds; see
+`CREDITS.txt` there). `FightRules` loads each one into a `Sound` with an audio asset whose
+`LocalFilePath` is `assets/local/sounds/<name>.ogg`, and players download the file from the server
+when the sound loads. Your own sound files must be inside `assets/local/` too, or players
+cannot download them. The sparks are `Particles` objects on each fighter that `FightRules` fires
+with `:Emit(count)`.
 
 ## Required objects in Explorer
 
