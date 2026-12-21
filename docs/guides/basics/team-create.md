@@ -64,7 +64,8 @@ more joins.
 
 ### Can others reach you?
 
-The host listens on UDP port **24222** (you can change it before you start).
+The host listens on UDP port **24230** (you can change it before you start). If that port is already in use on
+your computer, for example by another Team Create server, the next free port is used and shown in the invite.
 
 - **Your own server with UPnP ticked:** the server asks your router to open the port and puts your
   public address in the invite, so people in other countries can join. The router rule is removed

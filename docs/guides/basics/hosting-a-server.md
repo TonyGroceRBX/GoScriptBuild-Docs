@@ -24,7 +24,7 @@ Any of these opens it:
 | **Server name** | The name players see in the server list. |
 | **Genre** | The genre players see. |
 | **Max players** | How many players can be on the server at once (1 to 1000). |
-| **UDP port** | The port players connect to. The default is `24221`. |
+| **UDP port** | The port players connect to. The default is `24221`. If another server on this computer already uses it, the next free port is used (never `24222`, which every server shares to show up in server lists) and a listing is updated to it. |
 | **List on website** | **Don't list it**, or one of your listings. |
 | **Open the port on my router automatically (UPnP)** | Asks your router to open the port while the server runs. |
 
@@ -49,7 +49,8 @@ Click **Start Server**.
 2. Make a listing in the Creator: **File → Publish**, and choose **My own server**. Enter the
    public address players should connect to and the port.
 3. In the Host a Server window, pick that listing under **List on website**. The port is taken
-   from the listing.
+   from the listing, unless another server on this computer already uses it: then the server takes
+   the next free port and the listing is updated to it.
 4. Start the server. While it runs, the listing shows as online on the website, with the player
    count. About 90 seconds after the server stops, the listing shows as offline.
 
@@ -66,3 +67,9 @@ Players connect over **UDP** on your server's port.
   port by hand in your router's settings, to the computer that runs the server.
 - Players on your own network see the server in the Creator's **Join LAN Server** list without
   any of this.
+
+## Several servers on one computer
+
+You can run as many servers as your computer can handle, together with Team Create servers. Start
+each one from the Host a Server window: each gets its own free port, opens it on your router with
+UPnP, and shows up in server lists. A listed server tells the website which port it uses.
