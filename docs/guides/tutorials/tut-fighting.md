@@ -13,9 +13,20 @@ The quickest start is the **Clash Ring** template in the Creator's new-world lis
 
 - Best of three 60-second rounds in a roped ring, with health bars, a power meter, a timer and
   round markers.
-- Moves: **J** or left click jab, **K** kick, **L** uppercut, hold **F** to block (a blocked hit
-  does a fifth of its damage), **Q** fire burst when your power meter is full. Three or more hits
-  in a row are a combo and hit a little harder.
+- Fights are seen from the side, like a 2D fighting game. While you fight, the camera follows both
+  fighters from the side and zooms out as they move apart, and your fighter stays on one line
+  across the ring, always facing the other fighter. Back in the stands you have the normal camera.
+- Moving: **A** / **D** walk (slower when you back away), **W** or **Space** jump. **W** while
+  walking toward the other fighter is a front flip, **W** while backing away a back flip, and
+  **S** + **W** a ninja jump. No hit lands on you during a flip or a ninja jump.
+- Attacks: **J** (or left click) jab, **U** cross, **I** hook, **K** kick, **O** flying knee,
+  **L** uppercut (knocks the other fighter back), **P** three-hit combo (uses half your power),
+  **Q** fire burst when your power meter is full. Hold **F** to block: a blocked hit does a fifth of
+  its damage. Three or more hits in a row are a combo and hit a little harder.
+- Every move plays to its end before you can do the next one, so pressing keys fast does not cut
+  moves short. A key pressed just before a move ends is kept and done next. Getting hit stops your
+  own move, so its hit does not land.
+- Fighters hold their guard up between moves.
 - The winner stays in the ring and the next player in line fights them. Everyone else watches from
   the stands.
 - Every player has a level from 1 to 10 that rises when they win and falls when they lose. A player
@@ -24,9 +35,16 @@ The quickest start is the **Clash Ring** template in the Creator's new-world lis
 - The server decides every hit; a player's game only sends which key was pressed (see the steps
   below for why).
 
-The rules are in `ScriptService.FightRules` and the screen in `Environment.FightScreen`. The numbers
-at the top of `FightRules` (round time, damage, range and cooldown of each move) are the easiest
-things to change.
+The rules are in `ScriptService.FightRules` and the screen and controls in
+`Environment.FightScreen`. The tables at the top of `FightRules` are the easiest things to change:
+round time, and for each move its animation, playing speed, range, damage and when each hit lands.
+If you change a move's animation or speed, change it in the `MOVES` table at the top of
+`FightScreen` too, so both agree how long the move lasts.
+
+The side view uses the scripted camera (`Camera.Mode = Enums.CameraMode.Scripted`) and scripted
+movement (`Player.MovementMode = Enums.PlayerMovementMode.Scripted`): the screen script moves the
+fighter with `Player:Move` and picks the walk, idle and jump animations itself. Moves play as
+animation layers (`Animator:PlayLayer`), which can run faster than the clip's own speed.
 
 ## Required objects in Explorer
 

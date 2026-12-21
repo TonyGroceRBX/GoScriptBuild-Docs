@@ -28,7 +28,9 @@ The GSB character is one smooth body with human proportions, about five and a ha
   seam. The head turns and nods on the neck with each animation. Hats move with the head and are
   sized to its skull.
 - Hands that grow out of the wrists, with five fingers of three joints each and a thumb that closes
-  around a grip.
+  around a grip. Every animation sets a hand pose: loose and relaxed with the fingers together
+  (standing, walking, running), closed around a handle (tools and weapons), or a fist with the
+  thumb folded over the fingers (punches and kicks).
 - Feet that bend at the ankle and the toes, so they roll while walking and running.
 - Arms and legs that bend at the shoulders, elbows, hips and knees without gaps.
 
