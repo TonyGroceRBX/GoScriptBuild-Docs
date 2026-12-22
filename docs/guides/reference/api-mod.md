@@ -13,5 +13,5 @@ Staff-only endpoints for moderation. All require a valid session and an Action P
 - DELETE /api/mod/ipbans — remove an IP ban (ip).
 - POST /api/mod/massban — mass ban by username prefix and/or IPs (username_prefix, ips[], reason, pin).
 - POST /api/mod/assets/:id — ban/unban/delete an asset (action, reason, pin).
-- POST /api/mod/places/:id — ban/unban/delete a world (action, reason, pin).
+- POST /api/mod/places/:id — ban/unban/delete a world, or set its age rating (action, reason, pin; action=rate with age_rating 13, 16, 18 or empty).
 - GET /api/mod/logs — moderation log.
