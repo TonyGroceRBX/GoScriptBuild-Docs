@@ -107,5 +107,15 @@ A local playtest runs a test server and a game window, and each loads the whole 
 - When you press Play, the Creator stops drawing its 3D view and slows down until the test ends. A message in the middle of the window says so.
 - When the test starts, the Creator closes the map you are testing (it was just saved) and shows **Playtest running**. Nothing is lost.
 - When you stop the test, the map opens again at the same camera view. A loading screen shows **Opening the map again** until it is ready.
+- To work on the map while the test is still running, press **Load Creator World Back Anyway** on the message. The map opens again and the Creator runs at full speed. This uses more memory, so on a PC with little memory the test may slow down.
 
 The map stays open, with only the 3D view paused, when it has unsaved changes, during Team Create, and when you host a LAN test. On a PC with little memory, close other large programs such as web browsers before you playtest a big map.
+
+## Opening a world
+
+When the Creator opens a world, a loading bar shows how many of the world's objects are built, the percentage, and about how long is left. When it reaches 100%, the screen changes to **Starting the world** and counts the meshes and pictures still loading. You can already look around then; the screen closes by itself when they are all loaded.
+
+## Project files for players
+
+Players in a playtest or an online game download your project's own meshes, pictures and sounds from the game server, so they must be inside the project's `assets/local/` folder. The server sends each file once to each player, a little at a time, so a big map does not fill the memory of the server or the players' PCs.
+
