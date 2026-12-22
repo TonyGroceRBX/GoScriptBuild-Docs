@@ -99,3 +99,13 @@ Because Auto follows the preset, Auto Quality lowers the draw distance too when 
 ## Mesh Detail
 
 Far-away meshes and unions are drawn with fewer triangles. **Low** lowers detail soonest and is the fastest. **Full** always draws every triangle. **Auto** follows the preset (see the table above). Textures already switch to smaller copies with distance on every setting.
+
+## Playtesting in the Creator
+
+A local playtest runs a test server and a game window, and each loads the whole map. To leave room for them, the Creator does this on its own:
+
+- When you press Play, the Creator stops drawing its 3D view and slows down until the test ends. A message in the middle of the window says so.
+- When the test starts, the Creator closes the map you are testing (it was just saved) and shows **Playtest running**. Nothing is lost.
+- When you stop the test, the map opens again at the same camera view. A loading screen shows **Opening the map again** until it is ready.
+
+The map stays open, with only the 3D view paused, when it has unsaved changes, during Team Create, and when you host a LAN test. On a PC with little memory, close other large programs such as web browsers before you playtest a big map.
