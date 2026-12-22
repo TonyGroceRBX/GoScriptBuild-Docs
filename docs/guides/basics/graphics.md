@@ -105,7 +105,7 @@ Far-away meshes and unions are drawn with fewer triangles. **Low** lowers detail
 A local playtest runs a test server and a game window, and each loads the whole map. To leave room for them, the Creator does this on its own:
 
 - When you press Play, the Creator stops drawing its 3D view and slows down until the test ends. A message in the middle of the window says so.
-- When the test starts, the Creator closes the map you are testing (it was just saved) and shows **Playtest running**. Nothing is lost.
+- Right after the save, the Creator closes the map you are testing, stops loading meshes and pictures, and frees the memory they used. It shows **Playtest running**. Nothing is lost.
 - When you stop the test, the map opens again at the same camera view. A loading screen shows **Opening the map again** until it is ready.
 - To work on the map while the test is still running, press **Load Creator World Back Anyway** on the message. The map opens again and the Creator runs at full speed. This uses more memory, so on a PC with little memory the test may slow down.
 
@@ -118,4 +118,6 @@ When the Creator opens a world, a loading bar shows how many of the world's obje
 ## Project files for players
 
 Players in a playtest or an online game download your project's own meshes, pictures and sounds from the game server, so they must be inside the project's `assets/local/` folder. The server sends each file once to each player, a little at a time, so a big map does not fill the memory of the server or the players' PCs.
+
+A game server has no screen, so it skips what is only for drawing: the pictures inside mesh files and the distance detail levels. Big asset files (64 KB and over) stay in the project file on disk and are read when a player needs them.
 
