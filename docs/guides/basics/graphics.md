@@ -74,3 +74,28 @@ On by default. When the game falls below the target, the 3D resolution drops a s
 On by default. When the resolution is already at its lowest and the game is still slow, the graphics preset drops one step (for example from High to Medium). After 30 seconds at full resolution with room to spare, it tries one step up, at most one step above the preset picked for your PC. Auto Quality never changes the Photo or Custom presets.
 
 Turn both off to keep the resolution and preset fixed.
+
+## Draw Distance
+
+How far away the world is drawn, in studs. Past it the world fades into fog, and small props fade out a little sooner than big ones. A shorter distance makes big maps much faster, both in the Creator and in games.
+
+**Auto** (the default) follows the graphics preset:
+
+| Preset | Draw Distance | Mesh Detail |
+|---|---|---|
+| Low | 600 | Low |
+| Medium | 1500 | Medium |
+| High | 3000 | High |
+| Ultra | Unlimited | High |
+| Photo | Unlimited | Full |
+| Custom | 1500 | Medium |
+
+Because Auto follows the preset, Auto Quality lowers the draw distance too when a game is slow. Pick a number to keep it fixed, or **Unlimited** to draw everything.
+
+- Only still scenery (anchored objects) fades out early. Players, tools and anything that moves are shown up to the full draw distance.
+- The fog matches the sky. If the game has its own fog, the game's fog is kept whenever it is thicker.
+- Draw Distance makes the graphics card and the processor do less work. It does not lower memory use or loading time: the whole map is still loaded.
+
+## Mesh Detail
+
+Far-away meshes and unions are drawn with fewer triangles. **Low** lowers detail soonest and is the fastest. **Full** always draws every triangle. **Auto** follows the preset (see the table above). Textures already switch to smaller copies with distance on every setting.
