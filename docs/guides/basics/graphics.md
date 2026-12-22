@@ -16,7 +16,8 @@ starting preset:
 
 | Your PC | Starting preset |
 |---|---|
-| Built-in (integrated) graphics, or a PC with 2 processor cores or under 6 GB of memory | Low |
+| Very old graphics (for example Intel HD 4000, Radeon HD, GeForce GT 710), or a PC with 2 or 3 GB of memory | Very Low |
+| Newer built-in (integrated) graphics, or a PC with 2 processor cores or under 6 GB of memory | Low |
 | Older or entry-level graphics cards, and newer integrated graphics (for example Radeon 780M, Apple M1) | Medium |
 | Mid-range graphics cards (for example GTX 1660, RTX 2060, RX 6600) | High |
 | Fast graphics cards (for example RTX 3060 and up, RX 6700 and up) | Ultra |
@@ -24,6 +25,12 @@ starting preset:
 A PC with 4 processor cores starts at Medium at most, whatever the card.
 
 You can change the preset at any time. Your choice is kept.
+
+## Very old PCs
+
+**Very Low** keeps the picture sharp and saves work in other places: no shadows or glow, a draw distance of 350 studs, simpler far-away meshes and plain surfaces without bumps or shine. It draws the world at your full screen resolution. If the game is still slow, Dynamic Resolution lowers it to 80% at most.
+
+GoScriptBuild needs a 64-bit PC with a processor that has SSE4.2 (most since about 2009 to 2011) and graphics with OpenGL 3.3.
 
 ## Rendering Method
 
@@ -67,7 +74,7 @@ Two settings decide what happens when the game is slower or faster than the targ
 
 ### Dynamic Resolution
 
-On by default. When the game falls below the target, the 3D resolution drops a step at a time, down to half of your Render Scale, but never below 50% of your screen. When there is room to spare again, it climbs back up. If a step up makes the game slow again, it waits longer before the next try, so the picture does not flicker between two sizes.
+On by default. When the game falls below the target, the 3D resolution drops a step at a time, down to half of your Render Scale, but never below 50% of your screen (60% on Low, 80% on Very Low). When there is room to spare again, it climbs back up. If a step up makes the game slow again, it waits longer before the next try, so the picture does not flicker between two sizes.
 
 ### Auto Quality
 
@@ -83,6 +90,7 @@ How far away the world is drawn, in studs. Past it the world fades into fog, and
 
 | Preset | Draw Distance | Mesh Detail |
 |---|---|---|
+| Very Low | 350 | Very Low |
 | Low | 600 | Low |
 | Medium | 1500 | Medium |
 | High | 3000 | High |
