@@ -113,6 +113,8 @@ The map stays open, with only the 3D view paused, when it has unsaved changes, d
 
 When a player joins a game or a playtest, the loading screen stays up until every mesh and picture in the map has loaded. It shows **Loading meshes and pictures** with a count, then the player spawns into the finished map. If a file never finishes loading, the player is let in after a minute anyway.
 
+The game keeps the map's meshes, pictures and sounds on the player's PC. The next time the player joins the same server, only files that changed are downloaded. These copies use at most 2 GB, and the ones not used for longest are deleted first.
+
 ## Opening a world
 
 When the Creator opens a world, a loading bar shows how many of the world's objects are built, the percentage, and about how long is left. When it reaches 100%, the screen changes to **Starting the world** and counts the meshes and pictures still loading. You can already look around then; the screen closes by itself when they are all loaded.
