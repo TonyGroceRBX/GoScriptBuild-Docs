@@ -11,6 +11,7 @@ Topics in this section:
 - [Team Create](team-create.md)
 - [AI Script Helper](ai-helper.md)
 - [Host a server](hosting-a-server.md)
+- [Test my game](test-my-game.md)
 - [Share a project as one file](sharing-projects.md)
 - [Version history](version-history.md)
 - [Versions and updates](versions.md)
