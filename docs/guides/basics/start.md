@@ -20,6 +20,11 @@ Press **Esc** to open the game menu. Press **Esc** again, or the orange **Resume
 to the game. **Screenshot** takes a picture, **Respawn** starts you again at a spawn point (when the
 world allows it) and **Leave** exits the world. The **Players** and **Settings** tabs are at the top.
 
+**Photo** opens photo mode: a free camera around your character. Drag to look, move with W A S D, Q and
+E, and hold Shift to go slower. **Best quality** blends many pictures into one with smooth edges, soft
+shadows and a blurred background. It shows up only on a computer with a good enough graphics card and
+takes a few seconds. The game goes on while you take pictures.
+
 In every GoScriptBuild app the orange button is the main action of a window (**Play**, **Publish**,
 **Join Server**, **Resume**) and blue marks what is selected.
 

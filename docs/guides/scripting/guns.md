@@ -29,6 +29,22 @@ Gun that is already set up:
 The snowball guns have giant barrels, wide enough to hold a snowball, with a ring of packed snow
 at the mouth.
 
+## How characters hold it
+
+Characters hold each kind of gun with both hands, bring it up to aim and fire, work the bolt or pump,
+and reload. This keeps going while they walk, run or jump, for players and NPCs alike. You don't need
+an animation or a script.
+
+The Tool's **HoldStyle** picks the pose. **Auto** fits the gun; a tool without a gun is held straight
+out. The others are Straight, Pistol, Rifle, BoltAction, SubmachineGun, Shotgun, MachineGun, Launcher,
+**Classic** (the old raised arm) and **None** (the arms follow the walking animation).
+
+```lua
+tool.HoldStyle = Enums.HoldStyle.Shotgun
+```
+
+Animations you play yourself always win over the hold pose.
+
 Insert a plain **Gun** into any Tool to make your own. Name a part in the tool **Muzzle** to set
 where shots leave the gun. If there is no Muzzle part, shots start at the tool.
 
