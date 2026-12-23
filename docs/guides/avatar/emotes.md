@@ -41,3 +41,41 @@ the wheel:
 Older names still work and play the closest new emote: `/wave` and `/point` (peace), `/agree`
 (yes), `/disagree` (no), `/helicopter` (dance2), `/scream` (surprised) and `/disappointed`
 (facepalm).
+
+## Make your own emotes
+
+!!! note
+    This needs the next app version. GoScriptBuild 1.0.5 and older cannot do this yet.
+
+You can add emotes to your world. Players see them on the same wheel, before the built-in ones.
+
+1. Make the movement in the [Animation Editor](../creation/animation-editor.md) and save it as an **AnimationClip** in your world.
+2. Insert an **Emote** anywhere in the world. Its name is what players see on the wheel.
+3. Set its **Animation** to the clip's name. Give it an **Icon** if you want a picture.
+
+| Property | What it does |
+|---|---|
+| Animation | The name of an AnimationClip in this world, or of a built-in animation. Empty: the emote's own name |
+| Icon | The picture on the wheel. Without one, only the name shows |
+| OnWheel | Off: the emote is not on the wheel, but chat and scripts still play it |
+| Order | The place on the wheel. Lower numbers come first |
+| Looped | On: repeats until the player moves. Off: plays once |
+| UpperBodyOnly | On: only the arms, chest and head move, so the player can walk while doing it |
+
+The wheel holds 12 emotes. The rest still work from chat: `/handsup` plays an emote called "Hands Up".
+
+To show only your own emotes, turn the built-in ones off in a client script:
+
+```lua
+CoreUI.UseDefaultEmotes = false
+```
+
+Scripts can play and stop emotes too, and hear when a player uses one:
+
+```lua
+player:PlayEmote("Salute")     -- false when there is no such emote
+player:StopEmote()
+player.EmotePlayed:Connect(function(name) print(player.Name, "did", name) end)
+```
+
+A server script can do this for any player. A client script can only move its own player.

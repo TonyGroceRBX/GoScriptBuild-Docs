@@ -67,7 +67,8 @@ print(table.concat(gun:GetPresets(), ", "))
 
 Shots go where the crosshair points: the middle of the screen while the mouse is locked, otherwise
 the cursor. The crosshair's gap shows the spread. The bottom-right corner shows the rounds in the
-gun and the spare rounds. A hit shows a marker on the crosshair: yellow for a headshot, red for a
+gun and the spare rounds. While you look through the sights of a gun set to **Sights** there is no
+crosshair: the front sight is the aim. A hit shows a marker on the crosshair: yellow for a headshot, red for a
 kill. While you aim with the wind on, an arrow shows which way the wind carries your shots.
 
 ## Properties
@@ -89,12 +90,17 @@ kill. While you aim with the wind on, an arrow shows which way the wind carries 
 | BulletGravity | 29.4 | How fast shots fall. 29.4 is real gravity at 3 studs a metre. 0 flies straight. |
 | Spread | 2 | How far shots stray when firing from the hip, in degrees. |
 | AimSpread | 0.25 | How far shots stray while aiming, in degrees. |
+| AimStyle | Shoulder | What aiming looks like. `Enums.GunAimStyle.Shoulder` zooms in over the right shoulder (third person). `Sights` puts the eye behind the gun, looking along its real sights. |
+| BodyFollowsAim | false | The holder's body turns to where they look, also while standing still. |
 | Recoil | 1.5 | How far each shot kicks the view up, in degrees. The kick settles back, so automatic fire climbs. |
 | AimZoom | 1.6 | How much aiming zooms in (1 is none, 4 is like a scope). |
 | Power | 4 | How much a shot can go through. See [Bullets and Penetration](bullets.md). |
 | Projectile | Bullet | `Enums.GunProjectile.Bullet` (tracers and bullet holes), `Snowball` (slow enough to see and dodge), `Shell` or `Rocket`. Snowballs and rockets stop at the first thing they hit. |
 | BlastRadius | 0 | Above 0, shots blow up where they land and hurt everything within this many studs (0 to 60). |
 | BlastDamage | 0 | The blast's damage at its centre. It drops off toward the edge. |
+| AirDrag | 0 | How much the air slows the shots. The share of its speed a shot loses per 1000 studs: a rifle bullet about 0.35, a pistol bullet about 0.6. A slower shot falls more and hurts less. |
+| ZeroRange | 0 | The distance in studs where a shot lands exactly on the sights, as on a real rear sight. 0 fires straight along the barrel. |
+| Sway | 0 | How much the gun moves while aiming, in degrees: breathing. Holding Shift holds the breath for a few seconds. |
 | WindAffects | true | Whether the wind pushes the shots (only while `Environment.WindEnabled` is on). |
 | FriendlyFire | false | Whether shots hurt players on the holder's own team. |
 | MeleeDamage | 30 | Damage of a hit with the gun (V). 0 turns it off. |
@@ -105,8 +111,11 @@ kill. While you aim with the wind on, an arrow shows which way the wind carries 
 `IsReloading` is true during a reload. `IsAiming` is true on the holder's own screen while they aim.
 `Holder` is the character holding the gun's tool.
 
-!!! note
-    The ready-made rifles use the pistol poses for now. Two-handed rifle poses are coming.
+### Aiming through your own model's sights
+
+With **AimStyle** on Sights the eye goes behind the gun. Tell it where the sights are with a small part in
+the tool named **Sight** at the rear sight; its X axis points along the barrel. Add a part named **Scope** too and it is a telescope: aiming shows a
+round view, and the gun itself is hidden.
 
 ## Events and methods
 

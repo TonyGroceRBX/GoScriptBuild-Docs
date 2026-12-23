@@ -62,6 +62,39 @@ Characters keep their feet on whatever they stand on (foot IK):
 Players spawn with their feet on the spawn point, also on terrain. Every player's screen works this
 out on its own, so nothing extra is sent over the network.
 
+## What characters bump into
+
+Two switches on `Players` let people pass where they would get stuck. Both are in the Creator's
+Properties panel, and a server script can change them while the game runs:
+
+| Property | Default | Off means |
+|---|---|---|
+| ArmCollisionEnabled | on | Arms no longer bump into builds. Only the trunk (1.2 studs wide instead of 2) stops at walls and posts, so characters fit through narrow doors and trenches. |
+| PlayerCollisionEnabled | on | Players walk through each other. |
+
+Neither changes damage: bullets, blows, explosions and `Touched` still reach the whole body, arms
+included.
+
+```lua
+Players.ArmCollisionEnabled = false
+Players.PlayerCollisionEnabled = false
+```
+
+## Clothes from your own files
+
+An **OutfitPart** inside a character is a piece of 3D clothing. Give it a **Mesh** (a `.glb` in your
+world's files) and it is worn as it is, with its own materials. The mesh must be skinned to the
+character's bones, with the same bone names (`mixamorigHips`, `mixamorigSpine` and so on). **Slot**
+says where it goes: Hat, Hair, Top, Bottom, Shoes, Back. [3D Clothing](3d-clothing.md) has a template to
+download and shows how to make your own.
+
+```lua
+local jacket = Instance.New("OutfitPart")
+jacket.Slot = Enums.OutfitSlot.Top
+jacket.Mesh = myJacketMesh
+jacket.Parent = player.Character
+```
+
 ## Dying
 
 When a player dies, the body goes limp and falls with physics (a ragdoll): it tips over, rolls down
