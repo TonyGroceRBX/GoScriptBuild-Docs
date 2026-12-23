@@ -37,11 +37,17 @@ an animation or a script.
 
 The Tool's **HoldStyle** picks the pose. **Auto** fits the gun; a tool without a gun is held straight
 out. The others are Straight, Pistol, Rifle, BoltAction, SubmachineGun, Shotgun, MachineGun, Launcher,
-**Classic** (the old raised arm) and **None** (the arms follow the walking animation).
+Melee, Digging, **Classic** (the old raised arm) and **None** (the arms follow the walking animation).
 
 ```lua
 tool.HoldStyle = Enums.HoldStyle.Shotgun
 ```
+
+**Melee** is for a knife: a click thrusts it. **Digging** is for a spade: a click drives the blade
+down and throws the earth. A Gun held either way never fires, reloads or aims; a click hits what is
+in reach with its **MeleeDamage**.
+
+The mouse turns the view more slowly while a player aims a gun, and slower still through a telescope.
 
 Animations you play yourself always win over the hold pose.
 

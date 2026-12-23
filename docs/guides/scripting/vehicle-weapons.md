@@ -124,8 +124,12 @@ turn and tilt with it.
 | MinPitch | -8 | The lowest the gun points, in degrees. |
 | MaxPitch | 20 | The highest the gun points. |
 | YawLimit | 180 | How far it turns each way from the front. 180 turns all the way round. |
+| SightZoom | 3 | How much the gun sight magnifies, up to 20. 1 means no gun sight. |
 
 `Yaw` and `Pitch` are the angles now, in degrees.
+
+The player who aims the turret holds **Shift** to look through the gun sight. For a driver who also
+aims the gun, Shift is then the sight and not the handbrake.
 
 ## Armour
 
