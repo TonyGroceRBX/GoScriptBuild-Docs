@@ -14,5 +14,6 @@ Topics in this section:
 - [Tutorial: Adventure](tut-adventure.md)
 - [Tutorial: Horror](tut-horror.md)
 - [Tutorial: Fighting](tut-fighting.md)
+- [Tutorial: Side-scroller](tut-side-scroller.md)
 - [Tutorial: Creative (Sandbox)](tut-creative.md)
 - [Tutorial: War / WW2 (American Army Guild Example)](tut-war.md)
