@@ -21,3 +21,4 @@ Topics in this section:
 - [Guns](guns.md)
 - [Tanks and Vehicle Weapons](vehicle-weapons.md)
 - [Playing Animations](animation.md)
+- [Characters: how players look](characters.md)
