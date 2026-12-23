@@ -19,6 +19,7 @@ Topics in this section:
 - [Making a Tool](tools.md)
 - [Bullets and Penetration](bullets.md)
 - [Guns](guns.md)
+- [Phone Controls](phone-controls.md)
 - [Tanks and Vehicle Weapons](vehicle-weapons.md)
 - [Playing Animations](animation.md)
 - [Characters: how players look](characters.md)

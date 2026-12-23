@@ -117,6 +117,12 @@ With **AimStyle** on Sights the eye goes behind the gun. Tell it where the sight
 the tool named **Sight** at the rear sight; its X axis points along the barrel. Add a part named **Scope** too and it is a telescope: aiming shows a
 round view, and the gun itself is hidden.
 
+### Where the hands go
+
+The fingers close round your own model by its real shape. If a hand is in the wrong place, add small see-through parts to the tool:
+**Trigger** where the trigger finger goes, **Support** where the other hand holds the gun, and **Bolt** at the bolt handle, for the
+hand that works it.
+
 ## Events and methods
 
 These events fire on the server:
