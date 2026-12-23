@@ -72,3 +72,24 @@ Open the NPC's **Character → Animator** and type an animation's name in Proper
 
 Use a built-in animation or your own [AnimationClip](../creation/animation-editor.md). This works for any
 NPC, and a look in Characters brings its animations along to the players who wear it.
+
+## Crouching and lying down
+
+Turn on **CanCrouch** in PlayerDefaults. Players then crouch with **C** and lie down with **Z**; the same key stands up
+again, and so do Jump and Sprint. On a phone there is a button for each. A crouched or lying player is slower and lower, so
+low walls give cover.
+
+```lua
+print(player.Stance)       -- Stand, Crouch or Prone
+player.CanCrouch = false   -- this player only stands
+```
+
+## Your own body in first person
+
+Set **ShowBodyInFirstPerson** on the Camera, and players see their own body and the tool in their hands when they zoom all
+the way in. Only their own screen changes.
+
+```lua
+-- in a ClientScript
+Environment.CurrentCamera.ShowBodyInFirstPerson = true
+```

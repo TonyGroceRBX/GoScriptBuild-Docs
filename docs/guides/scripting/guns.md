@@ -123,6 +123,20 @@ The fingers close round your own model by its real shape. If a hand is in the wr
 **Trigger** where the trigger finger goes, **Support** where the other hand holds the gun, and **Bolt** at the bolt handle, for the
 hand that works it.
 
+### Reloads you can see
+
+Make the parts that move their own `Mesh` in the Tool and give them these names. The hands then take them out and put new
+ones in on every player's screen:
+
+| Name | What happens in a reload |
+|---|---|
+| **Magazine** | Comes out the way it sits (down, up or to the side) and drops. The left hand brings a new one. |
+| **Clip** with **Action** | The bolt stands open, a full clip is pressed in from above, the bolt closes. |
+| **Clip** with **Action**, and `HoldStyle` is `BoltAction` | The bolt is opened, five rounds are pressed in from above, and it is closed again. |
+| **Shell** | Shells go in one after the other. Set `ReloadStyle` to one by one. |
+
+**Action** is the bolt. It also moves with every shot. A Tool without these parts reloads with the hand alone.
+
 ## Events and methods
 
 These events fire on the server:
