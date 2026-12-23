@@ -134,6 +134,7 @@ ones in on every player's screen:
 | **Clip** with **Action** | The bolt stands open, a full clip is pressed in from above, the bolt closes. |
 | **Clip** with **Action**, and `HoldStyle` is `BoltAction` | The bolt is opened, five rounds are pressed in from above, and it is closed again. |
 | **Shell** | Shells go in one after the other. Set `ReloadStyle` to one by one. |
+| **Rocket** | For a bazooka: a new rocket is pushed in from behind. |
 
 **Action** is the bolt. It also moves with every shot. A Tool without these parts reloads with the hand alone.
 
