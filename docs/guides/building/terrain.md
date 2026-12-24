@@ -97,6 +97,33 @@ for big models, up to 16). Holes stay holes. It is one **Ctrl+Z** step.
 
 Each selected thing can be at most 1024 studs on a side.
 
+## Tunnels
+
+The ground is a height map: it has one height at each point, so a brush cannot hollow it out. A tunnel
+is made another way: a hollow lined with parts under the ground, with the ground opened only where the
+tunnel comes out of it.
+
+1. Put a **part** through the hill where the tunnel should be. The tunnel's inside is as wide, as high
+   and as long as the part, and slopes the way the part does. Let both ends stick out of the ground.
+2. Select the part, open the **Terrain** panel and click **Dig tunnel along part**.
+
+The ground opens at the mouths, the tunnel gets a floor, two walls and a roof (a model named
+**Tunnel**, made of ordinary parts you can recolour, resize or delete), and your part is taken away. It
+is one **Ctrl+Z** step. Deeper in, the ground stays whole above the roof.
+
+A tunnel is at least 4 studs wide and high and at most 512 studs long. For a longer one, or one that
+turns, dig several, each ending inside the last. The lining is a little thicker than the distance
+between two terrain vertices, so nobody sees a gap beside the mouth.
+
+Server scripts dig one from the middle of the floor at one end to the middle of the floor at the other:
+
+```lua
+local tunnel = terrain:DigTunnel(Vector3.New(0, 2, -60), Vector3.New(0, 2, 60), 12, 11)   -- width, height
+tunnel.Name = "Mine entrance"
+```
+
+It counts against the same edit budget as the region methods.
+
 ## Textures
 
 24 textures, each with its own footstep sound:
