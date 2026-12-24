@@ -17,3 +17,4 @@ Topics in this section:
 - [Tutorial: Side-scroller](tut-side-scroller.md)
 - [Tutorial: Creative (Sandbox)](tut-creative.md)
 - [Tutorial: War / WW2 (American Army Guild Example)](tut-war.md)
+- [Battle Starter (a whole war game to build on)](battle-starter.md)

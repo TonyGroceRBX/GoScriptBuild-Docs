@@ -76,6 +76,27 @@ together, like a reload that pulls the bolt.
 Play part animations from a script with `AnimationClip:PlayOn(object)`. See
 [Playing Animations](../scripting/animation.md#animating-tools-and-models).
 
+### A gun's own reload and firing animation
+
+You can animate a gun yourself: the bolt, the magazine, the slide, and where the hands go.
+
+1. Select the gun (the Tool) and press **Animate**.
+2. Press **Hand marks**. Two unseen parts are added to the tool: `RightHand` at the grip and
+   `LeftHand` where the other hand holds it. Wherever you move them in the animation, the
+   soldier's hands follow, on every player's screen.
+3. Key the gun's moving parts (for example `Bolt` or `Magazine`) and the two hand marks. A hand
+   mark you do not key stays where it is, and that hand stays on the gun.
+4. **Save** the animation and write its name in the Gun's **ReloadAnimation** or
+   **FireAnimation** property.
+
+- A reload animation is stretched or squeezed to the Gun's **ReloadTime**, so it always ends
+  when the gun is loaded. Change the time without redoing the animation.
+- A firing animation plays from each shot. A gun with its own firing animation no longer plays
+  the built-in bolt or pump movement.
+- This works for an animation that moves only parts. One that also moves bones plays on the
+  character as before.
+- For a tool that is not a gun, play the animation from a script with `clip:PlayOn(tool)`.
+
 ## Saving, exporting and importing
 
 | Button | What it does |

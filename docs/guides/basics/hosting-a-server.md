@@ -26,6 +26,7 @@ Any of these opens it:
 | **Max players** | How many players can be on the server at once (1 to 1000). |
 | **UDP port** | The port players connect to. The default is `24221`. If another server on this computer already uses it, the next free port is used (never `24222`, which every server shares to show up in server lists) and a listing is updated to it. |
 | **List on website** | **Don't list it**, or one of your listings. |
+| **Upload speed** | Your internet line's upload speed in megabits a second. `0` means no limit. See [A big battle on a home line](#a-big-battle-on-a-home-line). |
 | **Open the port on my router automatically (UPnP)** | Asks your router to open the port while the server runs. |
 
 Click **Start Server**.
@@ -73,3 +74,24 @@ Players connect over **UDP** on your server's port.
 You can run as many servers as your computer can handle, together with Team Create servers. Start
 each one from the Host a Server window: each gets its own free port, opens it on your router with
 UPnP, and shows up in server lists. A listed server tells the website which port it uses.
+
+## A big battle on a home line
+
+A server tells every player where everything near them is, many times a second. In a battle
+with 100 fighters that is about 300 kilobits a second for each player, so 100 players need
+about 30 megabits of upload. Most home lines have less. The computer is rarely the limit: a
+100 fighter battle on a large map used half of one processor core and about 1.2 GB of memory
+on an old four-core laptop.
+
+Write your line's upload speed in **Upload speed**. The server then shares it out among the
+players who are on:
+
+- Things near a player and things that move still come first.
+- Things far away are told less often.
+- With few players on, each one gets more, up to what a server sends without a limit.
+
+With a 10 megabit line shared among 100 players, each one got about 105 kilobits a second in
+our measurement, and what is not movement (shots, messages, changes to the world) was about a
+third of that. Plan for a little more upload than players times 0.1 megabits.
+
+A dedicated server started from a terminal takes the same number as `-upload-mbps 10`.
