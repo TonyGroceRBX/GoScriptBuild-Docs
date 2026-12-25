@@ -100,6 +100,8 @@ Guns hurt thin plate (landing craft, jeeps, planes) but not tank or bunker armou
 | Projectile | Bullet | `Enums.GunProjectile.Bullet`, `Shell` (a glowing tracer) or `Rocket` (a rocket with a smoke trail). |
 | BlastRadius | 0 | Above 0, shots blow up where they land: they hurt everything within this many studs, less further out, and dig a crater in terrain. |
 | BlastDamage | 0 | The blast's damage at its centre. |
+| SplinterRadius | 0 | How far (studs, 0 to 60) the splinters of a shot that blows up reach people. They need `BlastRadius` above 0. Walls and vehicles stop them, and they break nothing. A shot with splinters bursts on the first thing it hits instead of going through. |
+| SplinterDamage | 0 | What the splinters do. Full over the inner half of `SplinterRadius`, then less, down to a fifth at its edge. |
 | Sound | MachineGun | `Enums.GunSound.MachineGun`, `Cannon`, `Rocket`, `Rifle` and the others listed under [Guns](guns.md). |
 | WindAffects | true | Whether the wind pushes the shots. |
 | FriendlyFire | false | Whether shots hurt the gunner's own team. |
