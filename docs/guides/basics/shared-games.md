@@ -12,10 +12,6 @@ with a note and their name.
 Only the owner needs a GitHub account. Developers sign in with their GoScriptBuild account, and
 only the owner publishes the game to players.
 
-!!! note
-    This feature is part of the next update. The pages and buttons described here appear when
-    the update is released.
-
 ## For the owner: set it up once
 
 1. On GitHub, create a **private** repository for the game, with a README file.
@@ -68,6 +64,22 @@ who works on which world.
 
 - One file can be up to 74 MB. A larger file is named when you send; shrink it or split it.
 - The preview picture of a project and the Creator's own working files are not shared.
+
+## Update the game's server
+
+If the game runs on [your own dedicated server](hosting-a-server.md#update-a-dedicated-server-from-the-creator),
+**Update server** in the same window gives it the newest version on GitHub (from 1.0.7). Send your
+changes first, then press it. The server:
+
+1. fetches only the files that changed;
+2. waits for a good moment, such as the end of a round;
+3. saves everyone and restarts.
+
+If the new version does not start, the server goes back to the one before. The owner can always
+press the button. A developer can only when the owner turns on **Can update the server** for them,
+on the game's page under **Developers**. That page also lists who updated what and when.
+
+The button updates the game, not the GoScriptBuild server program.
 
 ## Team Create for a shared game
 

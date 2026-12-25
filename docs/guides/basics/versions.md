@@ -54,6 +54,9 @@ so older apps can't join a 1.0.6 server and the other way round. If you host a s
 with your game. If a server still runs an older version, GoScriptBuild asks whether to join with your newest
 version instead.
 
+From 1.0.7 a server refuses apps older than itself and tells the player to update. A newer app can still
+join an older server, from 1.0.6 on.
+
 To update an older install, use the **GoScriptBuild** shortcut or run the new installer from
 [GitHub Releases](https://github.com/TonyGroceRBX/Go.Script.Build/releases/latest). It upgrades your install
 in place and keeps the parts you chose before (Client, Creator, Server).

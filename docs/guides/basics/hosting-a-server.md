@@ -95,3 +95,24 @@ our measurement, and what is not movement (shots, messages, changes to the world
 third of that. Plan for a little more upload than players times 0.1 megabits.
 
 A dedicated server started from a terminal takes the same number as `-upload-mbps 10`.
+
+## Update a dedicated server from the Creator
+
+A dedicated server can take new versions of a [shared game](shared-games.md) by itself, without
+anyone signing in to the server computer. It needs GoScriptBuild 1.0.7, a **server key** from the
+world's page in the setting `GSB_SERVER_KEY`, and a folder it may write in, given at the start as
+`-updates /path/to/folder`. Start it with something that starts it again when it stops, because it
+restarts for each update.
+
+Players get a minute's notice. A game with rounds can choose the moment in a server script:
+
+```lua
+Worlds.UpdateWaiting:Connect(function()
+    -- a new version is ready: wait for the round to end, at most an hour
+    -- (roundIsOver is your game's own variable)
+    while not roundIsOver do task.wait(1) end
+    Worlds:RestartForUpdate()
+end)
+```
+
+Players need an app at least as new as the server. An older app is told to update.
