@@ -146,3 +146,8 @@ unsaved changes in it. Then you see a message instead, so your work is not overw
 - Edits are not encrypted on the way. Host on networks you trust.
 - The host's Creator checks every edit and every file a member sends, and members check what the
   host sends.
+
+## Shared games
+
+A project that is connected to a shared game uses Team Create with the game's people instead of a
+list of names. See [Shared games (GitHub)](shared-games.md).
