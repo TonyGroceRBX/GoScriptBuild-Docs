@@ -5,7 +5,7 @@ title: Guns
 # Guns
 
 A **Gun** object makes the Tool it is in a gun. The player who holds the tool fires with the left
-mouse button and aims down the sights with the right mouse button. R reloads, and V hits with the gun.
+mouse button and aims down the sights with the right mouse button. R reloads, and B hits with the gun.
 You don't need a script for any of this.
 
 The server decides every hit. Each shot flies over time: it drops, the wind pushes it, it goes
@@ -69,7 +69,7 @@ print(table.concat(gun:GetPresets(), ", "))
 | Left mouse | Fire. Hold it for automatic guns. |
 | Right mouse (hold) | Aim down the sights: the view zooms in, shots spread less, and in third person the camera moves over the right shoulder. |
 | R | Reload. |
-| V | Hit with the gun (the nearest enemy in front, within MeleeRange). |
+| B | Hit with the gun (the nearest enemy in front, within MeleeRange). A player whose push-to-talk key is B hits with V instead: talking never swings the gun. |
 
 Shots go where the crosshair points: the middle of the screen while the mouse is locked, otherwise
 the cursor. The crosshair's gap shows the spread. The bottom-right corner shows the rounds in the
@@ -83,7 +83,7 @@ kill. While you aim with the wind on, an arrow shows which way the wind carries 
 |---|---|---|
 | FireMode | Semi | `Enums.GunFireMode.Semi` (one shot a click), `Auto` (while held) or `Bolt` (one a click, with a bolt sound between). |
 | RoundsPerMinute | 120 | The fastest it fires (1 to 2000). |
-| MagazineSize | 8 | Rounds a full magazine or clip holds. |
+| MagazineSize | 8 | Rounds a full magazine or clip holds. A gun that holds one round (a bazooka) is loaded again by itself after each shot. |
 | Ammo | 8 | Rounds in the gun now. The server keeps it up to date. |
 | ReserveAmmo | -1 | Spare rounds for reloading. -1 never runs out. |
 | ReloadStyle | Magazine | `Enums.GunReloadStyle.Magazine`, `EnBloc` (only when empty), `OneByOne` or `ScoopSnow`. |
@@ -109,7 +109,7 @@ kill. While you aim with the wind on, an arrow shows which way the wind carries 
 | Sway | 0 | How much the gun moves while aiming, in degrees: breathing. Holding Shift holds the breath for a few seconds. |
 | WindAffects | true | Whether the wind pushes the shots (only while `Environment.WindEnabled` is on). |
 | FriendlyFire | false | Whether shots hurt players on the holder's own team. |
-| MeleeDamage | 30 | Damage of a hit with the gun (V). 0 turns it off. |
+| MeleeDamage | 30 | Damage of a hit with the gun (B). 0 turns it off. |
 | MeleeRange | 6 | How far a hit with the gun reaches, in studs. |
 | Sound | Rifle | The built-in shot sound: `Enums.GunSound.Rifle`, `SubmachineGun`, `MachineGun`, `Snowball`, `Cannon`, `Rocket` or `Silent`. |
 | AimAnimation, FireAnimation, ReloadAnimation, MeleeAnimation | Pistol Aim Neutral, Pistol Shoot, Pistol Reload, Melee Hook | The animations the holder plays. Use any clip name, including your own [animations](animation.md). Leave one empty for none. |
@@ -140,7 +140,7 @@ ones in on every player's screen:
 | **Clip** with **Action** | The bolt stands open, a full clip is pressed in from above, the bolt closes. |
 | **Clip** with **Action**, and `HoldStyle` is `BoltAction` | The bolt is opened, five rounds are pressed in from above, and it is closed again. |
 | **Shell** | Shells go in one after the other. Set `ReloadStyle` to one by one. |
-| **Rocket** | For a bazooka: a new rocket is pushed in from behind. |
+| **Rocket** | For a bazooka: the soldier goes down on one knee, rests the front end of the tube on the ground and pushes a new rocket in from behind. |
 
 **Action** is the bolt. It also moves with every shot. A Tool without these parts reloads with the hand alone.
 
