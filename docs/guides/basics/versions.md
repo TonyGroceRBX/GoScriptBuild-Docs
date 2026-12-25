@@ -21,14 +21,14 @@ On Linux (Flatpak) the same entries appear in your app menu.
 
 ## Joining a world on another version
 
-Every world on the website shows the version its server runs, for example **v1.0.1**. An
+Every world on the website shows the version its server runs, for example **v1.0.6**. An
 older one is marked **older**.
 
 When you press **Play**, GoScriptBuild checks the server's version:
 
 - **Same version as yours:** it joins right away.
 - **The server is newer:** it asks **Update now?** The update installs next to your current version.
-- **The server is older:** it asks **Download 1.0.0?** (or whichever version the server runs).
+- **The server is older:** it asks **Download 1.0.6?** (or whichever version the server runs).
   That version is installed next to your newest one and is only used for servers that need it.
 - **The server's version can't be downloaded:** it asks whether to join with your newest
   version anyway. Some things may not work.
@@ -47,11 +47,27 @@ GitHub and the ones on your computer. From there you can:
 Downloaded versions are kept per user: in `%LOCALAPPDATA%\GoScriptBuild\versions` on Windows
 and in `~/.local/share/GoScriptBuild/versions` on Linux. Uninstalling GoScriptBuild removes them.
 
-## Updating from 1.0.0
+## Older versions
 
-Run the new installer from [GitHub Releases](https://github.com/TonyGroceRBX/Go.Script.Build/releases/latest).
-It upgrades your 1.0.0 install in place and keeps the parts you chose before (Client, Creator,
-Server). If a server still runs 1.0.0, GoScriptBuild downloads it again when you join.
+Versions before 1.0.6 are no longer offered. 1.0.6 encrypts the connection between players and servers,
+so older apps can't join a 1.0.6 server and the other way round. If you host a server, update it together
+with your game. If a server still runs an older version, GoScriptBuild asks whether to join with your newest
+version instead.
+
+To update an older install, use the **GoScriptBuild** shortcut or run the new installer from
+[GitHub Releases](https://github.com/TonyGroceRBX/Go.Script.Build/releases/latest). It upgrades your install
+in place and keeps the parts you chose before (Client, Creator, Server).
+
+## Android
+
+The Android app is the Client: you can play worlds, but not build or host them on a phone. It needs a 64-bit
+phone or tablet.
+
+1. On your phone, press **Download for Android** on goscriptbuild.com.
+2. Open the file. Android asks you to allow your browser to install apps the first time.
+3. The app opens goscriptbuild.com. Sign in and press **Play** on a world.
+
+When a new version is out, the app asks to download it, and then Android asks you to press **Install**.
 
 !!! note
 
