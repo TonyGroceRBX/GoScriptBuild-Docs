@@ -5,9 +5,9 @@ title: 3D Clothing
 # 3D Clothing
 
 !!! note
-    This needs the next app version. GoScriptBuild 1.0.5 and older cannot do this yet.
+    You need GoScriptBuild 1.0.6 or newer. Older versions cannot show clothes from a world's own files.
 
-Helmets, jackets, trousers, boots, hair and gear can be real 3D models that bend with the body. This page shows how to make a piece in Blender and put it on the characters in your world, using a US rifleman's uniform from 1944 as the example.
+Helmets, jackets, trousers, boots, hair and gear can be real 3D models that bend with the body. This page shows how to make a piece in Blender, put it on the characters in your world, and sell it in the Shop, using a US rifleman's uniform from 1944 as the example.
 
 [Download the clothes kit](../../assets/templates/gsb_clothes_kit.zip){ .md-button .md-button--primary download }
 
@@ -15,9 +15,7 @@ Helmets, jackets, trousers, boots, hair and gear can be real 3D models that bend
 
 The kit holds the character with its bones, the example uniform, a helper script that does the hard part, and the finished files of the uniform. You need [Blender](https://www.blender.org/download/) 4.2 or newer, which is free.
 
-!!! note
-
-    3D clothes made this way are worn by the characters in **your own world**. Players cannot upload their own 3D pieces to the website's wardrobe yet. Painted shirts and pants can be uploaded: see [Clothing and Faces (Templates)](../creation/clothing-templates.md).
+You can use a finished piece in two ways: put it on the characters in [your own world](#try-the-example-first), or [upload it to the Shop](#sell-it-in-the-shop) so that players can wear it everywhere. Painted shirts and pants are something else: see [Clothing and Faces (Templates)](../creation/clothing-templates.md).
 
 ## Try the example first
 
@@ -80,6 +78,29 @@ Each piece goes in one slot. Keep pieces apart, so players can mix them: the exa
 
 Changed the shape after fitting? Press **Fit to the character** again before you export.
 
+## Sell it in the Shop
+
+1. Open [Create](https://goscriptbuild.com/create) on the website and choose **3D clothing**.
+2. Choose your `.glb`. The page checks it and shows it on a character. If something is wrong, it says what.
+3. Look at **Where is it worn?** and change it if it is not right. For a helmet, or a hat that covers the whole head, tick **Hide the hair under it**.
+4. Give it a name, a description and a price, or a price of 0 to give it away. Then press **Submit for review**.
+
+A moderator looks at every upload before it goes public. The upload fee is shown on the page. Like every upload, it needs a verified email address and an authenticator app.
+
+Players find it in the Shop under **3D clothes**. After they get it, it is on their Avatar page in the **3D** tab, and they wear it in every world.
+
+The website accepts:
+
+| | Limit |
+|---|---|
+| Slots | Hair, Hat, Top, Bottom, Shoes, Back |
+| Triangles | 20,000 |
+| File size | 4 MB, and 2 MB after the website compresses it |
+| Pictures | 8, each a PNG or JPEG of at most 2048 x 2048 and 1 MB |
+| Skeleton | The template's bones, not moved, turned or scaled |
+
+Upload only your own work. The example uniform belongs to GoScriptBuild: use it to learn from and in your own worlds, but do not upload it to the Shop.
+
 ## Colors that players can change
 
 A material with one of these names takes a color from the `OutfitPart`: `primary`, `secondary`, `accent`, `metal`, `hair`, `eyes`. Any other name keeps its own colors. With a picture, the color is multiplied with it, so use a light grey picture.
@@ -87,6 +108,8 @@ A material with one of these names takes a color from the `OutfitPart`: `primary
 ```lua
 hairPart.HairColor = Color.FromHex("#6b3f26")
 ```
+
+For a piece in the Shop, players pick these colors on the Avatar page. It starts with the colors your materials have.
 
 The example's Crew Cut has a material called `hair`.
 
